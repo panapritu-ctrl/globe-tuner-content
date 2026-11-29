@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -11773,19 +11773,6 @@
       "language": "english",
       "clickCount": 1,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_lux_radio_0f42b130",
-      "title": "LUX RADIO",
-      "subtitle": "Radio",
-      "imageUrl": "https://luxradio.ch/wp-content/uploads/2022/03/Logo-Colour.png",
-      "streamUrl": "https://live7.avf.ch/lux_main",
-      "location": "Switzerland",
-      "genre": "Radio",
-      "countryCode": "CH",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 1200
     },
     {
       "id": "rb2_la_radio_du_bord_de_l_eau_5ff66832",
@@ -35241,6 +35228,90 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "https://stream.regenbogen2.de/country/mp3-128/radiobrowser"
+    },
+    {
+      "id": "oldie_antenne_weihnachten_de_e60caa28",
+      "title": "Oldie Antenne Weihnachten",
+      "subtitle": "Weihnacht",
+      "location": "Germany",
+      "genre": "Weihnacht",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://stream.oldie-antenne.de/oldie-antenne-event/stream/mp3"
+    },
+    {
+      "id": "80er_90er_oldie_antenne_weihnachtssongs_nonstop_de_4cc988ef",
+      "title": "80er 90er OLDIE ANTENNE Weihnachtssongs nonstop",
+      "subtitle": "Weihnacht",
+      "location": "Germany",
+      "genre": "Weihnacht",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "http://stream.hamburg-zwei.de/christmas/mp3-192/tunein/play.m3u"
+    },
+    {
+      "id": "2_liga_spiel_4_sportschau_de_ff8e0dae",
+      "title": "2. Liga Spiel 4 - Sportschau",
+      "subtitle": "Bundesliga",
+      "location": "Germany",
+      "genre": "Bundesliga",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://dispatcher.rndfnk.com/wdr/sportschau/liga2spiel4/mp3/128/stream.mp3"
+    },
+    {
+      "id": "club_fm_de_4db6c3fe",
+      "title": "Club FM",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 64,
+      "streamUrl": "https://rs7.stream24.net/clubfm.aac"
+    },
+    {
+      "id": "ffh_weihnachtsklassiker_de_ef7fcdf1",
+      "title": "FFH Weihnachtsklassiker",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "http://mp3.ffh.de/ffhchannels/hqxmasclassics.mp3"
+    },
+    {
+      "id": "radio_ohrwurm_de_5f83f528",
+      "title": "Radio Ohrwurm",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 320,
+      "streamUrl": "http://radioohrwurm.spcast.eu/stream"
+    },
+    {
+      "id": "mix_106_de_50cb4776",
+      "title": "Mix 106",
+      "subtitle": "Classic Hits",
+      "location": "Germany",
+      "genre": "Classic Hits",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://mix106.stream.laut.fm/mix106"
     }
   ]
 }

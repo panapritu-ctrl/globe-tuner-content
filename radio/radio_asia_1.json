@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "asia",
   "part": 1,
   "of": 3,
@@ -8142,15 +8142,6 @@
       "bitrate": 256
     },
     {
-      "id": "ambient_space_af_fb6f79",
-      "title": "Ambient Space",
-      "subtitle": "Classical",
-      "location": "Afghanistan",
-      "genre": "Classical",
-      "countryCode": "AF",
-      "streamUrl": "http://immortalharmony.out.airtime.pro:8000/immortalharmony_a"
-    },
-    {
       "id": "rb_bbc_unhcr_5aec4db9",
       "title": "BBC UNHCR",
       "subtitle": "Radio",
@@ -12530,19 +12521,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_fm97_1_cc589f96",
-      "title": "克拉玛依音乐广播 FM97.1",
-      "subtitle": "Music",
-      "imageUrl": "https://news.kelamayi.com.cn/klmy-rmt-h5/assets/logo-Csc5nXGU.png",
-      "streamUrl": "https://live-news.kelamayi.com.cn/hls/k971/index.m3u8",
-      "location": "Sinkiang, China",
-      "genre": "Music",
-      "countryCode": "CN",
-      "language": "chinese",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_station_108b5a92",
       "title": "公主岭综合广播",
       "subtitle": "Full Service",
@@ -13815,19 +13793,6 @@
       "language": "chinese",
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_station_9c83fb4f",
-      "title": "吉林音乐广播",
-      "subtitle": "Music, Pop",
-      "imageUrl": "",
-      "streamUrl": "http://stream10.jlntv.cn/fm927/playlist.m3u8",
-      "location": "Jilin, China",
-      "genre": "Music",
-      "countryCode": "CN",
-      "language": "chinese",
-      "clickCount": 0,
-      "bitrate": 62
     },
     {
       "id": "rb2_station_91a42f6d",
@@ -18040,19 +18005,6 @@
       "language": "chinese",
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_fm89_9_e85bdcd6",
-      "title": "武威新闻综合广播 FM89.9",
-      "subtitle": "Full Service",
-      "imageUrl": "https://vod.kankanlive.com/userUpload/1648714039185931/1669991571342993/picture/488f114a-56ba-4c84-be94-2404ee4c46cb.png?x-oss-process=image/resize,w_1280",
-      "streamUrl": "https://play.kankanlive.com/live/1664439917433940.m3u8",
-      "location": "Kansu, China",
-      "genre": "Full Service",
-      "countryCode": "CN",
-      "language": "chinese",
-      "clickCount": 0,
-      "bitrate": 2560
     },
     {
       "id": "rb2_station_ba0b483f",
@@ -23538,18 +23490,6 @@
       "streamUrl": "https://lhttp-hw.qtfm.cn/live/1678/64k.mp3"
     },
     {
-      "id": "station_cn_28d6ed8c",
-      "title": "东港新东港广播",
-      "subtitle": "Full Service",
-      "location": "China",
-      "genre": "Full Service",
-      "countryCode": "CN",
-      "language": "chinese",
-      "clickCount": 3,
-      "bitrate": 0,
-      "streamUrl": "https://lhttp-hw.qtfm.cn/live/5022186/64k.mp3"
-    },
-    {
       "id": "fm87_9_cn_8025d095",
       "title": "宜春交通音乐广播 FM87.9",
       "subtitle": "Music",
@@ -26598,18 +26538,6 @@
       "streamUrl": "http://lhttp.qingting.fm/live/15318668/64k.mp3"
     },
     {
-      "id": "27_cn_d0e484cc",
-      "title": "测试27",
-      "subtitle": "Radio",
-      "location": "China",
-      "genre": "Radio",
-      "countryCode": "CN",
-      "language": "chinese",
-      "clickCount": 4,
-      "bitrate": 500,
-      "streamUrl": "http://gctxyc.liveplay.myqcloud.com/gc/ztd_1/index.m3u8"
-    },
-    {
       "id": "station_cn_9f71d3f9",
       "title": "大连交通广播",
       "subtitle": "Entertainment",
@@ -27724,6 +27652,114 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "http://ls.qingting.fm/live/1308.m3u8"
+    },
+    {
+      "id": "ambient_space_af_42cb2ebb",
+      "title": "Ambient Space",
+      "subtitle": "Classical",
+      "location": "Afghanistan",
+      "genre": "Classical",
+      "countryCode": "AF",
+      "language": null,
+      "clickCount": 45,
+      "bitrate": 128,
+      "streamUrl": "http://immortalharmony.out.airtime.pro:8000/immortalharmony_a"
+    },
+    {
+      "id": "station_cn_e106aceb",
+      "title": "敦煌之声",
+      "subtitle": "Arts",
+      "location": "China",
+      "genre": "Arts",
+      "countryCode": "CN",
+      "language": "chinese",
+      "clickCount": 8,
+      "bitrate": 2560,
+      "streamUrl": "https://play.kankanlive.com/live/1698383289889932.m3u8"
+    },
+    {
+      "id": "bunibear_cn_7474c5e5",
+      "title": "Bunibear 一",
+      "subtitle": "Bunibear",
+      "location": "China",
+      "genre": "Bunibear",
+      "countryCode": "CN",
+      "language": "chinese",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&raw=1"
+    },
+    {
+      "id": "station_cn_b4f318d5",
+      "title": "轮台之声",
+      "subtitle": "Full Service",
+      "location": "China",
+      "genre": "Full Service",
+      "countryCode": "CN",
+      "language": "uyghur",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://lhttp-hw.qtfm.cn/live/20500099/64k.mp3"
+    },
+    {
+      "id": "station_cn_a0e24849",
+      "title": "开远人民广播电台",
+      "subtitle": "Music",
+      "location": "China",
+      "genre": "Music",
+      "countryCode": "CN",
+      "language": "chinese",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://lhttp.qingting.fm/live/5022383/64k.mp3"
+    },
+    {
+      "id": "station_cn_4072fc27",
+      "title": "林州人民广播电台",
+      "subtitle": "News",
+      "location": "China",
+      "genre": "News",
+      "countryCode": "CN",
+      "language": "chinese",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "http://lhttp.qingting.fm/live/20211604/64k.mp3"
+    },
+    {
+      "id": "station_cn_8958b4df",
+      "title": "抚州新闻综合广播",
+      "subtitle": "News",
+      "location": "China",
+      "genre": "News",
+      "countryCode": "CN",
+      "language": "chinese",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://lhttp-hw.qtfm.cn/live/20500226/64k.mp3"
+    },
+    {
+      "id": "station_cn_5f509d53",
+      "title": "安阳交通广播",
+      "subtitle": "Traffic Radio Broadcast",
+      "location": "China",
+      "genre": "Traffic Radio Broadcast",
+      "countryCode": "CN",
+      "language": "chinese",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://lhttp-hw.qtfm.cn/live/2138/64k.mp3"
+    },
+    {
+      "id": "station_cn_0eb1348f",
+      "title": "唐山综合广播",
+      "subtitle": "News",
+      "location": "China",
+      "genre": "News",
+      "countryCode": "CN",
+      "language": "chinese",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://lhttp.qtfm.cn/live/1657/64k.mp3"
     }
   ]
 }

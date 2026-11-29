@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "americas",
   "part": 2,
   "of": 5,
@@ -27964,18 +27964,6 @@
       "streamUrl": "http://az1.mediacp.eu:8060/radio.mp3"
     },
     {
-      "id": "cfpl_fm_95_9_fm96_london_on_ca_e4982eb8",
-      "title": "CFPL-FM 95.9 \"FM96\" London, ON",
-      "subtitle": "Active Rock",
-      "location": "Canada",
-      "genre": "Active Rock",
-      "countryCode": "CA",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://live.leanstream.co/CFPLFM-MP3"
-    },
-    {
       "id": "newen_del_lago_cl_4dec8772",
       "title": "Newen del Lago",
       "subtitle": "Retro Music",
@@ -28094,18 +28082,6 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://26733.live.streamtheworld.com/CKLKFMAAC_SC"
-    },
-    {
-      "id": "cjkr_97_5_power_97_winnipeg_mb_ca_674fb869",
-      "title": "CJKR 97.5 \"Power 97\" Winnipeg, MB",
-      "subtitle": "Active Rock",
-      "location": "Canada",
-      "genre": "Active Rock",
-      "countryCode": "CA",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://live.leanstream.co/CJKRFM-MP3"
     },
     {
       "id": "femenina_fm_cl_f3ee6759",
@@ -28828,18 +28804,6 @@
       "streamUrl": "https://93problems.com/api/radio/news-de/stream.aac"
     },
     {
-      "id": "cjni_news_95_7_halifax_ns_ca_f0a4e4aa",
-      "title": "CJNI \"News 95.7\" Halifax, NS",
-      "subtitle": "Halifax",
-      "location": "Canada",
-      "genre": "Halifax",
-      "countryCode": "CA",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "https://rogers-hls.leanstream.co/rogers/hal957.stream/playlist.m3u8"
-    },
-    {
       "id": "radio_paula_cl_97ac8f45",
       "title": "Radio Paula",
       "subtitle": "Pop",
@@ -28982,6 +28946,102 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://sonic.paulatina.co/8122/stream"
+    },
+    {
+      "id": "fiesta_102_7_fm_co_2cc2df3e",
+      "title": "Fiesta 102.7 FM",
+      "subtitle": "Crossover",
+      "location": "Colombia",
+      "genre": "Crossover",
+      "countryCode": "CO",
+      "language": "spanish",
+      "clickCount": 7,
+      "bitrate": 64,
+      "streamUrl": "https://server1.intermediacolombia.com:8008/stream"
+    },
+    {
+      "id": "13c_cl_268da850",
+      "title": "13C",
+      "subtitle": "Cultura",
+      "location": "Chile",
+      "genre": "Cultura",
+      "countryCode": "CL",
+      "language": "español chile",
+      "clickCount": 5,
+      "bitrate": 98,
+      "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/5c915497c6fd7c085b29169d/playlist.m3u8"
+    },
+    {
+      "id": "la_cometa_107_2_san_gil_co_f42a021b",
+      "title": "la cometa 107.2 san gil",
+      "subtitle": "Comunitaria",
+      "location": "Colombia",
+      "genre": "Comunitaria",
+      "countryCode": "CO",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://radiohd2.streaminghd.co:7150/stream"
+    },
+    {
+      "id": "cfmk_fm_96_3_big_fm_kingston_on_aac_stream_ca_7a1c28ae",
+      "title": "CFMK-FM 96.3 \"Big FM\" Kingston, ON (AAC Stream)",
+      "subtitle": "Classic Hits",
+      "location": "Canada",
+      "genre": "Classic Hits",
+      "countryCode": "CA",
+      "language": "english",
+      "clickCount": 4,
+      "bitrate": 57,
+      "streamUrl": "http://live.leanstream.co/CFMKFM"
+    },
+    {
+      "id": "vybz_syndicate_radio_rewind_ca_7f9e4d66",
+      "title": "Vybz Syndicate Radio - Rewind",
+      "subtitle": "Caribbean",
+      "location": "Canada",
+      "genre": "Caribbean",
+      "countryCode": "CA",
+      "language": "english",
+      "clickCount": 4,
+      "bitrate": 192,
+      "streamUrl": "https://azura-3892.az-streamingserver.com/listen/vybz_rewind_radio/radio.mp3"
+    },
+    {
+      "id": "cfoi_104_1_foi_fm_qu_bec_city_qu_bec_ca_a83371ad",
+      "title": "CFOI 104.1 \"Foi FM\" Québec City, Québec",
+      "subtitle": "Baptist",
+      "location": "Canada",
+      "genre": "Baptist",
+      "countryCode": "CA",
+      "language": "french",
+      "clickCount": 4,
+      "bitrate": 134,
+      "streamUrl": "https://cfoi.sermon.net/20591220/controller/link/action/playhls/type/live/id/100500/.m3u8"
+    },
+    {
+      "id": "radio_universitaria_de_la_serena_cl_713ec6c3",
+      "title": "Radio Universitaria de La Serena",
+      "subtitle": "Classical",
+      "location": "Chile",
+      "genre": "Classical",
+      "countryCode": "CL",
+      "language": "español chile",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://radio.cic.userena.cl/radio-uls"
+    },
+    {
+      "id": "crv_radio_vida_y_palabra_co_8eb95eec",
+      "title": "crv radio Vida y palabra",
+      "subtitle": "Cristiana",
+      "location": "Colombia",
+      "genre": "Cristiana",
+      "countryCode": "CO",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 64,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRV_VIDAYPALABRA_S01AAC.aac"
     }
   ]
 }

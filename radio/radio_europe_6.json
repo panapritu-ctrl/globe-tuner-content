@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -3300,19 +3300,6 @@
       "streamUrl": "https://nr6.newradio.it:19363/;",
       "location": "Friuli-Venezia Giulia, Italy",
       "genre": "Rock",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_studio_one_f1401942",
-      "title": "Radio Studio One",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.radiostudioone.it/favicon.ico",
-      "streamUrl": "https://be.server89.com:10998/stream",
-      "location": "Sardegna, Italy",
-      "genre": "Radio",
       "countryCode": "IT",
       "language": "italian",
       "clickCount": 0,
@@ -15487,19 +15474,6 @@
       "language": "dutch",
       "clickCount": 1,
       "bitrate": 160
-    },
-    {
-      "id": "rb2_radio_mitsy_bits_a9880831",
-      "title": "Radio Mitsy Bits",
-      "subtitle": "Radio",
-      "imageUrl": "https://mitsybits.nl/images/logo600.jpg",
-      "streamUrl": "https://radio.mitsybits.nl/live",
-      "location": "Utrecht, Utrecht, The Netherlands",
-      "genre": "Radio",
-      "countryCode": "NL",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 256
     },
     {
       "id": "rb2_radio_mitsy_bits_http_03eb7423",
@@ -28479,6 +28453,102 @@
       "clickCount": 4,
       "bitrate": 320,
       "streamUrl": "https://server7.radio-streams.net/proxy/radiomal/stream"
+    },
+    {
+      "id": "fm_italia_it_0e0622c5",
+      "title": "FM Italia",
+      "subtitle": "News",
+      "location": "Italy",
+      "genre": "News",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://stream5.xdevel.com/audio1s975817-360/stream/icecast.audio"
+    },
+    {
+      "id": "radio_relax_la_paris_md_6bf11333",
+      "title": "Radio Relax - à la Paris",
+      "subtitle": "Radio",
+      "location": "The Republic Of Moldova",
+      "genre": "Radio",
+      "countryCode": "MD",
+      "language": "french",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://radio2.dixi.md/listen/a_la_paris/stream.aac"
+    },
+    {
+      "id": "fm_italia_it_52ece4e9",
+      "title": "FM Italia",
+      "subtitle": "Adult Contemporary",
+      "location": "Italy",
+      "genre": "Adult Contemporary",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "http://onair7.xdevel.com:8700/;stream.nsv"
+    },
+    {
+      "id": "double_d_radio_it_fe1fbd66",
+      "title": "DOUBLE D RADIO",
+      "subtitle": "Dance",
+      "location": "Italy",
+      "genre": "Dance",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://s4.shoutitaly.com/listen/doubledradio/radio.mp3"
+    },
+    {
+      "id": "audiomastering_lt_lt_41670640",
+      "title": "Audiomastering.lt",
+      "subtitle": "Radio",
+      "location": "Lithuania",
+      "genre": "Radio",
+      "countryCode": "LT",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "http://radio.audiomastering.lt:8000/hq"
+    },
+    {
+      "id": "infinity_nl_1e84953b",
+      "title": "Infinity",
+      "subtitle": "Disco",
+      "location": "The Netherlands",
+      "genre": "Disco",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://cp.streampanel.nl/stream/infinity"
+    },
+    {
+      "id": "radio_fiemme_it_e0ee9a8b",
+      "title": "Radio Fiemme",
+      "subtitle": "Local Radio",
+      "location": "Italy",
+      "genre": "Local Radio",
+      "countryCode": "IT",
+      "language": "dialects",
+      "clickCount": 4,
+      "bitrate": 192,
+      "streamUrl": "https://nr14.newradio.it:8583/stream?ext=.mp3"
+    },
+    {
+      "id": "radio_bella_monella_it_21046f44",
+      "title": "Radio Bella&Monella",
+      "subtitle": "Radio",
+      "location": "Italy",
+      "genre": "Radio",
+      "countryCode": "IT",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://klasse1.fluidstream.eu/bella.mp3"
     }
   ]
 }

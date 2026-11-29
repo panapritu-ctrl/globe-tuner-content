@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "other",
   "stations": [
     {
@@ -3593,18 +3593,6 @@
       "streamUrl": "https://zyrmuuzd.beheerstream.nl:8048/stream"
     },
     {
-      "id": "radio_sud_be_4fe469ec",
-      "title": "Radio Sud",
-      "subtitle": "Radio",
-      "location": "Belgium",
-      "genre": "Radio",
-      "countryCode": "BE",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 128,
-      "streamUrl": "https://streaming.domainepublic.net/radiosud.mp3"
-    },
-    {
       "id": "truehouse_chill_ch_8265913f",
       "title": "Truehouse Chill",
       "subtitle": "Chillout+Lounge",
@@ -5343,18 +5331,6 @@
       "clickCount": 3,
       "bitrate": 64,
       "streamUrl": "http://usa7.fastcast4u.com/proxy/curtinfm?mp=%2F1"
-    },
-    {
-      "id": "radio_ninove_non_stop_hits_be_57fc406f",
-      "title": "Radio Ninove Non-Stop Hits",
-      "subtitle": "Hits",
-      "location": "Belgium",
-      "genre": "Hits",
-      "countryCode": "BE",
-      "language": "dutch",
-      "clickCount": 2,
-      "bitrate": 128,
-      "streamUrl": "https://nonstophits.streamer.radioninove.be/"
     },
     {
       "id": "ck_deejay_be_79aa6cb9",
@@ -8775,18 +8751,6 @@
       "clickCount": 9,
       "bitrate": 256,
       "streamUrl": "https://strm112.1.fm/loveclassics_mobile_mp3"
-    },
-    {
-      "id": "sleepscapes_rain_us_7f499243",
-      "title": "Sleepscapes |Rain",
-      "subtitle": "Ambient",
-      "location": "The United States Of America",
-      "genre": "Ambient",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 64,
-      "streamUrl": "https://stream.willstare.com:8850/;"
     },
     {
       "id": "181_fm_energy_93_euro_edm_us_a730d3ac",
@@ -17969,18 +17933,6 @@
       "streamUrl": "http://stream.rcs.revma.com/aguwyw7fkzzuv.mp3"
     },
     {
-      "id": "the_lighthouse_stream_us_a20f432b",
-      "title": "The Lighthouse Stream",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "https://listen.radioking.com/radio/940571/stream/1011996"
-    },
-    {
       "id": "620_wtmj_us_30bc093c",
       "title": "620 WTMJ",
       "subtitle": "Radio",
@@ -20343,18 +20295,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://sonic2.sistemahost.es/8068/stream"
-    },
-    {
-      "id": "rtvradio_80s_us_f05aace0",
-      "title": "RTVradio 80s",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "http://rtvradio.sytes.net:8000/top"
     },
     {
       "id": "89_1_widr_fm_us_f1f316e6",
@@ -27831,6 +27771,114 @@
       "clickCount": 4,
       "bitrate": 192,
       "streamUrl": "https://station.highfrequencyradio.org/listen/hfr/radio.mp3"
+    },
+    {
+      "id": "radio_latino_usa_us_f4258324",
+      "title": "Radio Latino Usa",
+      "subtitle": "Bachata",
+      "location": "The United States Of America",
+      "genre": "Bachata",
+      "countryCode": "US",
+      "language": "castellano. español",
+      "clickCount": 9,
+      "bitrate": 96,
+      "streamUrl": "https://s30.myradiostream.com/:29980/stream/2/listen.mp3"
+    },
+    {
+      "id": "nostalgie_camping_be_3cb3811a",
+      "title": "Nostalgie Camping",
+      "subtitle": "80'S",
+      "location": "Belgium",
+      "genre": "80'S",
+      "countryCode": "BE",
+      "language": "french",
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://n08-eu3.rcs.revma.com/8cshgmq4ehuvv?rj-ttl=5&rj-tok=AAABoiFaN-YArINC3ccMoTDQNQ"
+    },
+    {
+      "id": "noaa_weather_radio_wwg24_puget_sound_marine_us_c6db0d9d",
+      "title": "NOAA Weather Radio WWG24 Puget Sound Marine",
+      "subtitle": "Weather Radio",
+      "location": "The United States Of America",
+      "genre": "Weather Radio",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 32,
+      "streamUrl": "https://wxradio.bobc.io/stream/WWG24"
+    },
+    {
+      "id": "music_radio_funky_house_fr_9ce5ea5d",
+      "title": "Music Radio Funky House",
+      "subtitle": "Dance",
+      "location": "France",
+      "genre": "Dance",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://radio.musicradio.ai/listen/music_radio_funky_house/radio.mp3"
+    },
+    {
+      "id": "universal_health_radio_fran_ais_fr_0101ee71",
+      "title": "Universal Health Radio (Français)",
+      "subtitle": "Cdc",
+      "location": "France",
+      "genre": "Cdc",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://radio.universalhealthradio.org/uhr-fr.mp3"
+    },
+    {
+      "id": "santa_s_north_pole_radio_stupid_potato_us_d527c93b",
+      "title": "Santa's North Pole Radio | Stupid Potato",
+      "subtitle": "Christmas",
+      "location": "The United States Of America",
+      "genre": "Christmas",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stupidpotato.com/north-pole-radio/live"
+    },
+    {
+      "id": "israkidradio_fr_37f9faaf",
+      "title": "IsraKidRadio",
+      "subtitle": "Israeli Music",
+      "location": "France",
+      "genre": "Israeli Music",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://israkidradio.com/radio.mp3"
+    },
+    {
+      "id": "ulia_radio_fr_fe325ce8",
+      "title": "Ulia.Radio",
+      "subtitle": "Radio",
+      "location": "France",
+      "genre": "Radio",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://audio.opensky.radio:8082/flac"
+    },
+    {
+      "id": "93_5_kday_hip_hop_back_in_the_day_us_dabbc140",
+      "title": "93.5 KDAY - Hip-Hop Back in the Day",
+      "subtitle": "Classic",
+      "location": "The United States Of America",
+      "genre": "Classic",
+      "countryCode": "US",
+      "language": "american english",
+      "clickCount": 5,
+      "bitrate": 48,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KDAYFMAAC_SC"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -11056,19 +11056,6 @@
       "language": "rus",
       "clickCount": 3,
       "bitrate": 328
-    },
-    {
-      "id": "rb2_104_9_fm_260400b8",
-      "title": "Радио МСС Владикавказ 104.9 FM",
-      "subtitle": "15, Music",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241120_195740172.jpg?alt=media&token=535ef69e-3d10-4300-8255-1a4b83ad5680",
-      "streamUrl": "http://85.172.206.196:8000/radio",
-      "location": "The Russian Federation",
-      "genre": "15",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 0,
-      "bitrate": 96
     },
     {
       "id": "rb2_radio_mayak_9614aa8d",
@@ -25443,18 +25430,6 @@
       "streamUrl": "https://stream.bauermedia.sk/najkrajsie-sladaky-hi.aac"
     },
     {
-      "id": "ax_radio_ua_a3b5832c",
-      "title": "Ax Radio!",
-      "subtitle": "Dance",
-      "location": "Ukraine",
-      "genre": "Dance",
-      "countryCode": "UA",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "https://m.axradio.net/stream.mp3"
-    },
-    {
       "id": "zuno_radio_ru_20ae801e",
       "title": "ZUNO-RADIO",
       "subtitle": "Radio",
@@ -26343,18 +26318,6 @@
       "streamUrl": "http://79.120.39.202:8002/eurodance"
     },
     {
-      "id": "golden_hits_ua_e710237c",
-      "title": "Радіо Київстар Golden Hits",
-      "subtitle": "256 Kbit/S",
-      "location": "Ukraine",
-      "genre": "256 Kbit/S",
-      "countryCode": "UA",
-      "language": "ukranian",
-      "clickCount": 5,
-      "bitrate": 281,
-      "streamUrl": "https://radio.kyivstar.ua/stream/gold/master.m3u8"
-    },
-    {
       "id": "radio_caprice_modern_classical_ru_db3a2711",
       "title": "Radio Caprice - Modern Classical",
       "subtitle": "Classical",
@@ -26533,6 +26496,78 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://stream5.radiogoose.ru/listen/bigroom/play"
+    },
+    {
+      "id": "ax_radio_ua_a3b5832c",
+      "title": "Ax Radio!",
+      "subtitle": "Dance",
+      "location": "Ukraine",
+      "genre": "Dance",
+      "countryCode": "UA",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://m.axradio.net/stream.mp3"
+    },
+    {
+      "id": "station_ru_6aecc3f7",
+      "title": "Радио Мелодия",
+      "subtitle": "Old Time Radio",
+      "location": "The Russian Federation",
+      "genre": "Old Time Radio",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 7,
+      "bitrate": 64,
+      "streamUrl": "http://stream64.melodiafm.spb.ru:8000/melodia64"
+    },
+    {
+      "id": "rockfm_ru_progressive_ru_68517b6c",
+      "title": "rockfm.ru progressive",
+      "subtitle": "Progressive Rock",
+      "location": "The Russian Federation",
+      "genre": "Progressive Rock",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://jfm1.hostingradio.ru:14536/prog.mp3"
+    },
+    {
+      "id": "bam_bam_radio_all_shades_of_house_si_ed77f2f1",
+      "title": "bAm BaM RADIO - All shades of house",
+      "subtitle": "Club",
+      "location": "Slovenia",
+      "genre": "Club",
+      "countryCode": "SI",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 320,
+      "streamUrl": "https://stream.laidbackvib.es:8888/320"
+    },
+    {
+      "id": "golden_hits_ua_e710237c",
+      "title": "Радіо Київстар Golden Hits",
+      "subtitle": "256 Kbit/S",
+      "location": "Ukraine",
+      "genre": "256 Kbit/S",
+      "countryCode": "UA",
+      "language": "ukranian",
+      "clickCount": 6,
+      "bitrate": 281,
+      "streamUrl": "https://radio.kyivstar.ua/stream/gold/master.m3u8"
+    },
+    {
+      "id": "radio_z_ri_i_shtimes_xk_f02405a7",
+      "title": "Radio Zëri i Shtimes",
+      "subtitle": "Kosova",
+      "location": "Kosovo",
+      "genre": "Kosova",
+      "countryCode": "XK",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 48,
+      "streamUrl": "http://radio.1dhe1.com:8090/stream"
     }
   ]
 }

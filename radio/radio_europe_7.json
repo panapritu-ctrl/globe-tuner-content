@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -9453,19 +9453,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_radio_cuv_ntul_vie_ii_b6097ca8",
-      "title": "Radio Cuvântul Vieții",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://ssl.asculta.live:8288/stream",
-      "location": "Cluj Napoca, Romania",
-      "genre": "Radio",
-      "countryCode": "RO",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_radio_da_1977d753",
       "title": "Radio DA",
       "subtitle": "Dance, Dance Pop",
@@ -12036,19 +12023,6 @@
       "countryCode": "RO",
       "language": "romania",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_unique_romania_6bfa20f3",
-      "title": "Unique Romania",
-      "subtitle": "Clubbing, Dance",
-      "imageUrl": "https://play-lh.googleusercontent.com/m486Pkyll0C_1TmZYdZlMY04YxAWfAoMvR5EWMCM4flZYYmXEaYU-C6XtsSIteHfbb2R",
-      "streamUrl": "http://listen.radiounique.ro:8106/stream",
-      "location": "Romania",
-      "genre": "Clubbing",
-      "countryCode": "RO",
-      "language": "romania",
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -15242,19 +15216,6 @@
       "genre": "Hip-Hop",
       "countryCode": "RU",
       "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/128"
-    },
-    {
-      "id": "rb2_101_ru_mylene_farmer_54747d7d",
-      "title": "101.ru Mylene Farmer",
-      "subtitle": "64Kbps, Aac",
-      "imageUrl": "",
-      "streamUrl": "https://srv01.gpmradio.ru:8443/stream/pro/aac/64/166",
-      "location": "Web, The Russian Federation",
-      "genre": "64Kbps",
-      "countryCode": "RU",
-      "language": "english",
-      "clickCount": 2,
-      "bitrate": 64
     },
     {
       "id": "rb2_101_ru_robbie_williams_a5cab1e8",
@@ -21313,18 +21274,6 @@
       "streamUrl": "https://sluchaj2.radiopark.biz.pl:8443/tpsapp"
     },
     {
-      "id": "rfm_jazzy_pt_3dc412fe",
-      "title": "RFM JAZZY",
-      "subtitle": "Jazz",
-      "location": "Portugal",
-      "genre": "Jazz",
-      "countryCode": "PT",
-      "language": "portuguese",
-      "clickCount": 3,
-      "bitrate": 64,
-      "streamUrl": "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
-    },
-    {
       "id": "soundvibe_radio_ro_df204fda",
       "title": "SoundVibe Radio",
       "subtitle": "Afro House",
@@ -22943,18 +22892,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "http://stream2.nmih.hu:4120/live.mp3"
-    },
-    {
-      "id": "radio_zodiak_pl_7246add1",
-      "title": "Radio Zodiak",
-      "subtitle": "Love",
-      "location": "Poland",
-      "genre": "Love",
-      "countryCode": "PL",
-      "language": "polish",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://fire.doscast.com/8084/stream"
     },
     {
       "id": "radio_noise_opera_ro_f5beec88",
@@ -26447,6 +26384,102 @@
       "clickCount": 4,
       "bitrate": 320,
       "streamUrl": "https://s1.free-shoutcast.com/stream/18150"
+    },
+    {
+      "id": "tranquila_manele_rom_nia_ro_b86a2c4d",
+      "title": "Tranquila Manele România",
+      "subtitle": "Manele",
+      "location": "Romania",
+      "genre": "Manele",
+      "countryCode": "RO",
+      "language": "romania",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://live.radiotranquila.net:8032/stream"
+    },
+    {
+      "id": "power_fm_romania_ro_6d615a68",
+      "title": "Power FM Romania",
+      "subtitle": "Chat",
+      "location": "Romania",
+      "genre": "Chat",
+      "countryCode": "RO",
+      "language": "romania",
+      "clickCount": 9,
+      "bitrate": 256,
+      "streamUrl": "https://powerfm.radioca.st/stream"
+    },
+    {
+      "id": "marionet_online_radio_ro_b0c8958c",
+      "title": "Marionet Online Radio",
+      "subtitle": "Classic Rock",
+      "location": "Romania",
+      "genre": "Classic Rock",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://stream.clever-host.ro/8006/stream"
+    },
+    {
+      "id": "radio_s_upsk_polskie_radio_koszalin_pl_2c1be6d9",
+      "title": "Radio Słupsk (Polskie Radio Koszalin)",
+      "subtitle": "Local",
+      "location": "Poland",
+      "genre": "Local",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "http://stream4.nadaje.com:10334/"
+    },
+    {
+      "id": "stil_rom_nia_radio_stil_manele_ro_4289fb71",
+      "title": "Stil România -Radio Stil Manele",
+      "subtitle": "Manele",
+      "location": "Romania",
+      "genre": "Manele",
+      "countryCode": "RO",
+      "language": "romania",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://mp3.radiostill.ro:8888/stream"
+    },
+    {
+      "id": "101_ru_mylene_farmer_ru_9b95316b",
+      "title": "101.ru Mylene Farmer",
+      "subtitle": "64Kbps",
+      "location": "The Russian Federation",
+      "genre": "64Kbps",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 64,
+      "streamUrl": "https://srv01.gpmradio.ru:8443/stream/pro/aac/64/166"
+    },
+    {
+      "id": "squad_radio_flore_ti_cj_ro_b815ad9d",
+      "title": "Squad Radio -Florești CJ",
+      "subtitle": "Alternative",
+      "location": "Romania",
+      "genre": "Alternative",
+      "countryCode": "RO",
+      "language": "română",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://a7.asurahosting.com:8190/radio.mp3"
+    },
+    {
+      "id": "radio_click_romania_ro_f820382a",
+      "title": "Radio Click Romania",
+      "subtitle": "Oldies",
+      "location": "Romania",
+      "genre": "Oldies",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://live.radioclick.ro:8008/radio.mp3"
     }
   ]
 }

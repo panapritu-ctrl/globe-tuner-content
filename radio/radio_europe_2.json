@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-28T06:20:02Z",
+  "updated": "2026-11-29T05:36:52Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -34384,18 +34384,6 @@
       "streamUrl": "http://acidjazz.stream.laut.fm/acidjazz?t302=2019-05-18_21-11-59&uuid=b8563a96-26f5-4d6c-8496-650129c3c798"
     },
     {
-      "id": "dr_p3_aac_dk_c42bfd7b",
-      "title": "DR P3 (AAC)",
-      "subtitle": "Pop",
-      "location": "Denmark",
-      "genre": "Pop",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 9,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p3/masterab.m3u8"
-    },
-    {
       "id": "christmas_by_rautemusik_de_3d8bb45b",
       "title": "Christmas by Rautemusik",
       "subtitle": "Christmas Music",
@@ -34574,18 +34562,6 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "https://drliveradio2.akamaized.net/hls/live/2118698/p8/playlist-320000.m3u8"
-    },
-    {
-      "id": "dr_p4_fyn_aac_dk_50d1da47",
-      "title": "DR P4 Fyn (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 4,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8"
     },
     {
       "id": "nyhedstjek_dk_dk_d809dec7",
@@ -35546,6 +35522,126 @@
       "clickCount": 4,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
+    },
+    {
+      "id": "dr_p3_aac_dk_c42bfd7b",
+      "title": "DR P3 (AAC)",
+      "subtitle": "Pop",
+      "location": "Denmark",
+      "genre": "Pop",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 12,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p3/masterab.m3u8"
+    },
+    {
+      "id": "antenne_schlager_weihnachten_de_239a2259",
+      "title": "Antenne Schlager Weihnachten",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://stream.antenne-schlager.de/weihnachten/mp3-192/stream.antenne-schlager.de/"
+    },
+    {
+      "id": "mediatop_radio_de_95e56ec8",
+      "title": "Mediatop Radio",
+      "subtitle": "Offener Kanal",
+      "location": "Germany",
+      "genre": "Offener Kanal",
+      "countryCode": "DE",
+      "language": "deutch",
+      "clickCount": 6,
+      "bitrate": 160,
+      "streamUrl": "https://live.medienanstalt-mv.de/live160"
+    },
+    {
+      "id": "raute_musik_happyhardcore_de_51f6df08",
+      "title": "Raute Musik HappyHardcore",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://happyhardcore-high.rautemusik.fm/"
+    },
+    {
+      "id": "2_liga_spiel_3_sportschau_de_3bcd9a6d",
+      "title": "2. Liga Spiel 3 - Sportschau",
+      "subtitle": "Bundesliga",
+      "location": "Germany",
+      "genre": "Bundesliga",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://dispatcher.rndfnk.com/wdr/sportschau/liga2spiel3/mp3/128/stream.mp3"
+    },
+    {
+      "id": "mabu_beatz_radio_techno_de_0da913a8",
+      "title": "MABU Beatz Radio - Techno",
+      "subtitle": "Techno",
+      "location": "Germany",
+      "genre": "Techno",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://audio.mabu-beatz-radio.com:8003/techno"
+    },
+    {
+      "id": "dr_p4_fyn_aac_dk_50d1da47",
+      "title": "DR P4 Fyn (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 5,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8"
+    },
+    {
+      "id": "arabella_kuschelpop_de_704a03e3",
+      "title": "Arabella Kuschelpop",
+      "subtitle": "Love Songs",
+      "location": "Germany",
+      "genre": "Love Songs",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://live.stream.radioarabella.de/radioarabella-kuschelpop/stream/mp3?aggregator=aramuc"
+    },
+    {
+      "id": "dr_p2_aac_dk_0aeeaf1d",
+      "title": "DR P2 (AAC)",
+      "subtitle": "Radio",
+      "location": "Denmark",
+      "genre": "Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 4,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p2/masterab.m3u8"
+    },
+    {
+      "id": "dr_p4_syd_aac_dk_74eaa8c5",
+      "title": "DR P4 Syd (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 4,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4syd/masterab.m3u8"
     }
   ]
 }
