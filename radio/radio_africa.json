@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-29T05:36:52Z",
+  "updated": "2026-11-30T06:08:04Z",
   "region": "africa",
   "stations": [
     {
@@ -415,19 +415,6 @@
       "language": null,
       "clickCount": 2,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_rte_radio_educativa_df690da2",
-      "title": "RTE – Radio Educativa",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.balai.cv/wp-content/uploads/2021/10/w_RTE.png",
-      "streamUrl": "https://a13.my-control-panel.com/listen/rte/radio.mp3",
-      "location": "Cabo Verde",
-      "genre": "Radio",
-      "countryCode": "CV",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 192
     },
     {
       "id": "rb_radio_atlantico_65e8c590",
@@ -9101,18 +9088,6 @@
       "streamUrl": "https://eagle7fm-atunwadigital.streamguys1.com/eagle7fm"
     },
     {
-      "id": "sodais_tn_9b6f1ee8",
-      "title": "Sodais",
-      "subtitle": "Classical",
-      "location": "Tunisia",
-      "genre": "Classical",
-      "countryCode": "TN",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 128,
-      "streamUrl": "https://backup.qurango.net/radio/abdulrahman_alsudaes"
-    },
-    {
       "id": "bond_92_9_fm_ng_2986e51d",
       "title": "Bond 92.9 FM",
       "subtitle": "Radio",
@@ -14523,6 +14498,66 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "http://purefm.atunwadigital.streamguys1.com/purefm"
+    },
+    {
+      "id": "gowaya_radio_eg_c642db51",
+      "title": "Gowaya Radio | راديو جوّايا",
+      "subtitle": "Arabic",
+      "location": "Egypt",
+      "genre": "Arabic",
+      "countryCode": "EG",
+      "language": "arabic",
+      "clickCount": 16,
+      "bitrate": 0,
+      "streamUrl": "https://radio.gowayaband.com/live.mp3"
+    },
+    {
+      "id": "sodais_tn_9b6f1ee8",
+      "title": "Sodais",
+      "subtitle": "Classical",
+      "location": "Tunisia",
+      "genre": "Classical",
+      "countryCode": "TN",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://backup.qurango.net/radio/abdulrahman_alsudaes"
+    },
+    {
+      "id": "radio_waumini_88_3fm_ke_4e683420",
+      "title": "Radio Waumini 88.3FM",
+      "subtitle": "Radio",
+      "location": "Kenya",
+      "genre": "Radio",
+      "countryCode": "KE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "http://stream.zeno.fm/gvk894g072quv"
+    },
+    {
+      "id": "sota_fm_malanville_bj_416af7e2",
+      "title": "Sota FM Malanville",
+      "subtitle": "Radio",
+      "location": "Benin",
+      "genre": "Radio",
+      "countryCode": "BJ",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://stream-158.zeno.fm/5germze1b5zuv"
+    },
+    {
+      "id": "camp_joy_revival_radio_cm_162992ca",
+      "title": "Camp Joy Revival Radio",
+      "subtitle": "Cameroon",
+      "location": "Cameroon",
+      "genre": "Cameroon",
+      "countryCode": "CM",
+      "language": "english",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://stream.campjoycameroon.org/live"
     }
   ]
 }

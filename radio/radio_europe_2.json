@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-29T05:36:52Z",
+  "updated": "2026-11-30T06:08:04Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -19181,19 +19181,6 @@
       "countryCode": "DE"
     },
     {
-      "id": "rb2_radio_flora_5c4b6346",
-      "title": "radio flora",
-      "subtitle": "Community Radio, Freies Radio",
-      "imageUrl": "https://radioflora.de/wp-content/uploads/2018/07/flora-logo-3.png",
-      "streamUrl": "https://radioflora.de:8443/stream/live192.mp3",
-      "location": "Niedersachsen, Germany",
-      "genre": "Community Radio",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 1,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_radiodj_09112d0c",
       "title": "radioDJ",
       "subtitle": "2000Er, 2000S",
@@ -23596,19 +23583,6 @@
       "bitrate": 96
     },
     {
-      "id": "rb2_cadena100_6757ab04",
-      "title": "Cadena100",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.cadena100.es/estaticos/apple-touch-icon-192x192.png",
-      "streamUrl": "https://cadena100-cope.flumotion.com/playlist.m3u8",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 3,
-      "bitrate": 64
-    },
-    {
       "id": "cafe_mambo_ibiza_radio_es_450a51",
       "title": "Cafe Mambo Ibiza Radio",
       "subtitle": "Dj Sets",
@@ -27482,18 +27456,6 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "https://absolut-relax.live-sm.absolutradio.de/absolut-relax"
-    },
-    {
-      "id": "evosonic_radio_de_0b860ce8",
-      "title": "Evosonic Radio",
-      "subtitle": "Acid",
-      "location": "Germany",
-      "genre": "Acid",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 256,
-      "streamUrl": "https://stream.evosonic.de/"
     },
     {
       "id": "rundfunkautist_de_ae7b99f4",
@@ -35642,6 +35604,102 @@
       "clickCount": 4,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4syd/masterab.m3u8"
+    },
+    {
+      "id": "metropol_fm_stuttgart_de_0ab72156",
+      "title": "Metropol FM (Stuttgart)",
+      "subtitle": "Turkish Music",
+      "location": "Germany",
+      "genre": "Turkish Music",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 16,
+      "bitrate": 0,
+      "streamUrl": "https://metropolfm.streamabc.net/77-mfmstuttgart-mp3-256-1401640?sABC=69n35r75%230%23759014699s404754o2p8p1q4q62r578p%23enqvbfcurer&aw_0_1st.playerid=radiosphere&amsparams=playerid:radiosphere;skey:1772314229"
+    },
+    {
+      "id": "star_fm_hardrock_de_206ca0c2",
+      "title": "Star FM Hardrock",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "deutsch fränkisch",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://stream.starfm.de/hardrock/mp3-192/iradio"
+    },
+    {
+      "id": "modul303_mp3_160k_de_b2d9933c",
+      "title": "Modul303 [MP3 160k]",
+      "subtitle": "Ambient",
+      "location": "Germany",
+      "genre": "Ambient",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "http://libretime.modul303.com:8000/normal"
+    },
+    {
+      "id": "hardjasp_de_c35f1b75",
+      "title": "HardJasp",
+      "subtitle": "Hardstyle",
+      "location": "Germany",
+      "genre": "Hardstyle",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://listen.nobexradio.com/station_hardjasp"
+    },
+    {
+      "id": "ucb_dk_c1be93ae",
+      "title": "UCB",
+      "subtitle": "Christian",
+      "location": "Denmark",
+      "genre": "Christian",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://s2.radio.co/s6f04f551c/listen"
+    },
+    {
+      "id": "ewtn_europe_de_f720cd15",
+      "title": "EWTN Europe",
+      "subtitle": "Catholic",
+      "location": "Germany",
+      "genre": "Catholic",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 4671,
+      "streamUrl": "https://cdn3.wowza.com/1/T2NXeHF6UGlGbHY3/WFluRldQ/hls/live/playlist.m3u8"
+    },
+    {
+      "id": "m_ggelseewelle_de_531b06ba",
+      "title": "Müggelseewelle",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "deutch",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://listen.radioking.com/radio/821596/stream/890601"
+    },
+    {
+      "id": "fluxfm_santaflux_de_e97742e3",
+      "title": "FluxFM - SantaFlux",
+      "subtitle": "Christmas",
+      "location": "Germany",
+      "genre": "Christmas",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://streams.fluxfm.de/event04/mp3-128/audio/"
     }
   ]
 }

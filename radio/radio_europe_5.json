@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-29T05:36:52Z",
+  "updated": "2026-11-30T06:08:04Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -4814,19 +4814,6 @@
       "countryCode": "GR",
       "language": "greek",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_sfera_kids_df231d5e",
-      "title": "Sfera Kids",
-      "subtitle": "Kids’ Party Music",
-      "imageUrl": "https://static.app.sfera.gr/radios/61c052dae643494d49ac04d2/kid-radio-1655793766318.jpg",
-      "streamUrl": "https://politismedia-sec3.live24.gr/sfera1022kids",
-      "location": "Athens, Greece",
-      "genre": "Kids’ Party Music",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -16735,19 +16722,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_raidi_r_r_b370d015",
-      "title": "Raidió Rí-Rá",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.rrr.ie/wp24/wp-content/uploads/2024/07/RiRa-LARGE-Trans-Back-768x415.png",
-      "streamUrl": "http://icy-zurich.mpbnl.nl/rrr",
-      "location": "Ireland",
-      "genre": "Radio",
-      "countryCode": "IE",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 320
-    },
-    {
       "id": "rb2_raidi_na_life_96157e6f",
       "title": "Raidió na Life",
       "subtitle": "Community",
@@ -22468,19 +22442,6 @@
       "streamUrl": "http://onair18.xdevel.com:8128/listen.pls"
     },
     {
-      "id": "rb2_radio_aelle_a868f1f6",
-      "title": "Radio Aelle",
-      "subtitle": "Dance, Pop",
-      "imageUrl": "",
-      "streamUrl": "https://be.server89.com/8012/stream",
-      "location": "Lazio, Italy",
-      "genre": "Dance",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_radio_agor_21_9630278e",
       "title": "Radio Agorà 21",
       "subtitle": "Adult Contemporary, Orbassano",
@@ -27765,18 +27726,6 @@
       "streamUrl": "http://str01.fluidstream.net/rtt.mp3"
     },
     {
-      "id": "radiozora_hu_f1bf3865",
-      "title": "RadiOzora",
-      "subtitle": "Darkpsy",
-      "location": "Hungary",
-      "genre": "Darkpsy",
-      "countryCode": "HU",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 192,
-      "streamUrl": "http://trance.out.airtime.pro:8000/trance_a"
-    },
-    {
       "id": "euphonic_moments_radio_hu_71385c5e",
       "title": "Euphonic Moments Radio",
       "subtitle": "Ambient",
@@ -28903,6 +28852,78 @@
       "clickCount": 4,
       "bitrate": 192,
       "streamUrl": "https://s41.myradiostream.com/:28554/listen.mp3?nocache=1669310210"
+    },
+    {
+      "id": "oxygen_xmas_320_hu_08b40419",
+      "title": "Oxygen Xmas (320)",
+      "subtitle": "Christmas",
+      "location": "Hungary",
+      "genre": "Christmas",
+      "countryCode": "HU",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 160,
+      "streamUrl": "https://oxygenmusic.hu:8000/xmas_320"
+    },
+    {
+      "id": "radio_leon_roma_it_3bfec8b2",
+      "title": "RADIO LEON ROMA",
+      "subtitle": "General",
+      "location": "Italy",
+      "genre": "General",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://nr14.newradio.it:8551/stream"
+    },
+    {
+      "id": "radio_punto_sud_it_8e3b2bfd",
+      "title": "RADIO PUNTO SUD",
+      "subtitle": "General",
+      "location": "Italy",
+      "genre": "General",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "http://167.114.103.39:8940/stream"
+    },
+    {
+      "id": "ellinadiko_fm_gr_d7fc5e6d",
+      "title": "Ellinadiko FM",
+      "subtitle": "Greek Music",
+      "location": "Greece",
+      "genre": "Greek Music",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "http://ellinadikofm.gr:8020/stream"
+    },
+    {
+      "id": "radio_sjeverni_fm_hr_805392e1",
+      "title": "Radio Sjeverni FM",
+      "subtitle": "Radio",
+      "location": "Croatia",
+      "genre": "Radio",
+      "countryCode": "HR",
+      "language": "croatian",
+      "clickCount": 4,
+      "bitrate": 192,
+      "streamUrl": "https://live.sjeverni.fm/radio/8000/radio.mp3?utm_source=chatgpt.com"
+    },
+    {
+      "id": "radioone_chillout_hu_8763a65e",
+      "title": "RadioOne - Chillout",
+      "subtitle": "Ambient",
+      "location": "Hungary",
+      "genre": "Ambient",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://stream.radioone.hu/ch4"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-29T05:36:52Z",
+  "updated": "2026-11-30T06:08:03Z",
   "region": "asia",
   "part": 2,
   "of": 3,
@@ -7219,15 +7219,6 @@
       "language": "bahasa indonesia",
       "clickCount": 0,
       "bitrate": 48
-    },
-    {
-      "id": "joint_radio_beat_trance_il",
-      "title": "#joint radio Beat Trance",
-      "subtitle": "Ambient / Edm",
-      "location": "Tel Aviv, Israel",
-      "genre": "Electronic",
-      "countryCode": "IL",
-      "streamUrl": "https://jointil.com/stream-beat"
     },
     {
       "id": "joint_radio_blues_rock_il_13d86f",
@@ -27125,18 +27116,6 @@
       "streamUrl": "https://serverkw.quran-uni.com:8332/;"
     },
     {
-      "id": "nhk_world_radio_korean_jp_4102a9df",
-      "title": "NHK World Radio (Korean)",
-      "subtitle": "Education",
-      "location": "Japan",
-      "genre": "Education",
-      "countryCode": "JP",
-      "language": "korean",
-      "clickCount": 23,
-      "bitrate": 66,
-      "streamUrl": "https://master.nhkworld.jp/nhkworld-radio/playlist/rs1/live.m3u8"
-    },
-    {
       "id": "prayer_radio_il_858819d4",
       "title": "????? ?????? - Prayer Radio",
       "subtitle": "Arabic",
@@ -27147,18 +27126,6 @@
       "clickCount": 8,
       "bitrate": 128,
       "streamUrl": "https://radio.sandrokob.online/stream"
-    },
-    {
-      "id": "nhk_world_radio_7_jp_d1debb14",
-      "title": "NHK WORLD RADIO 7",
-      "subtitle": "International",
-      "location": "Japan",
-      "genre": "International",
-      "countryCode": "JP",
-      "language": null,
-      "clickCount": 8,
-      "bitrate": 66,
-      "streamUrl": "https://master.nhkworld.jp/nhkworld-radio/playlist/rs2/live.m3u8"
     },
     {
       "id": "sunan_abu_dawud_english_13_24_kw_57e03c5c",
@@ -27255,18 +27222,6 @@
       "clickCount": 4,
       "bitrate": 80,
       "streamUrl": "https://radio.gjfm.my.id/listen/gjfm/siaran"
-    },
-    {
-      "id": "sbs_power_fm_kr_412f0c74",
-      "title": "SBS Power FM",
-      "subtitle": "Radio",
-      "location": "The Republic Of Korea",
-      "genre": "Radio",
-      "countryCode": "KR",
-      "language": "korean",
-      "clickCount": 97,
-      "bitrate": 146,
-      "streamUrl": "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTQ5MTQ0MDksInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6Ijg1OGY2NDc2LTAyNjctNGM4Ni04NzQyLWIyOTEwZjIxODg4OCIsImlhdCI6MTc5NDg3MTIwOX0.SC0Lh7pPAxHr77VbpYs938Q9XWa9QdjrsMtvK5GxFyw"
     },
     {
       "id": "shabro_ir_92841900",
@@ -28287,6 +28242,90 @@
       "clickCount": 7,
       "bitrate": 1443,
       "streamUrl": "https://stream.vrstv.jp/"
+    },
+    {
+      "id": "nhk_world_radio_korean_jp_4102a9df",
+      "title": "NHK World Radio (Korean)",
+      "subtitle": "Education",
+      "location": "Japan",
+      "genre": "Education",
+      "countryCode": "JP",
+      "language": "korean",
+      "clickCount": 22,
+      "bitrate": 66,
+      "streamUrl": "https://master.nhkworld.jp/nhkworld-radio/playlist/rs1/live.m3u8"
+    },
+    {
+      "id": "greek_laika_nonstop_radio_cy_b317be82",
+      "title": "Greek Laika Nonstop Radio",
+      "subtitle": "Classic Hits",
+      "location": "Cyprus",
+      "genre": "Classic Hits",
+      "countryCode": "CY",
+      "language": "greek",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://radio.greeklaika.com/listen/greek_laika_nonstop_radio/radio.mp3"
+    },
+    {
+      "id": "radiks_fm_semarang_id_b7bc1fd8",
+      "title": "RADIKS FM SEMARANG",
+      "subtitle": "Dangdut",
+      "location": "Indonesia",
+      "genre": "Dangdut",
+      "countryCode": "ID",
+      "language": "indonesian",
+      "clickCount": 8,
+      "bitrate": 64,
+      "streamUrl": "https://i.klikhost.com:9620/stream"
+    },
+    {
+      "id": "radio_salafy_situbondo_id_0dd00feb",
+      "title": "Radio Salafy Situbondo",
+      "subtitle": "Islam",
+      "location": "Indonesia",
+      "genre": "Islam",
+      "countryCode": "ID",
+      "language": "indonesian",
+      "clickCount": 7,
+      "bitrate": 32,
+      "streamUrl": "https://radioma.my.id/proxy/salafysitubondo/stream"
+    },
+    {
+      "id": "nindy_radio_98_2_fm_id_65803273",
+      "title": "Nindy Radio 98.2 FM",
+      "subtitle": "Alternative",
+      "location": "Indonesia",
+      "genre": "Alternative",
+      "countryCode": "ID",
+      "language": "english",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "http://radio.garden/api/ara/content/listen/823zxnHk/channel.mp3"
+    },
+    {
+      "id": "bhasa_fm_id_c720a388",
+      "title": "Bhasa FM",
+      "subtitle": "Situbondo",
+      "location": "Indonesia",
+      "genre": "Situbondo",
+      "countryCode": "ID",
+      "language": "indonesian",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://c1.siar.us:10888/stream"
+    },
+    {
+      "id": "nhk_world_radio_7_jp_d1debb14",
+      "title": "NHK WORLD RADIO 7",
+      "subtitle": "International",
+      "location": "Japan",
+      "genre": "International",
+      "countryCode": "JP",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 66,
+      "streamUrl": "https://master.nhkworld.jp/nhkworld-radio/playlist/rs2/live.m3u8"
     }
   ]
 }

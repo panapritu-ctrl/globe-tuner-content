@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-29T05:36:52Z",
+  "updated": "2026-11-30T06:08:03Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -327,15 +327,6 @@
       "language": "angol",
       "clickCount": 2,
       "bitrate": 128
-    },
-    {
-      "id": "88_6_classic_rock_at_9645d9",
-      "title": "88.6 Classic Rock",
-      "subtitle": "Classic Rock",
-      "location": "Vienna, Austria",
-      "genre": "Classic Rock",
-      "countryCode": "AT",
-      "streamUrl": "http://radio886.at/streams/88.6_Classic_Rock/mp3"
     },
     {
       "id": "88_6_hard_rock_at_d0d9c0",
@@ -35312,6 +35303,90 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://mix106.stream.laut.fm/mix106"
+    },
+    {
+      "id": "88_6_classic_rock_at_6c087217",
+      "title": "88.6 Classic Rock",
+      "subtitle": "Classic Rock",
+      "location": "Austria",
+      "genre": "Classic Rock",
+      "countryCode": "AT",
+      "language": "german",
+      "clickCount": 32,
+      "bitrate": 128,
+      "streamUrl": "http://radio886.at/streams/88.6_Classic_Rock/mp3"
+    },
+    {
+      "id": "ffn_tannenbaum_de_9c9f8b45",
+      "title": "ffn Tannenbaum",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://stream.ffn.de/tannenbaum/mp3-192/"
+    },
+    {
+      "id": "radio_paloma_weihnachts_schlager_stream_de_dba7275d",
+      "title": "Radio Paloma Weihnachts-Schlager Stream",
+      "subtitle": "Weihnachts-Schlager",
+      "location": "Germany",
+      "genre": "Weihnachts-Schlager",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://pool.radiopaloma.de/RP-XMAS.mp3"
+    },
+    {
+      "id": "rundfunk_kombinat_sachsen_320kbps_de_de1b9162",
+      "title": "Rundfunk-Kombinat Sachsen (320kbps)",
+      "subtitle": "Bürgerradio",
+      "location": "Germany",
+      "genre": "Bürgerradio",
+      "countryCode": "DE",
+      "language": "czech",
+      "clickCount": 7,
+      "bitrate": 320,
+      "streamUrl": "http://stream0.datenkollektiv.net/rfk"
+    },
+    {
+      "id": "gong_97_1_billy_billmaier_show_de_839001d5",
+      "title": "Gong 97.1 Billy Billmaier Show",
+      "subtitle": "Classic Rock",
+      "location": "Germany",
+      "genre": "Classic Rock",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://frontend.streamonkey.net/fhn-gong971billybillmaier/stream/mp3"
+    },
+    {
+      "id": "radio_gong_96_3_2000er_hits_gong_2000er_hits_de_fdad1835",
+      "title": "Radio Gong 96.3 - 2000er Hits Gong 2000er Hits",
+      "subtitle": "Pop",
+      "location": "Germany",
+      "genre": "Pop",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 192,
+      "streamUrl": "https://addrad.io/445fz5n"
+    },
+    {
+      "id": "radio_saw_2000er_de_5dd17a32",
+      "title": "radio SAW-2000er",
+      "subtitle": "Pop",
+      "location": "Germany",
+      "genre": "Pop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://stream.radiosaw.de/saw-2000er/mp3-192/radio-browser/"
     }
   ]
 }
