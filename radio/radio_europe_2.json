@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-30T06:08:04Z",
+  "updated": "2026-12-01T14:17:31Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -27314,18 +27314,6 @@
       "streamUrl": "https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=69n71170%230%23759014699s404754o2p8p1q4q62r578p%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1772556656"
     },
     {
-      "id": "reboot_fm_de_b0787c37",
-      "title": "Reboot.fm",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 52,
-      "streamUrl": "https://stream.reboot.fm/hls/reboot.fm/live.m3u8"
-    },
-    {
       "id": "br_4_klassik_de_9b621c41",
       "title": "BR 4 Klassik",
       "subtitle": "Klassik",
@@ -35700,6 +35688,54 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "https://streams.fluxfm.de/event04/mp3-128/audio/"
+    },
+    {
+      "id": "full_beans_radio_de_cbb9102a",
+      "title": "Full Beans Radio",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://azura.fullbeansradio.com/listen/klo_radio_/radio.mp3"
+    },
+    {
+      "id": "swr1_webradio_x_mas_de_5c6a18e0",
+      "title": "SWR1 Webradio: X-Mas",
+      "subtitle": "Christmas Music",
+      "location": "Germany",
+      "genre": "Christmas Music",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://liveradio.swr.de/sw331ch/raka17/play.aac"
+    },
+    {
+      "id": "evosonic_radio_de_0b860ce8",
+      "title": "Evosonic Radio",
+      "subtitle": "Electronic",
+      "location": "Germany",
+      "genre": "Electronic",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 256,
+      "streamUrl": "https://stream.evosonic.de/"
+    },
+    {
+      "id": "the_wolf_nordhessen_de_bb253991",
+      "title": "The WOLF - Nordhessen",
+      "subtitle": "Classic Country",
+      "location": "Germany",
+      "genre": "Classic Country",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://streams.radio21.de/thewolf-nordhessen/mp3-256/streams.radio21.de/"
     }
   ]
 }

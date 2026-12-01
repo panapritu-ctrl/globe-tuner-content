@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-30T06:08:03Z",
+  "updated": "2026-12-01T14:17:31Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -33181,18 +33181,6 @@
       "streamUrl": "https://rozhlas.stream/karlovy_vary.mp3"
     },
     {
-      "id": "dw_espa_ol_de_475b6040",
-      "title": "DW Español",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 1061,
-      "streamUrl": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8"
-    },
-    {
       "id": "ayurveda_lounge_de_c43a3ef8",
       "title": "Ayurveda Lounge",
       "subtitle": "Zen Lounge ~ Meditation ~ Ayurveda ~ Yoga",
@@ -35387,6 +35375,66 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "https://stream.radiosaw.de/saw-2000er/mp3-192/radio-browser/"
+    },
+    {
+      "id": "camillo_92_9_de_d820376d",
+      "title": "Camillo 92.9",
+      "subtitle": "Bayern",
+      "location": "Germany",
+      "genre": "Bayern",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://radio.camillo929.de/listen/camillo/stream.mp3"
+    },
+    {
+      "id": "l_beck_fm_de_d26a1d3a",
+      "title": "Lübeck FM",
+      "subtitle": "Classic Rock",
+      "location": "Germany",
+      "genre": "Classic Rock",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "http://radio.oksh.de:8000/luebeckfm.mp3"
+    },
+    {
+      "id": "antenne_bayern_weihnachtslieder_f_r_kids_de_5e59d21b",
+      "title": "Antenne Bayern - Weihnachtslieder für Kids",
+      "subtitle": "Kids",
+      "location": "Germany",
+      "genre": "Kids",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://s1-webradio.antenne.de/hits-fuer-kids/stream/mp3"
+    },
+    {
+      "id": "viva_rock_bg_de503df6",
+      "title": "Viva Rock",
+      "subtitle": "Classic Rock",
+      "location": "Bulgaria",
+      "genre": "Classic Rock",
+      "countryCode": "BG",
+      "language": "bulgarian",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://streamer2.atlantis.bg:8443/zrocknew"
+    },
+    {
+      "id": "kiepenkerl_songwriter_de_3fece67f",
+      "title": "Kiepenkerl Songwriter",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 4,
+      "bitrate": 192,
+      "streamUrl": "https://stream.lokalradio.nrw/44565q3"
     }
   ]
 }

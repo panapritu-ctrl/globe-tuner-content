@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-30T06:08:04Z",
+  "updated": "2026-12-01T14:17:31Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -15025,19 +15025,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_radio_bergeijk_2cb2fd62",
-      "title": "Radio Bergeijk",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.radiobergeijk.nl/wp-content/uploads/2023/05/cropped-bergeijk-wapen-180x180.png",
-      "streamUrl": "https://stream.radiobergeijk.nl/listen/radio_bergeijk/mobiel",
-      "location": "The Netherlands",
-      "genre": "Radio",
-      "countryCode": "NL",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 144
-    },
-    {
       "id": "rb2_radio_bergeijk_flac_35aa79d3",
       "title": "Radio Bergeijk FLAC",
       "subtitle": "Flac, Pop",
@@ -16937,19 +16924,6 @@
       "genre": "Synth",
       "countryCode": "NL",
       "language": "dutch",
-      "clickCount": 0,
-      "bitrate": 192
-    },
-    {
-      "id": "rb2_station_amg_248e1517",
-      "title": "Station amg",
-      "subtitle": "Classic Hits, Classic Rock",
-      "imageUrl": "",
-      "streamUrl": "https://stream.rcast.net/71079",
-      "location": "The Netherlands",
-      "genre": "Classic Hits",
-      "countryCode": "NL",
-      "language": null,
       "clickCount": 0,
       "bitrate": 192
     },
@@ -28446,18 +28420,6 @@
       "streamUrl": "https://server7.radio-streams.net/proxy/radiomal/stream"
     },
     {
-      "id": "fm_italia_it_0e0622c5",
-      "title": "FM Italia",
-      "subtitle": "News",
-      "location": "Italy",
-      "genre": "News",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 8,
-      "bitrate": 0,
-      "streamUrl": "https://stream5.xdevel.com/audio1s975817-360/stream/icecast.audio"
-    },
-    {
       "id": "radio_relax_la_paris_md_6bf11333",
       "title": "Radio Relax - à la Paris",
       "subtitle": "Radio",
@@ -28612,6 +28574,102 @@
       "clickCount": 4,
       "bitrate": 160,
       "streamUrl": "https://nettradio.sorlandsradioen.no/sorlandsradioen_hq"
+    },
+    {
+      "id": "vox_aria_francais_it_228d4b98",
+      "title": "VOX-ARIA Francais",
+      "subtitle": "Ai",
+      "location": "Italy",
+      "genre": "Ai",
+      "countryCode": "IT",
+      "language": "french",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://stream.voxaria.live/listen/voxaria_fr/diretta.mp3"
+    },
+    {
+      "id": "radio_roks_acoustic_rock_md_046105f0",
+      "title": "Radio ROKS - Acoustic Rock",
+      "subtitle": "Acoustic Rock",
+      "location": "The Republic Of Moldova",
+      "genre": "Acoustic Rock",
+      "countryCode": "MD",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://radio6.dixi.md/listen/acoustic/radio.aac"
+    },
+    {
+      "id": "crazy_raccoon_nl_eeb346a4",
+      "title": "Crazy Raccoon",
+      "subtitle": "Country",
+      "location": "The Netherlands",
+      "genre": "Country",
+      "countryCode": "NL",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 320,
+      "streamUrl": "https://server7.radio-streams.net/proxy/crazyraccoon/stream"
+    },
+    {
+      "id": "lo_spirito_del_natale_it_3c03b83a",
+      "title": "Lo spirito del Natale",
+      "subtitle": "Christmas",
+      "location": "Italy",
+      "genre": "Christmas",
+      "countryCode": "IT",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://radio.celodex.com/stream/natale.mp3"
+    },
+    {
+      "id": "blue_radio_groove_it_f46c6dac",
+      "title": "Blue Radio Groove",
+      "subtitle": "Disco",
+      "location": "Italy",
+      "genre": "Disco",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 4,
+      "bitrate": 320,
+      "streamUrl": "https://stream.blueradio.it/listen/blue_radio/radio.mp3"
+    },
+    {
+      "id": "bella_radio_catania_it_d6637e66",
+      "title": "Bella Radio Catania",
+      "subtitle": "Catania",
+      "location": "Italy",
+      "genre": "Catania",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 4,
+      "bitrate": 96,
+      "streamUrl": "https://server.bellaradio.it:8091/bellaradio.aac"
+    },
+    {
+      "id": "dunaburg_fm_lv_fb5f5b01",
+      "title": "Dunaburg FM",
+      "subtitle": "Radio",
+      "location": "Latvia",
+      "genre": "Radio",
+      "countryCode": "LV",
+      "language": "russian",
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://dunaburgfm.s02.radio-tochka.com:1345/stream"
+    },
+    {
+      "id": "radio_moldova_comrat_md_5245ba63",
+      "title": "Radio Moldova Comrat",
+      "subtitle": "Folk",
+      "location": "The Republic Of Moldova",
+      "genre": "Folk",
+      "countryCode": "MD",
+      "language": "gagauz",
+      "clickCount": 4,
+      "bitrate": 0,
+      "streamUrl": "https://radiolive.trm.md/hls_comrat/comrat.m3u8"
     }
   ]
 }

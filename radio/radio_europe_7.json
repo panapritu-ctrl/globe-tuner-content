@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-30T06:08:04Z",
+  "updated": "2026-12-01T14:17:31Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -2764,19 +2764,6 @@
       "countryCode": "PL",
       "language": null,
       "clickCount": 0,
-      "bitrate": 320
-    },
-    {
-      "id": "rb2_radio40plus_6e105b9a",
-      "title": "Radio40plus",
-      "subtitle": "Fortyradio, Muzyka Dla Kazdego",
-      "imageUrl": "",
-      "streamUrl": "http://s1.slotex.pl:7178/listen.xtl?sid=1",
-      "location": "Poland",
-      "genre": "Fortyradio",
-      "countryCode": "PL",
-      "language": null,
-      "clickCount": 1,
       "bitrate": 320
     },
     {
@@ -9371,19 +9358,6 @@
       "genre": "Various",
       "countryCode": "RO",
       "language": "romanian",
-      "clickCount": 0,
-      "bitrate": 320
-    },
-    {
-      "id": "rb2_radio_coresi_bra_ov_a89a48bd",
-      "title": "Radio Coresi -Brașov",
-      "subtitle": "Dance, Pop",
-      "imageUrl": "https://coresibrasov.ro/media/LOGO-RADIO-CORESI-SEPTEMBRIE-2024-V3-1.png",
-      "streamUrl": "http://streaming.shoutcast.com/radio-coresi",
-      "location": "Romania",
-      "genre": "Dance",
-      "countryCode": "RO",
-      "language": "română",
       "clickCount": 0,
       "bitrate": 320
     },
@@ -26515,6 +26489,66 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://sonic.servsonic.com:8012/stream/;?triton-uid=cookie%3Adb9ae7fc-4ab6-4c5f-a649-648dff09bc5a&aw_0_req_lsid=716bfac02645cd424c44b607064f87be"
+    },
+    {
+      "id": "radio_manele_hit_ro_3f688b59",
+      "title": "RADIO MANELE HIT",
+      "subtitle": "Manele Și Romanian Music.",
+      "location": "Romania",
+      "genre": "Manele Și Romanian Music.",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://pstnet3.shoutcastnet.com:10284/stream"
+    },
+    {
+      "id": "antena_krusevac_rs_793f27dd",
+      "title": "Antena Krusevac",
+      "subtitle": "Radio",
+      "location": "Serbia",
+      "genre": "Radio",
+      "countryCode": "RS",
+      "language": "serbian",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "http://antenaradio.org:4560/;stream.nsv"
+    },
+    {
+      "id": "grouaradio_pl_14afd43b",
+      "title": "GrouaRadio",
+      "subtitle": "Ai Music",
+      "location": "Poland",
+      "genre": "Ai Music",
+      "countryCode": "PL",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://grouaistream.com/radio.m3u8"
+    },
+    {
+      "id": "radio_popular_arhiva_1_ro_e1decb15",
+      "title": "Radio Popular (Arhiva) (1)",
+      "subtitle": "Folk",
+      "location": "Romania",
+      "genre": "Folk",
+      "countryCode": "RO",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "http://web.archive.org/web/20180110095018if_/http://mp3.radiopopular.ro:7777/;"
+    },
+    {
+      "id": "radio_luna_u_ice_rs_b002753f",
+      "title": "Radio Luna Užice",
+      "subtitle": "Alternative Rock",
+      "location": "Serbia",
+      "genre": "Alternative Rock",
+      "countryCode": "RS",
+      "language": "serbian",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "http://radiomedia1.yunethosting.net:8000/stream"
     }
   ]
 }

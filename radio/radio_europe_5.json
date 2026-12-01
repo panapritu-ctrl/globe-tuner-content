@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-30T06:08:04Z",
+  "updated": "2026-12-01T14:17:31Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -890,19 +890,6 @@
       "streamUrl": "https://replaynewsgr.ice.infomaniak.ch/replaynewsgr-128.mp3",
       "location": "Greece",
       "genre": "Information",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_rso_91_7_aaed3352",
-      "title": "RSO 91.7",
-      "subtitle": "Radio",
-      "imageUrl": "https://resources.live24.gr/resources/images/stations/33705328-6c67-48e2-ba75-a385a317c175.png",
-      "streamUrl": "https://rso917greece.radioca.st/;",
-      "location": "Thessaloniki, Greece",
-      "genre": "Radio",
       "countryCode": "GR",
       "language": "greek",
       "clickCount": 0,
@@ -27726,18 +27713,6 @@
       "streamUrl": "http://str01.fluidstream.net/rtt.mp3"
     },
     {
-      "id": "euphonic_moments_radio_hu_71385c5e",
-      "title": "Euphonic Moments Radio",
-      "subtitle": "Ambient",
-      "location": "Hungary",
-      "genre": "Ambient",
-      "countryCode": "HU",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 256,
-      "streamUrl": "https://radio.euphonicmoments.com/listen/euphonic-moments/Euphonicmoments_radio256kbps.mp3"
-    },
-    {
       "id": "radio_fiorenza_it_a2021f7b",
       "title": "Radio Fiorenza",
       "subtitle": "Bossa Nova",
@@ -28924,6 +28899,78 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://stream.radioone.hu/ch4"
+    },
+    {
+      "id": "radio_megamix_it_42badcd8",
+      "title": "Radio Megamix",
+      "subtitle": "2000S",
+      "location": "Italy",
+      "genre": "2000S",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://icecast.megamix80.com/stream5"
+    },
+    {
+      "id": "euphonic_moments_radio_hu_71385c5e",
+      "title": "Euphonic Moments Radio",
+      "subtitle": "Ambient",
+      "location": "Hungary",
+      "genre": "Ambient",
+      "countryCode": "HU",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 256,
+      "streamUrl": "https://radio.euphonicmoments.com/listen/euphonic-moments/Euphonicmoments_radio256kbps.mp3"
+    },
+    {
+      "id": "107_3_gr_bb40a0f1",
+      "title": "Μουσικό Κανάλι Ελασσόνας 107.3",
+      "subtitle": "Greek Pop",
+      "location": "Greece",
+      "genre": "Greek Pop",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 128,
+      "streamUrl": "https://solid2.streamupsolutions.com/proxy/unhrkhgh?mp=/;type=mp3"
+    },
+    {
+      "id": "oxygen_xmas_hu_e062403a",
+      "title": "Oxygen Xmas",
+      "subtitle": "Radio",
+      "location": "Hungary",
+      "genre": "Radio",
+      "countryCode": "HU",
+      "language": null,
+      "clickCount": 4,
+      "bitrate": 160,
+      "streamUrl": "http://oxygenmusic.hu:8000/xmas_320"
+    },
+    {
+      "id": "chillout_essentials_on_mixlive_net_ie_8d3784fc",
+      "title": "Chillout Essentials on MixLive.net",
+      "subtitle": "Chillout Music",
+      "location": "Ireland",
+      "genre": "Chillout Music",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 4,
+      "bitrate": 192,
+      "streamUrl": "https://free.rcast.net/200704"
+    },
+    {
+      "id": "trolli_fm_103_7_siglufjordu_is_225f4383",
+      "title": "Trolli FM 103.7 Siglufjordu",
+      "subtitle": "Adult Contemporary",
+      "location": "Iceland",
+      "genre": "Adult Contemporary",
+      "countryCode": "IS",
+      "language": "icelandic",
+      "clickCount": 4,
+      "bitrate": 256,
+      "streamUrl": "http://live.trolli.is:8200/;"
     }
   ]
 }
