@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-01T14:17:31Z",
+  "updated": "2026-12-02T20:06:40Z",
   "region": "oceania",
   "stations": [
     {
@@ -3817,19 +3817,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_australian_digital_radio_network_k_pop_m_f806b853",
-      "title": "Australian Digital Radio Network - K Pop (MP3)",
-      "subtitle": "K Pop",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER112",
-      "location": "Sydney NSW, Australia",
-      "genre": "K Pop",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_australian_digital_radio_network_kenny_r_6f643a23",
       "title": "Australian Digital Radio Network - Kenny Rogers (MP3)",
       "subtitle": "Kenny Rogers",
@@ -6702,19 +6689,6 @@
       "countryCode": "AU",
       "language": "english",
       "clickCount": 1,
-      "bitrate": 63
-    },
-    {
-      "id": "rb2_listnr_broadway_bound_hls_709bff36",
-      "title": "LiSTNR - Broadway Bound (HLS)",
-      "subtitle": "Music",
-      "imageUrl": "https://i.ibb.co/hJTj3fcD/Li-STNR-Square-Tile-3000x3000-BROADWAY-BOUND.jpg",
-      "streamUrl": "http://sa47.scastream.com.au/live/broadway-bound.stream/playlist.m3u8",
-      "location": "Australia",
-      "genre": "Music",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
       "bitrate": 63
     },
     {
@@ -16357,18 +16331,6 @@
       "streamUrl": "https://c2.radioboss.fm:18440/stream"
     },
     {
-      "id": "australian_digital_radio_network_ac_dc_mp3_au_b9cd6094",
-      "title": "Australian Digital Radio Network - AC/DC (MP3)",
-      "subtitle": "Ac/Dc",
-      "location": "Australia",
-      "genre": "Ac/Dc",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER170"
-    },
-    {
       "id": "australian_digital_radio_network_pink_floyd_mp3_au_6ac5d2f8",
       "title": "Australian Digital Radio Network - Pink Floyd (MP3)",
       "subtitle": "Pink Floyd",
@@ -16547,6 +16509,174 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "http://abm22.com.au:8000/CONTAINER63"
+    },
+    {
+      "id": "tune_fm_au_108bf4e2",
+      "title": "Tune FM",
+      "subtitle": "Radio",
+      "location": "Australia",
+      "genre": "Radio",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://28793.live.streamtheworld.com/2UNEAAC.aac"
+    },
+    {
+      "id": "152_235_radio_gefyra_sydney_au_e4d2f1d1",
+      "title": "Ραδιο Γέφυρα 152,235 Σύδνεϋ - Radio Gefyra - Sydney",
+      "subtitle": "Greek",
+      "location": "Australia",
+      "genre": "Greek",
+      "countryCode": "AU",
+      "language": "greek",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://platpub.com:8443/stream"
+    },
+    {
+      "id": "howdy_fm_au_a1cce309",
+      "title": "Howdy FM",
+      "subtitle": "Country",
+      "location": "Australia",
+      "genre": "Country",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 14,
+      "bitrate": 192,
+      "streamUrl": "https://listen.howdyfm.com/listen/howdyfm/stream.aac"
+    },
+    {
+      "id": "abc_radio_riverina_au_744ddf48",
+      "title": "ABC Radio Riverina",
+      "subtitle": "Local",
+      "location": "Australia",
+      "genre": "Local",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 13,
+      "bitrate": 115,
+      "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localriverina.m3u8?source=web"
+    },
+    {
+      "id": "radiowave_nz_nz_e24e6b58",
+      "title": "Radiowave NZ",
+      "subtitle": "80S",
+      "location": "New Zealand",
+      "genre": "80S",
+      "countryCode": "NZ",
+      "language": "english",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://listen.radioking.com/radio/106324/stream/145267"
+    },
+    {
+      "id": "6dby_larrkadi_radio_97_9_au_46cdc1e5",
+      "title": "6DBY Larrkadi Radio 97.9",
+      "subtitle": "Radio",
+      "location": "Australia",
+      "genre": "Radio",
+      "countryCode": "AU",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://firstnationsmedia.stream/8042/stream"
+    },
+    {
+      "id": "abc_radio_central_coast_au_3c513cf4",
+      "title": "ABC Radio Central Coast",
+      "subtitle": "Local",
+      "location": "Australia",
+      "genre": "Local",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 115,
+      "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localcentralcoast.m3u8?source=web"
+    },
+    {
+      "id": "abc_radio_north_coast_au_b4b3de1e",
+      "title": "ABC Radio North Coast",
+      "subtitle": "Local",
+      "location": "Australia",
+      "genre": "Local",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 115,
+      "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localnorthcoast.m3u8?source=web"
+    },
+    {
+      "id": "radiowave_nz_nz_e0e03d2e",
+      "title": "Radiowave NZ",
+      "subtitle": "Easy Listening",
+      "location": "New Zealand",
+      "genre": "Easy Listening",
+      "countryCode": "NZ",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.radiowavenz.com/stream"
+    },
+    {
+      "id": "abc_radio_illawarra_au_c97eee80",
+      "title": "ABC Radio Illawarra",
+      "subtitle": "Local",
+      "location": "Australia",
+      "genre": "Local",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 115,
+      "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localillawarra.m3u8?source=web"
+    },
+    {
+      "id": "abc_radio_upper_hunter_au_706a6d06",
+      "title": "ABC Radio Upper Hunter",
+      "subtitle": "Local",
+      "location": "Australia",
+      "genre": "Local",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 115,
+      "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localupperhunter.m3u8?source=web"
+    },
+    {
+      "id": "radiowave_nz_nz_b4925268",
+      "title": "Radiowave NZ",
+      "subtitle": "Easy Listening",
+      "location": "New Zealand",
+      "genre": "Easy Listening",
+      "countryCode": "NZ",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 64,
+      "streamUrl": "https://stream.radiowavenz.com/stream-aac-low"
+    },
+    {
+      "id": "abc_radio_pilbara_au_af937132",
+      "title": "ABC Radio Pilbara",
+      "subtitle": "Local",
+      "location": "Australia",
+      "genre": "Local",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 115,
+      "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localpilbara.m3u8?source=web"
+    },
+    {
+      "id": "abc_radio_coffs_coast_au_d7ee7689",
+      "title": "ABC Radio Coffs Coast",
+      "subtitle": "Local",
+      "location": "Australia",
+      "genre": "Local",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 115,
+      "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localcoffscoast.m3u8?source=web"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-01T14:17:31Z",
+  "updated": "2026-12-02T20:06:40Z",
   "region": "europe",
   "part": 4,
   "of": 8,
@@ -2501,19 +2501,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_bfbs_edge_7e702542",
-      "title": "BFBS Edge",
-      "subtitle": "Alternative, Grunge",
-      "imageUrl": "https://radio.bfbs.com/icons/icon-144x144.png?v=0afec91a27aaa6d57f2b000c6fbe8cac",
-      "streamUrl": "http://edge-audio-07-gos2.sharp-stream.com/ssvcbfbs22.mp3",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Alternative",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_bfbs_uk_5fb0e4b7",
@@ -8841,19 +8828,6 @@
       "genre": "Breakbeat",
       "countryCode": "GB",
       "streamUrl": "https://admin.stream.rinse.fm/proxy/kool/stream"
-    },
-    {
-      "id": "rb2_krystal_radio_5d7b8582",
-      "title": "Krystal Radio",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://nova.streamerr.co:8907/stream",
-      "location": "Essex, The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Radio",
-      "countryCode": "GB",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "labr_love_a_brother_radio_gb_74bc9b",
@@ -27508,30 +27482,6 @@
       "streamUrl": "https://radio.hearme.fm:8204/stream"
     },
     {
-      "id": "aaj_tak_news_radio_live_in_7d4e8246",
-      "title": "Aaj Tak News Radio Live",
-      "subtitle": "Radio",
-      "location": "India",
-      "genre": "Radio",
-      "countryCode": "IN",
-      "language": "hindi",
-      "clickCount": 74,
-      "bitrate": 255,
-      "streamUrl": "https://feeds.intoday.in/aajtak/api/master.m3u8"
-    },
-    {
-      "id": "air_fm_gold_delhi_in_5ee4f37d",
-      "title": "AIR Fm Gold Delhi",
-      "subtitle": "Radio",
-      "location": "India",
-      "genre": "Radio",
-      "countryCode": "IN",
-      "language": null,
-      "clickCount": 45,
-      "bitrate": 0,
-      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8"
-    },
-    {
       "id": "geeks_loungein_in_af7259ff",
       "title": "Geeks LoungeIn",
       "subtitle": "Pop",
@@ -28120,18 +28070,6 @@
       "streamUrl": "https://streaming.live365.com/a26618"
     },
     {
-      "id": "now_90s00s_gb_f25f645f",
-      "title": "NOW 90s00s",
-      "subtitle": "00S",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "00S",
-      "countryCode": "GB",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 4716,
-      "streamUrl": "https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8"
-    },
-    {
       "id": "brisvaani_in_7baf0d03",
       "title": "brisvaani",
       "subtitle": "Radio",
@@ -28370,18 +28308,6 @@
       "clickCount": 5,
       "bitrate": 48,
       "streamUrl": "http://likeradiostream.com/likealtaac?ref=RF"
-    },
-    {
-      "id": "lomond_radio_gb_147a0c74",
-      "title": "Lomond Radio",
-      "subtitle": "Classic Hits",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Classic Hits",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 0,
-      "streamUrl": "http://ukwesta.streaming.broadcast.radio:17210/lomondradio"
     },
     {
       "id": "true_flavas_gb_71085829",
@@ -29162,6 +29088,54 @@
       "clickCount": 4,
       "bitrate": 64,
       "streamUrl": "https://radio.massstream.net/8010/stream"
+    },
+    {
+      "id": "aaj_tak_news_radio_live_in_7d4e8246",
+      "title": "Aaj Tak News Radio Live",
+      "subtitle": "Radio",
+      "location": "India",
+      "genre": "Radio",
+      "countryCode": "IN",
+      "language": "hindi",
+      "clickCount": 108,
+      "bitrate": 255,
+      "streamUrl": "https://feeds.intoday.in/aajtak/api/master.m3u8"
+    },
+    {
+      "id": "air_fm_gold_delhi_in_5ee4f37d",
+      "title": "AIR Fm Gold Delhi",
+      "subtitle": "Radio",
+      "location": "India",
+      "genre": "Radio",
+      "countryCode": "IN",
+      "language": null,
+      "clickCount": 64,
+      "bitrate": 0,
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8"
+    },
+    {
+      "id": "hindi_retro_hits_radio_in_1a2c2760",
+      "title": "Hindi Retro Hits Radio",
+      "subtitle": "In",
+      "location": "India",
+      "genre": "In",
+      "countryCode": "IN",
+      "language": "english",
+      "clickCount": 15,
+      "bitrate": 128,
+      "streamUrl": "https://stream-006.zeno.fm/v2zfmxef798uv"
+    },
+    {
+      "id": "upfront_dance_gb_7154f39c",
+      "title": "Upfront Dance",
+      "subtitle": "Dance",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Dance",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://s4.ssl-stream.com/listen/upfront_dance_fm/radio.mp3"
     }
   ]
 }

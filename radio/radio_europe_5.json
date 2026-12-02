@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-01T14:17:31Z",
+  "updated": "2026-12-02T20:06:40Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -4350,19 +4350,6 @@
       "language": null,
       "clickCount": 2,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_rock_and_blues_athens_9ae4d103",
-      "title": "Rock and Blues Athens",
-      "subtitle": "Blues, Progressive Rock",
-      "imageUrl": "https://resources.live24.gr/resources/images/stations/bb59ed73-801d-473b-84d6-da8368f769b3.png",
-      "streamUrl": "https://tls-chrome.live24.gr/3253?http://78.129.132.7:35663/",
-      "location": "Athens, Greece",
-      "genre": "Blues",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_rockarolla_radio_be482484",
@@ -10562,19 +10549,6 @@
       "genre": "Rock",
       "countryCode": "HR",
       "streamUrl": "http://live.antenazagreb.hr:8000/;"
-    },
-    {
-      "id": "rb_antena_zagreb_u_ivo_961fce21",
-      "title": "Antena Zagreb Uživo",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://live.antenazagreb.hr:8002/;",
-      "location": "Grad Zagreb, Croatia",
-      "genre": "Radio",
-      "countryCode": "HR",
-      "language": "croatian",
-      "clickCount": 0,
-      "bitrate": 96
     },
     {
       "id": "rb2_banovina_light_74b351da",
@@ -27809,18 +27783,6 @@
       "streamUrl": "https://strw3.openstream.co/939"
     },
     {
-      "id": "rai_news_24_it_8831f2b9",
-      "title": "Rai News 24",
-      "subtitle": "News",
-      "location": "Italy",
-      "genre": "News",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 18,
-      "bitrate": 0,
-      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8"
-    },
-    {
       "id": "radio_sei_it_a1bdd3b1",
       "title": "Radio Sei",
       "subtitle": "Calcio",
@@ -28971,6 +28933,78 @@
       "clickCount": 4,
       "bitrate": 256,
       "streamUrl": "http://live.trolli.is:8200/;"
+    },
+    {
+      "id": "radio_cant_it_982107b7",
+      "title": "Radio Cantù",
+      "subtitle": "Music",
+      "location": "Italy",
+      "genre": "Music",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 18,
+      "bitrate": 128,
+      "streamUrl": "https://sr2.inmystream.it/proxy/radiocantu?mp=/stream"
+    },
+    {
+      "id": "radio_trst_a_it_aab90c56",
+      "title": "Radio Trst A",
+      "subtitle": "Various",
+      "location": "Italy",
+      "genre": "Various",
+      "countryCode": "IT",
+      "language": "slovenian",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8"
+    },
+    {
+      "id": "radio_yes_it_58f8b6a4",
+      "title": "Radio YES",
+      "subtitle": "Music",
+      "location": "Italy",
+      "genre": "Music",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://stream1.aswifi.it/radioyes/live/index.m3u8"
+    },
+    {
+      "id": "love_fm_gr_gr_889bb3a9",
+      "title": "Love FM GR",
+      "subtitle": "Greek Music",
+      "location": "Greece",
+      "genre": "Greek Music",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://radio.1055rock.gr:32669/live"
+    },
+    {
+      "id": "60_70_80_by_radio_giovent_it_47f58bcc",
+      "title": "60 70 80 By Radio Gioventù",
+      "subtitle": "It",
+      "location": "Italy",
+      "genre": "It",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://nr2.newradio.it/proxy/caabbate?mp=%2Fstream"
+    },
+    {
+      "id": "my_corporate_radio_one_it_0ecd2f63",
+      "title": "My Corporate Radio ONE",
+      "subtitle": "Background Music",
+      "location": "Italy",
+      "genre": "Background Music",
+      "countryCode": "IT",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 256,
+      "streamUrl": "https://locali.mycorporateradio.com/stream/mycr_one.mp3"
     }
   ]
 }

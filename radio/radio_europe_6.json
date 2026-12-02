@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-01T14:17:31Z",
+  "updated": "2026-12-02T20:06:40Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -12799,19 +12799,6 @@
       "countryCode": "NL",
       "language": "dutch",
       "clickCount": 1,
-      "bitrate": 192
-    },
-    {
-      "id": "rb2_mixstream_radio_rock_e0e05d60",
-      "title": "MixStream Radio - Rock",
-      "subtitle": "24/7, 80S",
-      "imageUrl": "https://mixstream.info/favicon-512x512.png",
-      "streamUrl": "https://radio.mixstream.nl/rock.mp3",
-      "location": "Noord-Brabant, The Netherlands",
-      "genre": "24/7",
-      "countryCode": "NL",
-      "language": "english",
-      "clickCount": 0,
       "bitrate": 192
     },
     {
@@ -28670,6 +28657,114 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "https://radiolive.trm.md/hls_comrat/comrat.m3u8"
+    },
+    {
+      "id": "station_md_7b01136d",
+      "title": "Новое Радио",
+      "subtitle": "Eastern-Europe",
+      "location": "The Republic Of Moldova",
+      "genre": "Eastern-Europe",
+      "countryCode": "MD",
+      "language": "romanian",
+      "clickCount": 57,
+      "bitrate": 192,
+      "streamUrl": "https://stream.newradio.md/stream"
+    },
+    {
+      "id": "vanbuffelen_buffelstream_nl_7933ef37",
+      "title": "vanBuffelen - BUFFELSTREAM",
+      "subtitle": "Alternative",
+      "location": "The Netherlands",
+      "genre": "Alternative",
+      "countryCode": "NL",
+      "language": null,
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "https://ylion.eu/stream/buffelstream.mp3"
+    },
+    {
+      "id": "european_hit_radio_c_c_radio_lv_563b415a",
+      "title": "European Hit Radio - C&C Radio",
+      "subtitle": "Pop",
+      "location": "Latvia",
+      "genre": "Pop",
+      "countryCode": "LV",
+      "language": "latvian",
+      "clickCount": 15,
+      "bitrate": 96,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_IDEAL_MUSICAAC.aac"
+    },
+    {
+      "id": "haze_pub_radio_lt_b4b0b608",
+      "title": "Haze Pub Radio",
+      "subtitle": "Alternative",
+      "location": "Lithuania",
+      "genre": "Alternative",
+      "countryCode": "LT",
+      "language": "lithuanian",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://live.leproradio.com/rocks.ogg"
+    },
+    {
+      "id": "radio_schouwen_duiveland_nl_69c653b1",
+      "title": "Radio Schouwen-Duiveland",
+      "subtitle": "Pop",
+      "location": "The Netherlands",
+      "genre": "Pop",
+      "countryCode": "NL",
+      "language": null,
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://s13.myradiostream.com:42769/listen.mp3"
+    },
+    {
+      "id": "european_hit_radio_top_40_ru_lv_1da2952c",
+      "title": "European Hit Radio - Top 40 RU",
+      "subtitle": "Pop",
+      "location": "Latvia",
+      "genre": "Pop",
+      "countryCode": "LV",
+      "language": "russian",
+      "clickCount": 12,
+      "bitrate": 96,
+      "streamUrl": "https://stream.ehrhiti.lv:8000/Stream_33.aac"
+    },
+    {
+      "id": "xerosradio_top_40_nl_118ef323",
+      "title": "XerosRadio Top 40",
+      "subtitle": "Top 40",
+      "location": "The Netherlands",
+      "genre": "Top 40",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://streaming.xeros-radio.nl/radio/8010/xerosradiotop40"
+    },
+    {
+      "id": "xradio_lv_b02d3a36",
+      "title": "Xradio",
+      "subtitle": "Dance",
+      "location": "Latvia",
+      "genre": "Dance",
+      "countryCode": "LV",
+      "language": "russian",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://radio.xradio.vip/stream"
+    },
+    {
+      "id": "your_radio_station_nl_745298c1",
+      "title": "Your Radio Station",
+      "subtitle": "Radio",
+      "location": "The Netherlands",
+      "genre": "Radio",
+      "countryCode": "NL",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 320,
+      "streamUrl": "https://caster04.streampakket.com/proxy/9246/stream"
     }
   ]
 }
