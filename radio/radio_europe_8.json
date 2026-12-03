@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-02T20:06:40Z",
+  "updated": "2026-12-03T23:48:19Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -5900,15 +5900,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "synthradio_ru_963943",
-      "title": "Synthradio",
-      "subtitle": "New Wave",
-      "location": "The Russian Federation",
-      "genre": "New Wave",
-      "countryCode": "RU",
-      "streamUrl": "http://77.51.212.205:8005/live192"
     },
     {
       "id": "rb2_tht_music_radio_ac1d7b5c",
@@ -25030,18 +25021,6 @@
       "streamUrl": "https://radio.zfm.com.ua:8443/zfm"
     },
     {
-      "id": "radiumfm_lviv_ua_64302fc3",
-      "title": "RadiumFM Lviv",
-      "subtitle": "Ai Generated",
-      "location": "Ukraine",
-      "genre": "Ai Generated",
-      "countryCode": "UA",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://stream.radiumfm.com/lviv"
-    },
-    {
       "id": "holos_fm_ua_7af9010d",
       "title": "Holos.FM",
       "subtitle": "Holos",
@@ -25436,18 +25415,6 @@
       "clickCount": 6,
       "bitrate": 0,
       "streamUrl": "http://online.ekoradio.ru/stream.mp3"
-    },
-    {
-      "id": "anima_amoris_dub_techno_mix_ru_0e2c3d6c",
-      "title": "Anima Amoris Dub Techno Mix",
-      "subtitle": "Dub",
-      "location": "The Russian Federation",
-      "genre": "Dub",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 0,
-      "streamUrl": "http://amoris.sknt.ru/dubtechnomix.mp3"
     },
     {
       "id": "radioapans_knattekanal_aac_320_se_1a2945e3",
@@ -26612,6 +26579,150 @@
       "clickCount": 11,
       "bitrate": 0,
       "streamUrl": "https://get-radio.sipout.ai/stream/rap-instrumental.mp3"
+    },
+    {
+      "id": "disco_magic_ru_7168a06b",
+      "title": "Disco Magic",
+      "subtitle": "Dance",
+      "location": "The Russian Federation",
+      "genre": "Dance",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 12,
+      "bitrate": 192,
+      "streamUrl": "https://radio.discomagic.ru/all"
+    },
+    {
+      "id": "get_radio_60_ru_79697185",
+      "title": "get.radio — 60-е (Без вокала)",
+      "subtitle": "Music",
+      "location": "The Russian Federation",
+      "genre": "Music",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://get-radio.sipout.ai/stream/sixties-instrumental.mp3"
+    },
+    {
+      "id": "station_ru_a3db2481",
+      "title": "Классное Радио \"Движения Первых\"",
+      "subtitle": "Radio",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://schoolradio.hostingradio.ru:18026/schoolradio128.mp3"
+    },
+    {
+      "id": "get_radio_ru_6bdea782",
+      "title": "get.radio — Шансон (Прочие языки)",
+      "subtitle": "Chanson",
+      "location": "The Russian Federation",
+      "genre": "Chanson",
+      "countryCode": "RU",
+      "language": "french",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://get-radio.sipout.ai/stream/chanson-other.mp3"
+    },
+    {
+      "id": "256kbps_ru_d1a4eeda",
+      "title": "Радио Орфей - Камерата 256kbps",
+      "subtitle": "Chamber",
+      "location": "The Russian Federation",
+      "genre": "Chamber",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 10,
+      "bitrate": 256,
+      "streamUrl": "https://channels.fonotron.ru:8000/Chan_76_256.mp3"
+    },
+    {
+      "id": "get_radio_ru_f8001b3c",
+      "title": "get.radio — Рок (Русский)",
+      "subtitle": "Music",
+      "location": "The Russian Federation",
+      "genre": "Music",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://get-radio.sipout.ai/stream/rock-ru.mp3"
+    },
+    {
+      "id": "get_radio_ru_69519d55",
+      "title": "get.radio — Эмбиент (Английский)",
+      "subtitle": "Ambient",
+      "location": "The Russian Federation",
+      "genre": "Ambient",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://get-radio.sipout.ai/stream/ambient-en.mp3"
+    },
+    {
+      "id": "get_radio_ru_9a0d7508",
+      "title": "get.radio — Чилл (Русский)",
+      "subtitle": "Chill",
+      "location": "The Russian Federation",
+      "genre": "Chill",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://get-radio.sipout.ai/stream/chill-ru.mp3"
+    },
+    {
+      "id": "get_radio_ru_8fc8a189",
+      "title": "get.radio — Чилл (Английский)",
+      "subtitle": "Chill",
+      "location": "The Russian Federation",
+      "genre": "Chill",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://get-radio.sipout.ai/stream/chill-en.mp3"
+    },
+    {
+      "id": "vasily_s_weekend_radio_ru_e54c51b0",
+      "title": "Vasily's Weekend Radio",
+      "subtitle": "2000S",
+      "location": "The Russian Federation",
+      "genre": "2000S",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://listen7.myradio24.com/vwr"
+    },
+    {
+      "id": "80s_90s_dance_radio_sk_6e37a50d",
+      "title": "80s 90s Dance Radio",
+      "subtitle": "Central-Europe",
+      "location": "Slovakia",
+      "genre": "Central-Europe",
+      "countryCode": "SK",
+      "language": "slovak",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/9vqrmoduiistv"
+    },
+    {
+      "id": "music_radio_ua_0cb4f22e",
+      "title": "Music Radio",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://tavr.tvstitch.com/MusicRadio"
     }
   ]
 }

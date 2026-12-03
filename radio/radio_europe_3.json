@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-02T20:06:40Z",
+  "updated": "2026-12-03T23:48:18Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -25444,18 +25444,6 @@
       "streamUrl": "https://radio.musicradio.ai/listen/music_radio_acid_jazz/radio.mp3"
     },
     {
-      "id": "voltige_radio_dance_fr_952210fc",
-      "title": "Voltige Radio Dance",
-      "subtitle": "Dance",
-      "location": "France",
-      "genre": "Dance",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "https://flux.radioflow.fr/voltige/stream"
-    },
-    {
       "id": "nrj_pop_rock_fr_06c1f10f",
       "title": "NRJ Pop Rock",
       "subtitle": "Nrj",
@@ -27340,18 +27328,6 @@
       "streamUrl": "http://bishop.radioca.st:8792/stream"
     },
     {
-      "id": "bbc_somali_radio_gb_c328b53d",
-      "title": "BBC Somali Radio",
-      "subtitle": "News",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "News",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 8,
-      "bitrate": 101,
-      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_somali_radio.m3u8"
-    },
-    {
       "id": "ocionews_classics_es_fc6b7068",
       "title": "OcioNews Classics",
       "subtitle": "Classic Hits",
@@ -29006,6 +28982,42 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "https://media.profesionalhosting.com:8047/stream"
+    },
+    {
+      "id": "cadena_ser_radio_valencia_es_7ab7f0a1",
+      "title": "Cadena SER - Radio Valencia",
+      "subtitle": "Local News",
+      "location": "Spain",
+      "genre": "Local News",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 32,
+      "bitrate": 96,
+      "streamUrl": "http://23563.live.streamtheworld.com:3690/SER_VALENCIA_SC"
+    },
+    {
+      "id": "pinnacle_nexus_radio_es_23d0b1f0",
+      "title": "Pinnacle Nexus Radio",
+      "subtitle": "Independent Music",
+      "location": "Spain",
+      "genre": "Independent Music",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://icecast.gocast.fm/stream/pinnacle-nexus-radio"
+    },
+    {
+      "id": "radio_5_cantabria_es_e773b577",
+      "title": "Radio 5 Cantabria",
+      "subtitle": "News",
+      "location": "Spain",
+      "genre": "News",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://dispatcher.rndfnk.com/crtve/rne5/ctb/mp3/high"
     }
   ]
 }

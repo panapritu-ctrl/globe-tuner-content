@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-02T20:06:40Z",
+  "updated": "2026-12-03T23:48:18Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -6519,19 +6519,6 @@
       "language": "german",
       "clickCount": 3,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_ohrfunk_de_eca834ef",
-      "title": "Ohrfunk.de",
-      "subtitle": "Blind, Pop",
-      "imageUrl": "",
-      "streamUrl": "https://icecast.multhielemedia.de/radio/8000/ohrfunk",
-      "location": "Germany",
-      "genre": "Blind",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 192
     },
     {
       "id": "rb2_ohrka_radio_gute_musik_und_h_rspiele_von_4b7a54c2",
@@ -22847,15 +22834,6 @@
       "bitrate": 128
     },
     {
-      "id": "cadena_ser_radio_valencia_es_bf0973",
-      "title": "Cadena SER - Radio Valencia",
-      "subtitle": "Local News",
-      "location": "Valencia, Spain",
-      "genre": "News",
-      "countryCode": "ES",
-      "streamUrl": "http://27833.live.streamtheworld.com:3690/SER_VALENCIA_SC"
-    },
-    {
       "id": "rb2_cadena_ser_radio_vigo_9a1c3aee",
       "title": "Cadena SER - Radio Vigo",
       "subtitle": "Local Talk, News Talk",
@@ -23455,19 +23433,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 96
-    },
-    {
-      "id": "rb2_cadena_ser_cartagena_cc43ef00",
-      "title": "Cadena Ser Cartagena",
-      "subtitle": "Radio",
-      "imageUrl": "https://cadenaser00.epimg.net/favicon.png",
-      "streamUrl": "https://21223.live.streamtheworld.com/SER_CARTAGENA.mp3",
-      "location": "Región de Murcia, Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_cadena_ser_castell_n_d7414ffd",
@@ -26345,19 +26310,6 @@
       "genre": "Dance",
       "countryCode": "ES",
       "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"
-    },
-    {
-      "id": "rb2_los_40_santander_5fd8429d",
-      "title": "Los 40 Santander",
-      "subtitle": "Música Pop, Pop",
-      "imageUrl": "",
-      "streamUrl": "https://22183.live.streamtheworld.com/LOS40_SANTANDERAAC.aac",
-      "location": "Cantabria, Spain",
-      "genre": "Música Pop",
-      "countryCode": "ES",
-      "language": "castellano. español",
-      "clickCount": 0,
-      "bitrate": 56
     },
     {
       "id": "rb2_los_40_sur_00bee7b9",
@@ -36178,6 +36130,234 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "https://listen9.myradio24.com/93928"
+    },
+    {
+      "id": "laut_fm_gothistas_de_d0be238f",
+      "title": "Laut FM - Gothistas",
+      "subtitle": "Pop",
+      "location": "Germany",
+      "genre": "Pop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://gothistas.stream.laut.fm/gothistas?1735143873471=&t302=2024-12-25_16-24-33&uuid=f1e32ac9-4e42-4a6d-89b1-dddc42432b5b"
+    },
+    {
+      "id": "antenne_sachsen_chemnitz_de_0dd65ae3",
+      "title": "Antenne Sachsen Chemnitz",
+      "subtitle": "Local News",
+      "location": "Germany",
+      "genre": "Local News",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://web.radio.antennesachsen.de/antsa-chemnitz/stream/mp3?aggregator=direktlink"
+    },
+    {
+      "id": "gaming_atomicradio_de_c6a0a325",
+      "title": "GAMING - atomicradio",
+      "subtitle": "Atomicradio",
+      "location": "Germany",
+      "genre": "Atomicradio",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 352,
+      "streamUrl": "https://listen.atomic.radio/gaming.m3u8"
+    },
+    {
+      "id": "radio_bob_rolling_stones_de_9a294451",
+      "title": "RADIO BOB! Rolling Stones",
+      "subtitle": "Classic Rock",
+      "location": "Germany",
+      "genre": "Classic Rock",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://streams.radiobob.de/rollingstones/mp3-192/"
+    },
+    {
+      "id": "schlagerpop24_de_52d4b9b0",
+      "title": "SchlagerPop24",
+      "subtitle": "Pop",
+      "location": "Germany",
+      "genre": "Pop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://schlagerpop24.stream.laut.fm/schlagerpop24?uuid=21769df7-1037-a8f0-ab20-7d2e73f262a8&t302=2026-12-02_07-10-39"
+    },
+    {
+      "id": "dsc_webradio_de_4da04100",
+      "title": "DSC Webradio",
+      "subtitle": "Football Commentary",
+      "location": "Germany",
+      "genre": "Football Commentary",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://server4.streamserver24.com:61422/;stream.mp3"
+    },
+    {
+      "id": "fl_mingradio_de_c3445cfe",
+      "title": "Flämingradio",
+      "subtitle": "80S",
+      "location": "Germany",
+      "genre": "80S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://azura.flaemingradio.de/listen/flaeming_radio/radio.mp3"
+    },
+    {
+      "id": "radio_f_new_de_eb253412",
+      "title": "Radio F new",
+      "subtitle": "1970",
+      "location": "Germany",
+      "genre": "1970",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://frontend.streamonkey.net/fhn-radiof945/stream/mp3?aggregator=webseite.mp3"
+    },
+    {
+      "id": "radio_wnk_de_f08f2b3a",
+      "title": "Radio WNK",
+      "subtitle": "Ethno",
+      "location": "Germany",
+      "genre": "Ethno",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/radio-wnk"
+    },
+    {
+      "id": "chillout_antenne_aac_de_b7433fd3",
+      "title": "Chillout Antenne (AAC)",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://s6-webradio.antenne.de/chillout/stream/aacp"
+    },
+    {
+      "id": "radio_thonah_de_c2114a94",
+      "title": "Radio Thonah",
+      "subtitle": "Charts",
+      "location": "Germany",
+      "genre": "Charts",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://radiothonah.stream.laut.fm/radio_thonah?uuid=d5d791d7-bf3b-e2a1-2cd7-cf18f54de8ef&t302=2026-12-02_11-21-41"
+    },
+    {
+      "id": "wdr_2_de_f1e11791",
+      "title": "WDR 2",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3"
+    },
+    {
+      "id": "netzperlentaucher_de_1739456f",
+      "title": "Netzperlentaucher",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/netzperlentaucher"
+    },
+    {
+      "id": "antenne_bayern_80er_disco_hits_de_90042d6c",
+      "title": "Antenne Bayern 80er Disco Hits",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://stream.antenne.de/antenne-bayern-80er-disco-hits/stream/mp3"
+    },
+    {
+      "id": "dial_radio_de_9375ec2d",
+      "title": "Dial Radio",
+      "subtitle": "Eclectic",
+      "location": "Germany",
+      "genre": "Eclectic",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://cast.dialradio.live/stream.opus"
+    },
+    {
+      "id": "radio_chessbase_de_cdcfbe03",
+      "title": "Radio ChessBase",
+      "subtitle": "Disco",
+      "location": "Germany",
+      "genre": "Disco",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://radio.chessbase.com/stream/en.mp3"
+    },
+    {
+      "id": "xjazz_movin_grooves_de_f610dfce",
+      "title": "XJAZZ! - Movin' Grooves",
+      "subtitle": "Groove Jazz",
+      "location": "Germany",
+      "genre": "Groove Jazz",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://xjazz.api.radiosphere.io/channels/supreme-movin-jazz/stream.mp3"
+    },
+    {
+      "id": "soundtalesproductions_bremen_de_970f771d",
+      "title": "soundtalesproductions Bremen",
+      "subtitle": "Radio Plays",
+      "location": "Germany",
+      "genre": "Radio Plays",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://soundtalesproductions.stream.laut.fm/soundtalesproductions"
+    },
+    {
+      "id": "xl_radio_estonia_ee_8de0f26b",
+      "title": "XL Radio Estonia",
+      "subtitle": "Club",
+      "location": "Estonia",
+      "genre": "Club",
+      "countryCode": "EE",
+      "language": "estonian",
+      "clickCount": 9,
+      "bitrate": 96,
+      "streamUrl": "https://stream.rcast.net/69794"
     }
   ]
 }
