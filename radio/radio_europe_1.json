@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T23:48:19Z",
+  "updated": "2026-12-04T13:01:25Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -3765,19 +3765,6 @@
       "genre": "Folk",
       "countryCode": "BA",
       "streamUrl": "http://stream.rtvbn.com:8522/;.mp3"
-    },
-    {
-      "id": "rb2_radio_bet_d90ff06b",
-      "title": "Radio Bet",
-      "subtitle": "Folk, Izvorna",
-      "imageUrl": "",
-      "streamUrl": "https://cast1.asurahosting.com/proxy/betradio/stream",
-      "location": "Bosnia And Herzegovina",
-      "genre": "Folk",
-      "countryCode": "BA",
-      "language": "bosnian",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_biha_18a26d7f",
@@ -25162,18 +25149,6 @@
       "streamUrl": "https://dispatcher.rndfnk.com/rbb/fritz/live/mp3/mid"
     },
     {
-      "id": "ffn_de_b7fa197b",
-      "title": "ffn",
-      "subtitle": "Pop",
-      "location": "Germany",
-      "genre": "Pop",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 10,
-      "bitrate": 192,
-      "streamUrl": "https://ffn-de-hz-fal-stream04-cluster01.radiohost.de/ffn_mp3-192"
-    },
-    {
       "id": "absolut_bella_de_88d69664",
       "title": "Absolut bella",
       "subtitle": "Discofox+Schlager",
@@ -36056,6 +36031,114 @@
       "clickCount": 9,
       "bitrate": 128,
       "streamUrl": "https://frontend.streamonkey.net/rt1-ch02/stream/mp3"
+    },
+    {
+      "id": "laut_fm_bremen_city_nights_de_742a265b",
+      "title": "LAUT.FM Bremen City Nights",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/bremencitynights"
+    },
+    {
+      "id": "r_dio_24_andorra_ad_15e063d2",
+      "title": "Ràdio 24 Andorra",
+      "subtitle": "Ad",
+      "location": "Andorra",
+      "genre": "Ad",
+      "countryCode": "AD",
+      "language": "catalan",
+      "clickCount": 8,
+      "bitrate": 96,
+      "streamUrl": "https://stream.radio24andorra.com/8020/stream"
+    },
+    {
+      "id": "radio_17_de_ba548fde",
+      "title": "radio 17",
+      "subtitle": "Pop",
+      "location": "Germany",
+      "genre": "Pop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/radio-17"
+    },
+    {
+      "id": "mlp_radio_de_247ce8cc",
+      "title": "mlp.radio",
+      "subtitle": "Mlp",
+      "location": "Germany",
+      "genre": "Mlp",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 192,
+      "streamUrl": "https://dash.mlp.radio/listen/mlpfm/radio.mp3"
+    },
+    {
+      "id": "radio_flr1_de_f0496a9a",
+      "title": "Radio FLR1",
+      "subtitle": "Charts",
+      "location": "Germany",
+      "genre": "Charts",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 192,
+      "streamUrl": "https://stream.hoerfunkbundstream.de:35102/stream"
+    },
+    {
+      "id": "metropol_fm_rhein_neckar_de_1ab50e94",
+      "title": "Metropol FM (Rhein-Neckar)",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://metropolfm.streamabc.net/77-mfmrheinneckar-mp3-256-8383055?sABC=69n8n4n3%230%237714q36p7s5253q38p7p746223636q3r%23enqvbfcurer&aw_0_1st.playerid=radiosphere&amsparams=playerid:radiosphere;skey:1772659875"
+    },
+    {
+      "id": "rpr1_hip_hop_de_f258f5c0",
+      "title": "RPR1. Hip-Hop",
+      "subtitle": "Hip-Hop",
+      "location": "Germany",
+      "genre": "Hip-Hop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rpr1.de/hiphop/mp3-128/radiobrowser"
+    },
+    {
+      "id": "radio_okj_de_e8850d6e",
+      "title": "Radio OKJ",
+      "subtitle": "Bürgerradio",
+      "location": "Germany",
+      "genre": "Bürgerradio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://stream.radio-okj.de:8443/okj"
+    },
+    {
+      "id": "radiosilesia_de_36de7e94",
+      "title": "RadioSilesia",
+      "subtitle": "Folk",
+      "location": "Germany",
+      "genre": "Folk",
+      "countryCode": "DE",
+      "language": "polish",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://s1.slotex.pl/shoutcast/7350/stream"
     }
   ]
 }

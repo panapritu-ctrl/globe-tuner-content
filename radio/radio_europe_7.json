@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T23:48:18Z",
+  "updated": "2026-12-04T13:01:25Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -14935,19 +14935,6 @@
       "countryCode": "RS"
     },
     {
-      "id": "rb2_skc_slobodni_260195b9",
-      "title": "skc slobodni",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://skc.fm/hls/skc_radio/aac_hifi.m3u8",
-      "location": "Serbia",
-      "genre": "Radio",
-      "countryCode": "RS",
-      "language": "serbian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_ivija_radio_512caa5f",
       "title": "Čivijaš Radio",
       "subtitle": "Folk",
@@ -21928,18 +21915,6 @@
       "streamUrl": "https://live9.livemus.com.br:27374/stream"
     },
     {
-      "id": "blok_radio_rs_1432d27f",
-      "title": "Блок Радио (Blok Radio)",
-      "subtitle": "Radio",
-      "location": "Serbia",
-      "genre": "Radio",
-      "countryCode": "RS",
-      "language": "serbian",
-      "clickCount": 3,
-      "bitrate": 0,
-      "streamUrl": "https://stream.blokradio.com/hls/blok_radio/live.m3u8"
-    },
-    {
       "id": "total_fm_pt_555d63fc",
       "title": "Total FM",
       "subtitle": "Algarve",
@@ -25600,18 +25575,6 @@
       "streamUrl": "https://get-radio.sipout.ai/stream/lofi.mp3"
     },
     {
-      "id": "radio_hot_style_ro_ae1fa292",
-      "title": "Radio Hot Style",
-      "subtitle": "Dance",
-      "location": "Romania",
-      "genre": "Dance",
-      "countryCode": "RO",
-      "language": "romanian",
-      "clickCount": 8,
-      "bitrate": 128,
-      "streamUrl": "http://mp3.radiohot.ro:8000/stream"
-    },
-    {
       "id": "antishop_radio_rs_6932821c",
       "title": "Antishop radio",
       "subtitle": "Radio",
@@ -25754,18 +25717,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://mpc.my-control-panel.eu/stream/radiohit"
-    },
-    {
-      "id": "capital_fm_manele_ro_655cd11f",
-      "title": "Capital FM - Manele",
-      "subtitle": "Manele",
-      "location": "Romania",
-      "genre": "Manele",
-      "countryCode": "RO",
-      "language": "romanian",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "http://manele.capitalfm.ro:8020/;"
     },
     {
       "id": "naxi_jazz_radio_rs_5452c2c5",
@@ -26594,6 +26545,102 @@
       "clickCount": 9,
       "bitrate": 0,
       "streamUrl": "https://get-radio.sipout.ai/stream/house.mp3"
+    },
+    {
+      "id": "station_ru_cbe3c545",
+      "title": "Маруся ФМ",
+      "subtitle": "Танцевальная Музыка",
+      "location": "The Russian Federation",
+      "genre": "Танцевальная Музыка",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 55,
+      "bitrate": 128,
+      "streamUrl": "https://listen.vdfm.ru:8000/marusya"
+    },
+    {
+      "id": "r_dio_regional_vila_real_pt_4e17d6bb",
+      "title": "Rádio Regional - Vila Real",
+      "subtitle": "Hits",
+      "location": "Portugal",
+      "genre": "Hits",
+      "countryCode": "PT",
+      "language": "portuguese",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://play.radioregional.pt/stream/3/"
+    },
+    {
+      "id": "disco_magic_ru_842f00e6",
+      "title": "Disco Magic - Новогоднее",
+      "subtitle": "Christmas",
+      "location": "The Russian Federation",
+      "genre": "Christmas",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://radio.discomagic.ru/mood-novogodnee"
+    },
+    {
+      "id": "101_ru_ru_55209387",
+      "title": "101.ru Муслим Магомаев",
+      "subtitle": "Discography",
+      "location": "The Russian Federation",
+      "genre": "Discography",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 10,
+      "bitrate": 64,
+      "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/156"
+    },
+    {
+      "id": "radio_z_ote_przeboje_tarn_w_pl_9283b4f3",
+      "title": "Radio Złote Przeboje Tarnów",
+      "subtitle": "Muzyka Informacje",
+      "location": "Poland",
+      "genre": "Muzyka Informacje",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://radiostream.pl/tuba8928-1.mp3"
+    },
+    {
+      "id": "eska_rock_teraz_polski_rock_pl_e452f37b",
+      "title": "Eska Rock - Teraz Polski Rock",
+      "subtitle": "Polish Rock",
+      "location": "Poland",
+      "genre": "Polish Rock",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 8,
+      "bitrate": 64,
+      "streamUrl": "https://ic2.smcdn.pl/6090-1.aac"
+    },
+    {
+      "id": "play_radio_hit_90s_ro_8621f8f5",
+      "title": "Play Radio Hit 90s",
+      "subtitle": "Eastern-Europe",
+      "location": "Romania",
+      "genre": "Eastern-Europe",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://stream.adradio.ro/8414"
+    },
+    {
+      "id": "get_radio_ru_380f5eb9",
+      "title": "get.radio — Синтвейв",
+      "subtitle": "Music",
+      "location": "The Russian Federation",
+      "genre": "Music",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://get-radio.sipout.ai/stream/synth.mp3"
     }
   ]
 }

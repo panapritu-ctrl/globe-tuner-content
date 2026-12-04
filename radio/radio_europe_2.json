@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T23:48:18Z",
+  "updated": "2026-12-04T13:01:25Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -20284,19 +20284,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_music_for_dreams_radio_316067bd",
-      "title": "Music for Dreams Radio",
-      "subtitle": "Belaric",
-      "imageUrl": "",
-      "streamUrl": "http://s2.radio.co/s0f2948883/listen",
-      "location": "Denmark",
-      "genre": "Belaric",
-      "countryCode": "DK",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_norea_radio_44c2cd31",
       "title": "Norea Radio",
       "subtitle": "Radio",
@@ -23435,19 +23422,6 @@
       "bitrate": 96
     },
     {
-      "id": "rb2_cadena_ser_castell_n_d7414ffd",
-      "title": "Cadena Ser Castellón",
-      "subtitle": "Radio",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cadena_Ser_logo.svg",
-      "streamUrl": "https://27833.live.streamtheworld.com/SER_ASO_CASTELLON.mp3",
-      "location": "Castellón, Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_cadena_ser_c_rdoba_a31abac6",
       "title": "Cadena Ser Córdoba",
       "subtitle": "Radio",
@@ -25260,19 +25234,6 @@
       "language": "spanish",
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_hit_radio_52bcc90b",
-      "title": "Hit radio",
-      "subtitle": "Musica Popular, Noticias",
-      "imageUrl": "",
-      "streamUrl": "http://stm1.emiteonline.com:8004/hitelgrado",
-      "location": "Huesca, Spain",
-      "genre": "Musica Popular",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 3,
-      "bitrate": 96
     },
     {
       "id": "hits_1_ibiza_es_39d7fb",
@@ -29556,18 +29517,6 @@
       "streamUrl": "https://stream.bigfm.de/niedersachsen/mp3-128/radiobrowser"
     },
     {
-      "id": "coloradio_zett_de_9eff7d75",
-      "title": "coloRadio+Zett",
-      "subtitle": "Coloradio",
-      "location": "Germany",
-      "genre": "Coloradio",
-      "countryCode": "DE",
-      "language": "czech",
-      "clickCount": 3,
-      "bitrate": 320,
-      "streamUrl": "http://studio.coloradio.org:8000/coloradio-a.mp3"
-    },
-    {
       "id": "trigger_fm_max_sd_stream_de_d59c1818",
       "title": "Trigger.FM MAX (SD Stream)",
       "subtitle": "80Er",
@@ -33636,18 +33585,6 @@
       "streamUrl": "https://stream.ffn.de/energybremen/mp3-192/livestream.mp3"
     },
     {
-      "id": "nordic_lodge_copenhagen_dk_27f714aa",
-      "title": "nordic lodge copenhagen",
-      "subtitle": "Radio",
-      "location": "Denmark",
-      "genre": "Radio",
-      "countryCode": "DK",
-      "language": null,
-      "clickCount": 17,
-      "bitrate": 128,
-      "streamUrl": "http://radio.streemlion.com:1160/stream"
-    },
-    {
       "id": "r_sa_italo_disco_de_5e620362",
       "title": "R.SA Italo Disco",
       "subtitle": "Radio",
@@ -35448,30 +35385,6 @@
       "streamUrl": "https://live.stream.radioarabella.de/radioarabella-kuschelpop/stream/mp3?aggregator=aramuc"
     },
     {
-      "id": "dr_p2_aac_dk_0aeeaf1d",
-      "title": "DR P2 (AAC)",
-      "subtitle": "Radio",
-      "location": "Denmark",
-      "genre": "Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 4,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p2/masterab.m3u8"
-    },
-    {
-      "id": "dr_p4_syd_aac_dk_74eaa8c5",
-      "title": "DR P4 Syd (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 4,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4syd/masterab.m3u8"
-    },
-    {
       "id": "metropol_fm_stuttgart_de_0ab72156",
       "title": "Metropol FM (Stuttgart)",
       "subtitle": "Turkish Music",
@@ -36358,6 +36271,186 @@
       "clickCount": 9,
       "bitrate": 96,
       "streamUrl": "https://stream.rcast.net/69794"
+    },
+    {
+      "id": "artexicy_ovr_1_de_021feee8",
+      "title": "ARTEXICY-OVR-1",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 28,
+      "bitrate": 0,
+      "streamUrl": "https://httpbin.org/response-headers?Server=ARTEXICYSRV&Content-Type=audio/mpeg&icy-name=ARTEXICYNAME&icy-description=ARTEXICYDESC&icy-url=http%3A%2F%2Fartexicy.example%2F&icy-genre=ARTEXICYGENRE"
+    },
+    {
+      "id": "artex_ext_5292_target_de_13dbf552",
+      "title": "ARTEX-EXT-5292-TARGET",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 27,
+      "bitrate": 0,
+      "streamUrl": "https://httpbin.org/response-headers?Content-Type=audio/mpeg"
+    },
+    {
+      "id": "fluxfm_listen_to_berlin_64k_mp3_de_869abc37",
+      "title": "FluxFM Listen To Berlin | 64k MP3",
+      "subtitle": "Contemporary",
+      "location": "Germany",
+      "genre": "Contemporary",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://fluxmusic.api.radiosphere.io/channels/listen-to-berlin/stream.mp3?quality=1"
+    },
+    {
+      "id": "nsr_stadtradio_de_509a608b",
+      "title": "NSR Stadtradio",
+      "subtitle": "70S",
+      "location": "Germany",
+      "genre": "70S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/nsr-das-stadtradio"
+    },
+    {
+      "id": "hitradar_atomicradio_de_1c0e70cb",
+      "title": "HITRADAR - atomicradio",
+      "subtitle": "Atomicradio",
+      "location": "Germany",
+      "genre": "Atomicradio",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 352,
+      "streamUrl": "https://listen.atomic.radio/hitradar.m3u8"
+    },
+    {
+      "id": "br3_de_0929b2ae",
+      "title": "BR3",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://streams.br.de/bayern3_2.m3u"
+    },
+    {
+      "id": "antenne_ingolstadt_de_3518359b",
+      "title": "ANTENNE INGOLSTADT",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://antenne-ingolstadt.stream.laut.fm/antenne-ingolstadt"
+    },
+    {
+      "id": "skyradio_de_7f1232e0",
+      "title": "Skyradio",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://skyradio.stream.laut.fm/skyradio"
+    },
+    {
+      "id": "fluxfm_chillout_radio_64k_mp3_de_7fa0af0a",
+      "title": "FluxFM Chillout Radio | 64k MP3",
+      "subtitle": "Chillout",
+      "location": "Germany",
+      "genre": "Chillout",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://fluxmusic.api.radiosphere.io/channels/chillout-radio/stream.mp3?quality=1"
+    },
+    {
+      "id": "wdr_1_live_de_1b20d7de",
+      "title": "WDR 1 LIVE",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 192,
+      "streamUrl": "https://addrad.io/4WRP7j"
+    },
+    {
+      "id": "rpr1_best_of_80s_de_cec4d697",
+      "title": "RPR1. Best of 80s",
+      "subtitle": "80S",
+      "location": "Germany",
+      "genre": "80S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://streams.rpr1.de/rpr-80er-128-mp3?usid=0-0-H-M-D-01"
+    },
+    {
+      "id": "rock_fm_rhein_neckar_de_b8f5b686",
+      "title": "Rock FM (Rhein-Neckar)",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://audiotainment-sw.streamabc.net/atsw-rockfmrheinneckar-mp3-128-9812465?sABC=69n8n66s%230%237714q36p7s5253q38p7p746223636q3r%23cevingr&aw_0_1st.playerid=private&amsparams=playerid:private;skey:1772660335"
+    },
+    {
+      "id": "radio_zwiebel_de_5f88ab98",
+      "title": "Radio Zwiebel",
+      "subtitle": "Alternate",
+      "location": "Germany",
+      "genre": "Alternate",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://server7.streamserver24.com:8080/proxy/radiozwiebel?mp=/stream"
+    },
+    {
+      "id": "swr_4_freiburg_de_eff963e2",
+      "title": "SWR 4 Freiburg",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://liveradio.swr.de/sw282p3/swr4fr/play.mp3"
+    },
+    {
+      "id": "radio_regenbogen_modern_pop_de_d4c6f603",
+      "title": "Radio Regenbogen - Modern Pop",
+      "subtitle": "Modern Pop",
+      "location": "Germany",
+      "genre": "Modern Pop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://stream.regenbogen.de/modernpop/aac-128/radiobrowser"
     }
   ]
 }

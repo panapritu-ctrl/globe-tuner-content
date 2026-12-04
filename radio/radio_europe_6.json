@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T23:48:18Z",
+  "updated": "2026-12-04T13:01:25Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -6585,19 +6585,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb_m_1_4a097926",
-      "title": "m-1",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://radio.m-1.fm/lietus/MP3320",
-      "location": "Lithuania",
-      "genre": "Radio",
-      "countryCode": "LT",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 320
-    },
-    {
       "id": "pmr_lt_world_music_radio_lt",
       "title": "pmr.lt - world music radio",
       "subtitle": "World Music",
@@ -7699,19 +7686,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_drive_fm_78160e93",
-      "title": "Drive FM",
-      "subtitle": "Hits",
-      "imageUrl": "",
-      "streamUrl": "http://109.185.236.241:8000/DriveFM",
-      "location": "The Republic Of Moldova",
-      "genre": "Hits",
-      "countryCode": "MD",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 320
     },
     {
       "id": "rb_eco_fm_978c9832",
@@ -12789,19 +12763,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_mixstream_radio_pop_hits_36be4815",
-      "title": "MixStream Radio - Pop & Hits",
-      "subtitle": "24/7, Charts",
-      "imageUrl": "https://mixstream.info/favicon-512x512.png",
-      "streamUrl": "https://radio.mixstream.nl/pop.mp3",
-      "location": "Noord-Brabant, The Netherlands",
-      "genre": "24/7",
-      "countryCode": "NL",
-      "language": "dutch",
-      "clickCount": 1,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_mixstream_radio_soul_9c907e5b",
       "title": "MixStream Radio - Soul",
       "subtitle": "24/7, Funk",
@@ -15010,19 +14971,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_radio_bergeijk_flac_35aa79d3",
-      "title": "Radio Bergeijk FLAC",
-      "subtitle": "Flac, Pop",
-      "imageUrl": "",
-      "streamUrl": "https://stream.radiobergeijk.nl/listen/radio_bergeijk/flac",
-      "location": "The Netherlands",
-      "genre": "Flac",
-      "countryCode": "NL",
-      "language": "english",
-      "clickCount": 2,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_bildtstar_688fad81",
@@ -23403,18 +23351,6 @@
       "streamUrl": "https://stream.iceradio.nl/baarsclassicrock"
     },
     {
-      "id": "radio_538_nonstop_nl_3da02182",
-      "title": "Radio 538 Nonstop",
-      "subtitle": "Radio",
-      "location": "The Netherlands",
-      "genre": "Radio",
-      "countryCode": "NL",
-      "language": "dutch",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://20133.live.streamtheworld.com:3690/TLPSTR09_SC"
-    },
-    {
       "id": "kink_http_nl_dd5fc0e6",
       "title": "KINK - http",
       "subtitle": "Alternative",
@@ -28753,6 +28689,114 @@
       "clickCount": 9,
       "bitrate": 192,
       "streamUrl": "https://server-67.stream-server.nl:18752/stream"
+    },
+    {
+      "id": "rtw_nl_7d626f87",
+      "title": "RTW",
+      "subtitle": "Local News",
+      "location": "The Netherlands",
+      "genre": "Local News",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 10,
+      "bitrate": 256,
+      "streamUrl": "https://player.streamforce.nl:8502/stream"
+    },
+    {
+      "id": "radioattivit_it_713df043",
+      "title": "Radioattività",
+      "subtitle": "Trieste",
+      "location": "Italy",
+      "genre": "Trieste",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://nr5.newradio.it/proxy/finmedia?mp=/stream"
+    },
+    {
+      "id": "maxhitradio24_nl_745f91f0",
+      "title": "Maxhitradio24",
+      "subtitle": "60'S",
+      "location": "The Netherlands",
+      "genre": "60'S",
+      "countryCode": "NL",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 320,
+      "streamUrl": "https://streaming.shoutcast.com/maxhitradio24"
+    },
+    {
+      "id": "radio_atlantic_no_28bd5c61",
+      "title": "Radio Atlantic",
+      "subtitle": "No",
+      "location": "Norway",
+      "genre": "No",
+      "countryCode": "NO",
+      "language": "norwegian",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://audio.jaerradiogruppen.no/atlantic_hq"
+    },
+    {
+      "id": "groove_back_radio_it_63291171",
+      "title": "GRooVe back Radio",
+      "subtitle": "Groove",
+      "location": "Italy",
+      "genre": "Groove",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://onair7.xdevel.com/proxy/xautocloud_hktn_2456?mp=/;stream/;"
+    },
+    {
+      "id": "european_hit_radio_tiktok_hits_lv_8d8869f2",
+      "title": "European Hit Radio - TikTok Hits",
+      "subtitle": "Dance",
+      "location": "Latvia",
+      "genre": "Dance",
+      "countryCode": "LV",
+      "language": "latvian",
+      "clickCount": 8,
+      "bitrate": 96,
+      "streamUrl": "https://stream.ehrhiti.lv:8000/Stream_38.aac"
+    },
+    {
+      "id": "play_radio_mk_435a748e",
+      "title": "Play Radio",
+      "subtitle": "Dance",
+      "location": "Republic Of North Macedonia",
+      "genre": "Dance",
+      "countryCode": "MK",
+      "language": "macedonian",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://live.playfm.mk:8046/live"
+    },
+    {
+      "id": "weeff_radio_nl_b199a308",
+      "title": "WEEFF Radio",
+      "subtitle": "Radio",
+      "location": "The Netherlands",
+      "genre": "Radio",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://ice.cr1.streamzilla.xlcdn.com:8000/sz=weeff=weeffradio"
+    },
+    {
+      "id": "sparkradio_nl_517f95ef",
+      "title": "Sparkradio",
+      "subtitle": "Charts",
+      "location": "The Netherlands",
+      "genre": "Charts",
+      "countryCode": "NL",
+      "language": "nederlandstalig",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://az10.yesstreaming.net:8400/radio.mp3"
     }
   ]
 }

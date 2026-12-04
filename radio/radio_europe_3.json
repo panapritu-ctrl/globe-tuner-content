@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T23:48:18Z",
+  "updated": "2026-12-04T13:01:25Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -1104,15 +1104,6 @@
       "language": "spanish",
       "clickCount": 2,
       "bitrate": 128
-    },
-    {
-      "id": "radiole_espa_a_es_162203",
-      "title": "RADIOLE (España)",
-      "subtitle": "Música Española",
-      "location": "Madrid, Spain",
-      "genre": "Música Española",
-      "streamUrl": "https://20043.live.streamtheworld.com/RADIOLE.mp3",
-      "countryCode": "ES"
     },
     {
       "id": "rb2_radiopermu_1800fa0b",
@@ -24832,18 +24823,6 @@
       "streamUrl": "http://eu1.lhdserver.es:9046/stream"
     },
     {
-      "id": "mezzo_live_fr_d354f6f9",
-      "title": "Mezzo live",
-      "subtitle": "Classical",
-      "location": "France",
-      "genre": "Classical",
-      "countryCode": "FR",
-      "language": "francaise",
-      "clickCount": 4,
-      "bitrate": 4880,
-      "streamUrl": "http://stream.mcquack.net/276/index.m3u8"
-    },
-    {
       "id": "1mix_radio_trance_uk_320kb_mp3_gb_64081bcc",
       "title": "1Mix Radio - Trance (UK) 320kb mp3",
       "subtitle": "Trance",
@@ -27628,18 +27607,6 @@
       "streamUrl": "https://publichealthradioit.ice.infomaniak.ch/publichealthradioit-128.mp3"
     },
     {
-      "id": "cope_madrid_fm_es_e696c5a4",
-      "title": "Cope Madrid FM",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 218,
-      "bitrate": 64,
-      "streamUrl": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
-    },
-    {
       "id": "nrj_fi_470883a4",
       "title": "NRJ",
       "subtitle": "Pop",
@@ -27842,18 +27809,6 @@
       "clickCount": 7,
       "bitrate": 112,
       "streamUrl": "https://stream-mz.hellorayo.co.uk/net2devon.mp3?aw_0_1st.skey=1602676850"
-    },
-    {
-      "id": "sevilla_fc_radio_es_d1f7ea91",
-      "title": "Sevilla FC Radio",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8"
     },
     {
       "id": "music_radio_disco_fr_bc24fba2",
@@ -29018,6 +28973,126 @@
       "clickCount": 9,
       "bitrate": 128,
       "streamUrl": "https://dispatcher.rndfnk.com/crtve/rne5/ctb/mp3/high"
+    },
+    {
+      "id": "mdt_radio_es_2a744e81",
+      "title": "MDT RADIO",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://mdtradio.emitironline.com/mdtwebMaster"
+    },
+    {
+      "id": "cope_valencia_es_9454f3b7",
+      "title": "Cope + Valencia",
+      "subtitle": "News And Talk",
+      "location": "Spain",
+      "genre": "News And Talk",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 8,
+      "bitrate": 96,
+      "streamUrl": "https://wecast04-o-cloud.flumotion.com/copesedes/valencia-mas.mp3"
+    },
+    {
+      "id": "nexradio_es_981f5747",
+      "title": "NexRadio",
+      "subtitle": "Ibiza",
+      "location": "Spain",
+      "genre": "Ibiza",
+      "countryCode": "ES",
+      "language": "dutch",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://nexradio.nl/ruud-dj/stream"
+    },
+    {
+      "id": "coast_ibiza_es_e55b6c14",
+      "title": "Coast Ibiza",
+      "subtitle": "Rock / Feel Good",
+      "location": "Spain",
+      "genre": "Rock / Feel Good",
+      "countryCode": "ES",
+      "language": "dutch",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://coastibiza.com/kost/stream"
+    },
+    {
+      "id": "moi_web_radio_fi_8760f341",
+      "title": "MOI Web Radio",
+      "subtitle": "Fi",
+      "location": "Finland",
+      "genre": "Fi",
+      "countryCode": "FI",
+      "language": "finnish",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://everestcast.streams.ovh/MOIWebRadio"
+    },
+    {
+      "id": "prun_fr_eb037624",
+      "title": "Prun'",
+      "subtitle": "Eclectic",
+      "location": "France",
+      "genre": "Eclectic",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://www.prun.net/stream/"
+    },
+    {
+      "id": "plixsend_montargis_fr_23fc1dd3",
+      "title": "PlixSend Montargis",
+      "subtitle": "French",
+      "location": "France",
+      "genre": "French",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://plixsend.eu/listen/montargis/stream"
+    },
+    {
+      "id": "plixsend_occitanie_fr_3ea46673",
+      "title": "PlixSend Occitanie",
+      "subtitle": "French",
+      "location": "France",
+      "genre": "French",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://plixsend.eu/listen/occitanie/stream"
+    },
+    {
+      "id": "antxeta_irratia_fr_ce33d490",
+      "title": "Antxeta irratia",
+      "subtitle": "Local News",
+      "location": "France",
+      "genre": "Local News",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://streaming.antxetamedia.eus:8443/antxeta1"
+    },
+    {
+      "id": "cotevibes_fr_b112abb2",
+      "title": "COTEVIBES",
+      "subtitle": "Local",
+      "location": "France",
+      "genre": "Local",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 7,
+      "bitrate": 320,
+      "streamUrl": "https://stream10.vestaradio.com/COTEVIBES"
     }
   ]
 }
