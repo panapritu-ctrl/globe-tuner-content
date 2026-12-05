@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-04T13:01:25Z",
+  "updated": "2026-12-05T06:02:55Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -3154,15 +3154,6 @@
       "genre": "Jazz",
       "countryCode": "DE",
       "streamUrl": "http://stream.laut.fm/jazzrockfusion"
-    },
-    {
-      "id": "jazzradio_106_8_berlin_de_96074d",
-      "title": "JazzRadio 106.8 Berlin",
-      "subtitle": "Jazz",
-      "location": "Berlin, Germany",
-      "genre": "Jazz",
-      "countryCode": "DE",
-      "streamUrl": "https://streaming.radio.co/s774887f7b/listen"
     },
     {
       "id": "rb2_jazzradio_groovefm_960cbd93",
@@ -34845,18 +34836,6 @@
       "streamUrl": "https://radio.linuxmc.tech/huge-fm"
     },
     {
-      "id": "dr_p4_sj_lland_aac_dk_760081a0",
-      "title": "DR P4 Sjælland (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 4,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4sjaelland/masterab.m3u8"
-    },
-    {
       "id": "neuroscope_fm_mobile_128k_ee_09f7c9d1",
       "title": "NEUROSCOPE FM (mobile 128k)",
       "subtitle": "Adult Contemporary",
@@ -35251,18 +35230,6 @@
       "clickCount": 4,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4nordjylland/masterab.m3u8"
-    },
-    {
-      "id": "dr_p5_nordjylland_aac_dk_6d29407b",
-      "title": "DR P5 Nordjylland (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 4,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5nordjylland/masterab.m3u8"
     },
     {
       "id": "dr_p4_stjylland_aac_dk_86d978b1",
@@ -36451,6 +36418,18 @@
       "clickCount": 7,
       "bitrate": 0,
       "streamUrl": "https://stream.regenbogen.de/modernpop/aac-128/radiobrowser"
+    },
+    {
+      "id": "radio_soft_dk_1c830690",
+      "title": "Radio Soft",
+      "subtitle": "Denmark",
+      "location": "Denmark",
+      "genre": "Denmark",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://live-bauerdk.sharp-stream.com/radiosoft_dk_mp3"
     }
   ]
 }

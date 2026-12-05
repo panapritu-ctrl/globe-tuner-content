@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-04T13:01:25Z",
+  "updated": "2026-12-05T06:02:55Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -15227,19 +15227,6 @@
       "bitrate": 64
     },
     {
-      "id": "rb2_101_ru_69079673",
-      "title": "101.ru Чайф",
-      "subtitle": "64Kbps, Aac",
-      "imageUrl": "https://cdn2.101.ru/proxy/vardata/modules/channel/image/529f449f0fd5552600b56a02447a5c78.png",
-      "streamUrl": "https://srv01.gpmradio.ru:8443/stream/pro/aac/64/106",
-      "location": "Web, The Russian Federation",
-      "genre": "64Kbps",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 1,
-      "bitrate": 64
-    },
-    {
       "id": "rb2_102_3_fm_1a9eb4a3",
       "title": "102.3 FM Хомякс Луганск",
       "subtitle": "Russian Hits",
@@ -22959,18 +22946,6 @@
       "streamUrl": "https://radio.radiosoundtm.online/listen/radio_sound_tm/radio.mp3"
     },
     {
-      "id": "music_for_life_ro_65a4da0c",
-      "title": "Music for Life",
-      "subtitle": "90'S",
-      "location": "Romania",
-      "genre": "90'S",
-      "countryCode": "RO",
-      "language": null,
-      "clickCount": 8,
-      "bitrate": 320,
-      "streamUrl": "https://listen.blacklotusmusic.life/stream/main"
-    },
-    {
       "id": "hoid_radio_pl_8ed2cadc",
       "title": "HOID RADIO",
       "subtitle": "Club",
@@ -23617,18 +23592,6 @@
       "clickCount": 5,
       "bitrate": 192,
       "streamUrl": "http://188.40.109.122:8000/ices"
-    },
-    {
-      "id": "101_ru_ru_6ed2de4e",
-      "title": "101.RU - Дискотека СССР",
-      "subtitle": "Nostalgia",
-      "location": "The Russian Federation",
-      "genre": "Nostalgia",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 5,
-      "bitrate": 64,
-      "streamUrl": "https://pub0201.101.ru/stream/pro/aac/64/144"
     },
     {
       "id": "forever_young_radio_ro_90c3d779",
@@ -26641,6 +26604,102 @@
       "clickCount": 8,
       "bitrate": 0,
       "streamUrl": "https://get-radio.sipout.ai/stream/synth.mp3"
+    },
+    {
+      "id": "station_ru_8fac4c8f",
+      "title": "Радио \"Маяк\"",
+      "subtitle": "Radio",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "countryCode": "RU",
+      "language": "язык: русский",
+      "clickCount": 23,
+      "bitrate": 320,
+      "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/mayakfm"
+    },
+    {
+      "id": "fm_radio_manele_ro_ea4cab3d",
+      "title": "FM Radio Manele",
+      "subtitle": "Manele",
+      "location": "Romania",
+      "genre": "Manele",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "http://a.fmradiomanele.ro:8054/stream"
+    },
+    {
+      "id": "radio_zu_ro_878c49bd",
+      "title": "Radio ZU",
+      "subtitle": "Adult Contemporary",
+      "location": "Romania",
+      "genre": "Adult Contemporary",
+      "countryCode": "RO",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 96,
+      "streamUrl": "http://zuicast.digitalag.ro:9420/zu"
+    },
+    {
+      "id": "naxi_fitness_rs_f2e3a070",
+      "title": "Naxi Fitness",
+      "subtitle": "Electronic",
+      "location": "Serbia",
+      "genre": "Electronic",
+      "countryCode": "RS",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://naxidigital-fitness128ssl.streaming.rs:8292/;stream.nsv"
+    },
+    {
+      "id": "radio_discoparty_pl_pl_071584f8",
+      "title": "Radio DiscoParty.pl",
+      "subtitle": "Central-Europe",
+      "location": "Poland",
+      "genre": "Central-Europe",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://s1.slotex.pl/shoutcast/7432/listen.xtl?sid=1/stream"
+    },
+    {
+      "id": "radio_canto_da_musica_portuguesa_pt_75cd2479",
+      "title": "Radio Canto Da Musica Portuguesa",
+      "subtitle": "Portugal",
+      "location": "Portugal",
+      "genre": "Portugal",
+      "countryCode": "PT",
+      "language": "portuguese",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://server.vendaslotus.pt/8024/stream"
+    },
+    {
+      "id": "radio_folclor_ro_6a108776",
+      "title": "Radio Folclor",
+      "subtitle": "Folclor",
+      "location": "Romania",
+      "genre": "Folclor",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://ssl.omegahost.ro/8092/stream"
+    },
+    {
+      "id": "radioplay_colinde_ro_a91692a1",
+      "title": "RadioPlay Colinde",
+      "subtitle": "Colinde",
+      "location": "Romania",
+      "genre": "Colinde",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://colinde.radioplay.ro/mp3"
     }
   ]
 }

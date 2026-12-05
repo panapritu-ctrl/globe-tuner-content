@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-04T13:01:25Z",
+  "updated": "2026-12-05T06:02:55Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -27547,18 +27547,6 @@
       "streamUrl": "https://listen-magna-dmin.sharp-stream.com/magna.mp3"
     },
     {
-      "id": "france24_arabic_fr_a2a63f6f",
-      "title": "France24 arabic",
-      "subtitle": "News",
-      "location": "France",
-      "genre": "News",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 1095,
-      "streamUrl": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
-    },
-    {
       "id": "ici_alsace_fr_ff3eae10",
       "title": "Ici Alsace",
       "subtitle": "France",
@@ -29093,6 +29081,90 @@
       "clickCount": 7,
       "bitrate": 320,
       "streamUrl": "https://stream10.vestaradio.com/COTEVIBES"
+    },
+    {
+      "id": "cope_madrid_fm_es_e696c5a4",
+      "title": "Cope Madrid FM",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 193,
+      "bitrate": 64,
+      "streamUrl": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
+    },
+    {
+      "id": "radio_noel_com_fr_b8ac2d51",
+      "title": "Radio Noel.com",
+      "subtitle": "Fr",
+      "location": "France",
+      "genre": "Fr",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 8,
+      "bitrate": 140,
+      "streamUrl": "https://stream2.jupinfo.fr:8443/radiodenoel"
+    },
+    {
+      "id": "radio_ketama_es_08b27123",
+      "title": "Radio Ketama",
+      "subtitle": "Electronic",
+      "location": "Spain",
+      "genre": "Electronic",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://a13.asurahosting.com/listen/radio_ketama/radio.mp3"
+    },
+    {
+      "id": "cope_barcelona_miramar_es_63787c5d",
+      "title": "COPE Barcelona Miramar",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 7,
+      "bitrate": 96,
+      "streamUrl": "https://wecast-bl01.flumotion.com/copesedes/barcelona.mp3"
+    },
+    {
+      "id": "loca_fm_drum_bass_es_3846b6f8",
+      "title": "Loca FM Drum&Bass",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://s2.we4stream.com/listen/loca_drum__bass/live"
+    },
+    {
+      "id": "copesal_es_49c41aae",
+      "title": "copesal",
+      "subtitle": "News",
+      "location": "Spain",
+      "genre": "News",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 56,
+      "streamUrl": "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
+    },
+    {
+      "id": "france24_arabic_fr_a2a63f6f",
+      "title": "France24 arabic",
+      "subtitle": "News",
+      "location": "France",
+      "genre": "News",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 1095,
+      "streamUrl": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
     }
   ]
 }

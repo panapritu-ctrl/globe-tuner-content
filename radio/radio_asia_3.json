@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-04T13:01:25Z",
+  "updated": "2026-12-05T06:02:55Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -7586,19 +7586,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_om_radyo_da32fe6d",
-      "title": "OMÜ Radyo",
-      "subtitle": "Radio",
-      "imageUrl": "https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_884.png?v=5",
-      "streamUrl": "https://omuradyo.ozelip.com/8042/stream",
-      "location": "Samsun, Türkiye",
-      "genre": "Radio",
-      "countryCode": "TR",
-      "language": "turkish",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_ostim_radyo_6555e142",
       "title": "Ostim Radyo",
       "subtitle": "Radio",
@@ -13984,18 +13971,6 @@
       "streamUrl": "https://rx.amfm.link:8000/dearfm"
     },
     {
-      "id": "aksyon_radyo_davao_ph_3424c3cb",
-      "title": "Aksyon Radyo Davao",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 96,
-      "streamUrl": "http://5.9.13.39:8140/stream"
-    },
-    {
       "id": "shopen_anime_radio_pk_c771c017",
       "title": "Shopen Anime Radio",
       "subtitle": "Radio",
@@ -16144,18 +16119,6 @@
       "streamUrl": "https://livestream.rmn.ph/ifmiloilo"
     },
     {
-      "id": "ifm_tacloban_ph_7aec7fd4",
-      "title": "iFM Tacloban",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 96,
-      "streamUrl": "http://livestream.rmn.ph:8000/rmntacloban"
-    },
-    {
       "id": "qbs_radio_97_5_qa_574db7a4",
       "title": "QBS Radio 97.5",
       "subtitle": "Music",
@@ -16226,18 +16189,6 @@
       "clickCount": 11,
       "bitrate": 256,
       "streamUrl": "https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128"
-    },
-    {
-      "id": "vov1_vn_83f53484",
-      "title": "VOV1",
-      "subtitle": "Government",
-      "location": "Vietnam",
-      "genre": "Government",
-      "countryCode": "VN",
-      "language": "vietnamese",
-      "clickCount": 37,
-      "bitrate": 256,
-      "streamUrl": "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
     },
     {
       "id": "star_fm_cebu_ph_fbf582b1",
@@ -17272,18 +17223,6 @@
       "streamUrl": "https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8"
     },
     {
-      "id": "station_tw_2e3de465",
-      "title": "古都電台",
-      "subtitle": "Culture",
-      "location": "Taiwan, Republic Of China",
-      "genre": "Culture",
-      "countryCode": "TW",
-      "language": "hokkien",
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "http://n03.rcs.revma.com/8bpxy9a122hvv"
-    },
-    {
       "id": "powert_rk_dans_tr_233efb52",
       "title": "PowerTürk Dans",
       "subtitle": "Radio",
@@ -17582,18 +17521,6 @@
       "clickCount": 20,
       "bitrate": 277,
       "streamUrl": "https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8"
-    },
-    {
-      "id": "heart_fm_92_7mhz_cdo_city_ph_403fa093",
-      "title": "Heart FM 92.7Mhz CDO City",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 10,
-      "bitrate": 64,
-      "streamUrl": "https://us1.amfmph.com/ssl/heartfmcdo?mp=/stream&1679730513324"
     },
     {
       "id": "dzmm_radyo_patrol_630_ph_c26603d9",
@@ -18122,6 +18049,306 @@
       "clickCount": 8,
       "bitrate": 128,
       "streamUrl": "https://radyoiyi.ozelip.com/8372/stream"
+    },
+    {
+      "id": "vov1_vn_83f53484",
+      "title": "VOV1",
+      "subtitle": "Government",
+      "location": "Vietnam",
+      "genre": "Government",
+      "countryCode": "VN",
+      "language": "vietnamese",
+      "clickCount": 48,
+      "bitrate": 256,
+      "streamUrl": "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
+    },
+    {
+      "id": "ncac_pk_adccbba4",
+      "title": "NCAC",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 96,
+      "streamUrl": "https://whmsonic.radio.gov.pk:7004/stream"
+    },
+    {
+      "id": "hector_sa_7daa329b",
+      "title": "Hector",
+      "subtitle": "Radio",
+      "location": "Saudi Arabia",
+      "genre": "Radio",
+      "countryCode": "SA",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 96,
+      "streamUrl": "http://193.70.34.27:20330/groovy"
+    },
+    {
+      "id": "kompis_fm_pk_501c789c",
+      "title": "Kompis FM",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 96,
+      "streamUrl": "https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1"
+    },
+    {
+      "id": "mexalounge_radio_tr_218aab58",
+      "title": "Mexalounge Radio",
+      "subtitle": "Afro House",
+      "location": "Türkiye",
+      "genre": "Afro House",
+      "countryCode": "TR",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://radyohost.ugnhosting.com/cp/links.php?p=8018&m=pls"
+    },
+    {
+      "id": "dhanak_pk_063167dd",
+      "title": "Dhanak",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://whmsonic.radio.gov.pk:7007/stream?type=http&nocache=12"
+    },
+    {
+      "id": "fm_101_pk_37d08801",
+      "title": "FM 101",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12"
+    },
+    {
+      "id": "jeay_fm_larkana_pk_3737f8d9",
+      "title": "Jeay FM Larkana",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 64,
+      "streamUrl": "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
+    },
+    {
+      "id": "arabesk_t_rkiye_tr_ab82bbb1",
+      "title": "Arabesk Türkiye",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 8,
+      "bitrate": 64,
+      "streamUrl": "http://arabeskturkiye.xyz:9312/stream"
+    },
+    {
+      "id": "i_maj_pop_100_5_tr_a7d9359e",
+      "title": "İmaj Pop 100.5",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 8,
+      "bitrate": 96,
+      "streamUrl": "https://stream.netradyom.com/listen/imajpop/radio.mp3"
+    },
+    {
+      "id": "awam_fm_94_khushab_pk_e3c5b902",
+      "title": "Awam Fm 94 Khushab",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://server.mediacast4u.stream/8010/stream"
+    },
+    {
+      "id": "djlive_pk_f75ecfb5",
+      "title": "Djlive",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://stream.rcast.net/71089"
+    },
+    {
+      "id": "radio_btr_th_29f770e7",
+      "title": "Radio BTR",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://cp11.serverse.com/proxy/radiohappyplus?mp=%2Fstream&1697437438930="
+    },
+    {
+      "id": "radio_fury_fusion_tr_88898ba3",
+      "title": "Radio Fury Fusion",
+      "subtitle": "Alternative",
+      "location": "Türkiye",
+      "genre": "Alternative",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://radyo.turcloud.com.tr/listen/radio_fury_fusion/radio.mp3"
+    },
+    {
+      "id": "radyo_cem_95_5_mhz_tr_30205eb5",
+      "title": "Radyo Cem 95.5 Mhz.",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://erzincan.80.yayin.com.tr/stream/1/?icy=http"
+    },
+    {
+      "id": "liberty_beats_radio_pk_481bfdcc",
+      "title": "Liberty Beats Radio",
+      "subtitle": "Pakistan",
+      "location": "Pakistan",
+      "genre": "Pakistan",
+      "countryCode": "PK",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://cast5.my-control-panel.com/proxy/libertybeats/stream"
+    },
+    {
+      "id": "xradio_sg_727f61c1",
+      "title": "XRadio",
+      "subtitle": "Rest-Asia",
+      "location": "Singapore",
+      "genre": "Rest-Asia",
+      "countryCode": "SG",
+      "language": "chinese",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://azura.xradio.zone/listen/xradio/radio.mp3"
+    },
+    {
+      "id": "kand_fm_tj_f7993869",
+      "title": "Kand FM",
+      "subtitle": "Rest-Asia",
+      "location": "Tajikistan",
+      "genre": "Rest-Asia",
+      "countryCode": "TJ",
+      "language": "russian",
+      "clickCount": 6,
+      "bitrate": 174,
+      "streamUrl": "https://myradio24.org/tamish"
+    },
+    {
+      "id": "arabeskland_tr_a87fe260",
+      "title": "Arabeskland",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 6,
+      "bitrate": 127,
+      "streamUrl": "https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8"
+    },
+    {
+      "id": "radio_clubbin_tr_9cb7a8cd",
+      "title": "Radio Clubbin",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://radioclu.80.yayin.com.tr/stream.nsv"
+    },
+    {
+      "id": "radyo_7_ankara_tr_deb2ec29",
+      "title": "Radyo 7 Ankara",
+      "subtitle": "Radio",
+      "location": "Türkiye",
+      "genre": "Radio",
+      "countryCode": "TR",
+      "language": "türkisch",
+      "clickCount": 6,
+      "bitrate": 64,
+      "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8"
+    },
+    {
+      "id": "seyr_fm_tr_ae384dce",
+      "title": "Seyr FM",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://sslyayin.netyayin.net:10907/stream.nsv"
+    },
+    {
+      "id": "kent_fm_tr_aace675c",
+      "title": "Kent FM",
+      "subtitle": "Radio",
+      "location": "Türkiye",
+      "genre": "Radio",
+      "countryCode": "TR",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8"
+    },
+    {
+      "id": "temp_fm_uz_dcdf27e8",
+      "title": "Temp FM",
+      "subtitle": "Rest-Asia",
+      "location": "Uzbekistan",
+      "genre": "Rest-Asia",
+      "countryCode": "UZ",
+      "language": "russian",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://tempradio-live.uz/streamaac"
+    },
+    {
+      "id": "quran_in_vietnamese_vn_090b5e8a",
+      "title": "Quran in Vietnamese",
+      "subtitle": "Rest-Asia",
+      "location": "Vietnam",
+      "genre": "Rest-Asia",
+      "countryCode": "VN",
+      "language": "vietnamese",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-04T13:01:25Z",
+  "updated": "2026-12-05T06:02:55Z",
   "region": "oceania",
   "stations": [
     {
@@ -4038,19 +4038,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_australian_digital_radio_network_queen_m_dc813a72",
-      "title": "Australian Digital Radio Network - Queen (MP3)",
-      "subtitle": "Queen",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER151",
-      "location": "Sydney NSW, Australia",
-      "genre": "Queen",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_australian_digital_radio_network_radio_d_4e526ced",
       "title": "Australian Digital Radio Network - Radio Darwin",
       "subtitle": "Non-Stop Music",
@@ -7397,19 +7384,6 @@
       "language": "english",
       "clickCount": 1,
       "bitrate": 130
-    },
-    {
-      "id": "rb2_listnr_yeah_the_girls_hls_cfccf67b",
-      "title": "LiSTNR - Yeah The Girls (HLS)",
-      "subtitle": "Pop, Rnb",
-      "imageUrl": "https://i.ibb.co/HphWhmMV/Li-STNR-Square-Tile-3000x3000-YEAH-THE-GIRLS.jpg",
-      "streamUrl": "http://sa47.scastream.com.au/live/yeah-thegirls.stream/playlist.m3u8",
-      "location": "Australia",
-      "genre": "Pop",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 1,
-      "bitrate": 63
     },
     {
       "id": "rb2_listnr_big_sad_hls_bb7a926a",
@@ -14876,18 +14850,6 @@
       "streamUrl": "https://listen.dovafm.com/listen/dovafm/radio.mp3"
     },
     {
-      "id": "nexisfm_radio_au_43cdf884",
-      "title": "NexisFM Radio",
-      "subtitle": "Radio",
-      "location": "Australia",
-      "genre": "Radio",
-      "countryCode": "AU",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 192,
-      "streamUrl": "https://admin.nexisfm.xyz/listen/nexisfm/radio.mp3"
-    },
-    {
       "id": "australian_digital_radio_network_scooter_mp3_au_777c7aae",
       "title": "Australian Digital Radio Network - Scooter (MP3)",
       "subtitle": "Scooter",
@@ -15584,18 +15546,6 @@
       "streamUrl": "http://abm22.com.au:8000/CONTAINER19"
     },
     {
-      "id": "australian_digital_radio_network_1940s_mp3_au_9fbce690",
-      "title": "Australian Digital Radio Network - 1940s (MP3)",
-      "subtitle": "1940S",
-      "location": "Australia",
-      "genre": "1940S",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER100"
-    },
-    {
       "id": "australian_digital_radio_network_trap_mp3_au_827972dc",
       "title": "Australian Digital Radio Network - Trap (MP3)",
       "subtitle": "Trap",
@@ -15848,18 +15798,6 @@
       "streamUrl": "https://stream03.syd.hostgeek.com.au/koolfm/stream"
     },
     {
-      "id": "listnr_chill_jazz_hls_au_712feb70",
-      "title": "LiSTNR - Chill Jazz (HLS)",
-      "subtitle": "Chill Jazz",
-      "location": "Australia",
-      "genre": "Chill Jazz",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "http://wz0liw.scahw.com.au/live/chill-jazz.stream/playlist.m3u8"
-    },
-    {
       "id": "abc_radio_sunshine_coast_au_6b2ae3d5",
       "title": "ABC Radio Sunshine Coast",
       "subtitle": "Local",
@@ -15882,18 +15820,6 @@
       "clickCount": 11,
       "bitrate": 0,
       "streamUrl": "https://stream.rcs.revma.com/3c11kc9a303vv"
-    },
-    {
-      "id": "australian_digital_radio_network_1990s_alternative_mp3_au_ce018dcb",
-      "title": "Australian Digital Radio Network - 1990s Alternative (MP3)",
-      "subtitle": "1990S",
-      "location": "Australia",
-      "genre": "1990S",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 8,
-      "bitrate": 128,
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER91"
     },
     {
       "id": "the_fox_au_3c201f63",
@@ -16662,6 +16588,66 @@
       "clickCount": 7,
       "bitrate": 32,
       "streamUrl": "https://streamer5.rightclickitservices.com:18006/aac"
+    },
+    {
+      "id": "antenna_web_palau_pw_b499cc1c",
+      "title": "Antenna Web Palau",
+      "subtitle": "Oceania",
+      "location": "Palau",
+      "genre": "Oceania",
+      "countryCode": "PW",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 320,
+      "streamUrl": "https://tinyurl.com/Antenna-Web-Palau"
+    },
+    {
+      "id": "antenna_web_tuvalu_tv_32563f9d",
+      "title": "Antenna Web Tuvalu",
+      "subtitle": "Oceania",
+      "location": "Tuvalu",
+      "genre": "Oceania",
+      "countryCode": "TV",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 320,
+      "streamUrl": "https://tinyurl.com/Antenna-Web-Tuvalu"
+    },
+    {
+      "id": "10_thousand_city_radio_nz_0168d340",
+      "title": "10 Thousand City Radio",
+      "subtitle": "Auckland",
+      "location": "New Zealand",
+      "genre": "Auckland",
+      "countryCode": "NZ",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://radio.10thousandcity.com/listen/10_thousand_city_radio/radio.mp3"
+    },
+    {
+      "id": "the_platform_kiwi_nz_8f265bf2",
+      "title": "The Platform Kiwi",
+      "subtitle": "Talk Radio",
+      "location": "New Zealand",
+      "genre": "Talk Radio",
+      "countryCode": "NZ",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 96,
+      "streamUrl": "https://streaming.shoutcast.com/the-platformlive"
+    },
+    {
+      "id": "australian_digital_radio_network_michael_jackson_mp3_au_e1c8ddfb",
+      "title": "Australian Digital Radio Network - Michael Jackson (MP3)",
+      "subtitle": "Michael Jackson",
+      "location": "Australia",
+      "genre": "Michael Jackson",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "http://abm21.com.au:8000/CONTAINER144"
     }
   ]
 }
