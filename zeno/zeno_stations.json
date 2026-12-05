@@ -1,6 +1,6 @@
 {
-  "version": 113,
-  "updated": "2026-12-04T04:10:12Z",
+  "version": 114,
+  "updated": "2026-12-05T11:48:44Z",
   "stations": [
     {
       "id": "80s80s_radio_de_9adaa6e1",
@@ -14161,15 +14161,6 @@
       "countryCode": "CH"
     },
     {
-      "id": "australian_digital_radio_network_ac_dc_m_au_b9cd6094",
-      "title": "Australian Digital Radio Network - AC/DC (MP3)",
-      "subtitle": "MP3",
-      "location": "Sydney NSW, Australia",
-      "genre": "Ac/Dc",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER170",
-      "countryCode": "AU"
-    },
-    {
       "id": "radio_felicidad_uruguay_uy_e3156c66",
       "title": "RADIO FELICIDAD - URUGUAY",
       "subtitle": "MP3",
@@ -14419,15 +14410,6 @@
       "genre": "Radio",
       "streamUrl": "http://27223.live.streamtheworld.com/MORFM_S01AAC_SC",
       "countryCode": "PH"
-    },
-    {
-      "id": "radio_campesina_cubana_cu_51b91162",
-      "title": "Radio Campesina Cubana",
-      "subtitle": "MP3",
-      "location": "La Habana, Cuba",
-      "genre": "Salsa",
-      "streamUrl": "https://radiocampesinacubana.stream.laut.fm/radiocampesinacubana?uuid=d3b4c487-4315-d580-0c06-5c4da55102eb&t302=2026-11-27_07-53-05",
-      "countryCode": "CU"
     },
     {
       "id": "radio_helsinki_98_5_mhz_fi_d89e45da",
@@ -15493,15 +15475,6 @@
       "countryCode": "DE"
     },
     {
-      "id": "ini_radijas_lt_dd37f20f",
-      "title": "Žinių Radijas",
-      "subtitle": "MP3",
-      "location": "Vilniaus m., Lithuania",
-      "genre": "Lietuvos Zinios",
-      "streamUrl": "http://netradio.ziniur.lt:8000/ziniur.mp3",
-      "countryCode": "LT"
-    },
-    {
       "id": "light_fm_90_5_90_7_beirut_lb_eb697736",
       "title": "Light FM 90.5 & 90.7 Beirut",
       "subtitle": "AAC+",
@@ -15626,15 +15599,6 @@
       "genre": "Christian Contemporary",
       "streamUrl": "https://radiorlouange.ice.infomaniak.ch/radiorlouange-96.aac",
       "countryCode": "CH"
-    },
-    {
-      "id": "r_dio_kair_s_angola_ao_5fd3e9ed",
-      "title": "Rádio Kairós Angola",
-      "subtitle": "MP3",
-      "location": "Luanda, Angola",
-      "genre": "Christian",
-      "streamUrl": "https://www.radiokairosangola.ao/livenow",
-      "countryCode": "AO"
     },
     {
       "id": "balkan_radio_bg_f39bc197",
@@ -15842,6 +15806,203 @@
       "genre": "Dance",
       "streamUrl": "https://le303.euddn.net/db20c8450d17cad56739232c76cd4b6174c6de702e068b7a5f37536f9b71b1ec495f3def69959e7ed5ac4536e1416e7f59f9fdbd7a8c065868e11769e9dc947058d966cb2be82682f7e56c9b5c7b8f559ef7d4dae8bf96e1575b91c66bd5b42dda13c7e07ce33698a496cff9fe9d81e6acd04a959759c79e57fd7971d21851f123696d8fb64e74278de46cb2f41ac9cc18a5a34b005c2a68d65ef9176e57b1d2c97b0a37298576b498d85c1d040b97ce/md_mhdance.aac",
       "countryCode": "EE"
+    },
+    {
+      "id": "los_40_principales_chile_cl_a4d90922",
+      "title": "Los 40 Principales Chile",
+      "subtitle": "MP3",
+      "location": "Santiago, Chile",
+      "genre": "Hits",
+      "streamUrl": "http://27343.live.streamtheworld.com:3690/LOS40_CHILE_SC",
+      "countryCode": "CL"
+    },
+    {
+      "id": "90s90s_in_the_mix_de_68aab118",
+      "title": "90s90s In The Mix",
+      "subtitle": "MP3",
+      "location": "Schleswig-Holtstein, Germany",
+      "genre": "Radio",
+      "streamUrl": "http://regiocast.streamabc.net/regc-90s90sinthemix9775729-mp3-192-4658440?sABC=6o0s8632%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1796179506",
+      "countryCode": "DE"
+    },
+    {
+      "id": "xhtim_la_mejor_90_7_fm_tijuana_bn_mx_d217cc7f",
+      "title": "XHTIM \"La Mejor\" 90.7 FM Tijuana, BN",
+      "subtitle": "MP3",
+      "location": "Baja California, Mexico",
+      "genre": "Grupera",
+      "streamUrl": "http://18213.live.streamtheworld.com/XHTIM_SC",
+      "countryCode": "MX"
+    },
+    {
+      "id": "love_radio_davao_ph_92ef4062",
+      "title": "Love Radio Davao",
+      "subtitle": "MP3",
+      "location": "The Philippines",
+      "genre": "Radio",
+      "streamUrl": "http://46.4.40.213:8227/stream",
+      "countryCode": "PH"
+    },
+    {
+      "id": "radio_538_party_nl_7bbfab4f",
+      "title": "Radio 538 Party",
+      "subtitle": "MP3",
+      "location": "The Netherlands",
+      "genre": "Party",
+      "streamUrl": "http://22713.live.streamtheworld.com/TLPSTR16_SC",
+      "countryCode": "NL"
+    },
+    {
+      "id": "duo_party_ee_ac2c82b0",
+      "title": "Duo Party",
+      "subtitle": "AAC",
+      "location": "Estonia",
+      "genre": "Dance",
+      "streamUrl": "https://le305.euddn.net/1bc5e71a2f7e3b29753a276d122b92369fd47621ba05cdc6d6e9b513d96c9f40a5c3576b587db6a7d4b12d31619318ff8c99922da3cfcd1ae3af7df237254c997f56591d8991575293440e961becdfecc85a85f28f076dd9061eaeaa568e5fd6372d7197096999d1028604d4df5df20e5523c34feb0db0055514b04da7ee5740f73c4724bdfca70a8483fe3074f8ba3839d3c98015b417753a5cb960d2b4e8df8aba882afa268d737155a03146bfa329/duodance.aac",
+      "countryCode": "EE"
+    },
+    {
+      "id": "radio_erzgebirge_weihnachtsradio_xx_c37c6f09",
+      "title": "Radio Erzgebirge - Weihnachtsradio",
+      "subtitle": "AAC",
+      "location": "Unknown",
+      "genre": "Radio",
+      "streamUrl": "http://streams.bcs-systems.de/slp/xmas/erzgebirge/mp3/web"
+    },
+    {
+      "id": "irish_pub_radio_ie_8bc5b4d9",
+      "title": "Irish Pub Radio",
+      "subtitle": "MP3",
+      "location": "Ireland",
+      "genre": "Folk",
+      "streamUrl": "http://solid24.streamupsolutions.com:8026/live",
+      "countryCode": "IE"
+    },
+    {
+      "id": "hjmo_la_fm_bogot_94_9_fm_co_1bde67e8",
+      "title": "HJMO - La FM Bogotá 94.9 FM",
+      "subtitle": "AAC",
+      "location": "Bogota D.C., Colombia",
+      "genre": "Deportes",
+      "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632c9b23d1dcd7027f32f7fe?aid=6271a4d5d206c3172f3c9a9c&pid=6hxX5Mv7R01NFfWxTjbpEwQOoFd3WbRZ&sid=xRofhRNMaIBvoB3W84xVra44fgqJ2GZW&uid=yeQGYDnbXqEcNi8N4Xjl4CUNUfIZVJXB&es=us-b4-p-e-qg12-audio.cdn.mdstrm.com&ote=1796261685039&ot=8857uQuIipnLBsuPguRYUA&proto=https&pz=us&cP=94000&awCollectionId=6271a4d5d206c3172f3c9a9c&liveId=632c9b23d1dcd7027f32f7fe&listenerId=yeQGYDnbXqEcNi8N4Xjl4CUNUfIZVJXB",
+      "countryCode": "CO"
+    },
+    {
+      "id": "radio_folk_cz_813d29f0",
+      "title": "Radio Folk",
+      "subtitle": "AAC",
+      "location": "Czechia",
+      "genre": "Czech Folk Music",
+      "streamUrl": "https://ice2.abradio.cz/folk64a.aac",
+      "countryCode": "CZ"
+    },
+    {
+      "id": "quran_recitation_by_sheikh_ali_al_hudhai_kw_2a968028",
+      "title": "Quran Recitation by Sheikh Ali Al-Hudhaifi",
+      "subtitle": "MP3",
+      "location": "Kuwait",
+      "genre": "Arabic",
+      "streamUrl": "https://serverkw.quran-uni.com:8186/;",
+      "countryCode": "KW"
+    },
+    {
+      "id": "bigode_grosso_za_47a2c870",
+      "title": "Bigode Grosso",
+      "subtitle": "MP3",
+      "location": "maputo, South Africa",
+      "genre": "Black Music",
+      "streamUrl": "https://cp-1.owh.radio.br/listen/owh_s35468/radio-mp3",
+      "countryCode": "ZA"
+    },
+    {
+      "id": "bethel_radio_pe_e755a460",
+      "title": "Bethel Radio",
+      "subtitle": "MP3",
+      "location": "Lima, Peru",
+      "genre": "Christian",
+      "streamUrl": "https://alfa.betheltv.tv/radiobethel_alexa/4/icecast.audio",
+      "countryCode": "PE"
+    },
+    {
+      "id": "radio_voice_of_the_cross_rvc_koume_cm_b5362701",
+      "title": "Radio Voice of the Cross (RVC) - Koume",
+      "subtitle": "MP3",
+      "location": "Cameroon, Cameroon",
+      "genre": "Africa",
+      "streamUrl": "https://listen.radioking.com/radio/232150/stream/275935",
+      "countryCode": "CM"
+    },
+    {
+      "id": "gn_radio_ethiopia_et_0473db84",
+      "title": "Gn Radio - Ethiopia",
+      "subtitle": "MP3",
+      "location": "Ethiopia, Ethiopia",
+      "genre": "Africa",
+      "streamUrl": "https://a11.asurahosting.com:7360/ethiopia.mp3",
+      "countryCode": "ET"
+    },
+    {
+      "id": "radio_retro_fm_md_0ea49e65",
+      "title": "Radio Retro FM",
+      "subtitle": "AAC",
+      "location": "Moldova, The Republic Of Moldova",
+      "genre": "Eastern-Europe",
+      "streamUrl": "https://radio5.dixi.md/listen/station3/radio_retro128.aac",
+      "countryCode": "MD"
+    },
+    {
+      "id": "radio_culture_242_cg_aa753252",
+      "title": "RADIO CULTURE +242",
+      "subtitle": "MP3",
+      "location": "Congo, The Congo",
+      "genre": "Africa",
+      "streamUrl": "https://listen.radioking.com/radio/654067/stream/717661",
+      "countryCode": "CG"
+    },
+    {
+      "id": "rakevet_az_373bdec7",
+      "title": "Rakevet",
+      "subtitle": "MP3",
+      "location": "Azerbaijan, Azerbaijan",
+      "genre": "Az",
+      "streamUrl": "https://s0.radioheart.ru:8000/RH20728",
+      "countryCode": "AZ"
+    },
+    {
+      "id": "fm_dos_cl_cc767767",
+      "title": "FM Dos",
+      "subtitle": "AAC+",
+      "location": "Chile",
+      "genre": "Pop",
+      "streamUrl": "http://27403.live.streamtheworld.com:3690/FMDOSAAC_SC",
+      "countryCode": "CL"
+    },
+    {
+      "id": "sunshine_live_vocal_trance_de_8c7ded82",
+      "title": "sunshine live - Vocal Trance",
+      "subtitle": "MP3",
+      "location": "Germany",
+      "genre": "192Kbps",
+      "streamUrl": "https://sunsl.streamabc.net/sunsl-vocaltrance-mp3-192-5826863?sABC=6o0so37r%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1796191102",
+      "countryCode": "DE"
+    },
+    {
+      "id": "979_home_radio_manila_ph_41f66122",
+      "title": "979 Home Radio Manila",
+      "subtitle": "AAC+",
+      "location": "The Philippines",
+      "genre": "Radio",
+      "streamUrl": "http://142.44.212.114:9071/stream",
+      "countryCode": "PH"
+    },
+    {
+      "id": "fluxfm_techno_underground_de_e282fc1e",
+      "title": "FluxFM - Techno Underground",
+      "subtitle": "MP3",
+      "location": "Berlin, Germany",
+      "genre": "Techno",
+      "streamUrl": "http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=6o0s9445%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1796183109",
+      "countryCode": "DE"
     }
   ]
 }
