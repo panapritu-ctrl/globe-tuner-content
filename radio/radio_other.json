@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-05T06:02:55Z",
+  "updated": "2026-12-06T05:52:49Z",
   "region": "other",
   "stations": [
     {
@@ -27256,18 +27256,6 @@
       "streamUrl": "https://livestreaming-node-4.srg-ssr.ch/srgssr/rsj/aac/96"
     },
     {
-      "id": "flor_fm_mulhouse_fr_dfaafeee",
-      "title": "Flor FM Mulhouse",
-      "subtitle": "Alsace",
-      "location": "France",
-      "genre": "Alsace",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3"
-    },
-    {
       "id": "hit_west_brest_fr_1a314e72",
       "title": "Hit West Brest",
       "subtitle": "Radio",
@@ -29162,6 +29150,90 @@
       "clickCount": 5,
       "bitrate": 192,
       "streamUrl": "https://radio.vrtcdn.be/vrt/detijdloze/live.m3u8"
+    },
+    {
+      "id": "sinterklaasradio_be_925e71ca",
+      "title": "Sinterklaasradio",
+      "subtitle": "Be",
+      "location": "Belgium",
+      "genre": "Be",
+      "countryCode": "BE",
+      "language": "dutch",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/zuidrandse-radio"
+    },
+    {
+      "id": "80s_forever_radio_we_keep_the_80s_alive_2_stream_ch_2a556b20",
+      "title": "80s Forever Radio - We Keep The 80s Alive  (2. Stream)",
+      "subtitle": "1980'S",
+      "location": "Switzerland",
+      "genre": "1980'S",
+      "countryCode": "CH",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 256,
+      "streamUrl": "https://s2.ssl-stream.com/listen/80s_forever/64.aac"
+    },
+    {
+      "id": "traxx_fm_tech_minimal_ch_9efe912b",
+      "title": "Traxx FM - Tech Minimal",
+      "subtitle": "Commercial-Free",
+      "location": "Switzerland",
+      "genre": "Commercial-Free",
+      "countryCode": "CH",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "http://traxx020.ice.infomaniak.ch/traxx020-low.mp3"
+    },
+    {
+      "id": "traxx_fm_lounge_ch_1c63c365",
+      "title": "Traxx FM - Lounge",
+      "subtitle": "Commercial-Free",
+      "location": "Switzerland",
+      "genre": "Commercial-Free",
+      "countryCode": "CH",
+      "language": null,
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "http://traxx004.ice.infomaniak.ch/traxx004-low.mp3"
+    },
+    {
+      "id": "80s_forever_radio_we_keep_the_80s_alive_ch_1e4a1b87",
+      "title": "80s Forever Radio - We Keep The 80s Alive",
+      "subtitle": "1980S",
+      "location": "Switzerland",
+      "genre": "1980S",
+      "countryCode": "CH",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 256,
+      "streamUrl": "https://s2.ssl-stream.com/listen/80s_forever/256.mp3"
+    },
+    {
+      "id": "t_is_vloms_be_3c0aa892",
+      "title": "’t Is Vloms",
+      "subtitle": "Be",
+      "location": "Belgium",
+      "genre": "Be",
+      "countryCode": "BE",
+      "language": "dutch",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://c38.radioboss.fm/stream/246"
+    },
+    {
+      "id": "1_fm_absolute_top_40_ch_63ef054b",
+      "title": "1.FM - Absolute TOP 40",
+      "subtitle": "Ch",
+      "location": "Switzerland",
+      "genre": "Ch",
+      "countryCode": "CH",
+      "language": "french",
+      "clickCount": 6,
+      "bitrate": 256,
+      "streamUrl": "https://strmreg.1.fm/top40_mobile_mp3"
     }
   ]
 }

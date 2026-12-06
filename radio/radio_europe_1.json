@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-05T06:02:55Z",
+  "updated": "2026-12-06T05:52:50Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -13572,19 +13572,6 @@
       "genre": "Radio",
       "countryCode": "CH",
       "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radiopolis_70c5b03c",
-      "title": "Radiopolis",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://rs01.swissnwx.ch:20080/stream",
-      "location": "Basel, Switzerland",
-      "genre": "Radio",
-      "countryCode": "CH",
-      "language": "german",
       "clickCount": 0,
       "bitrate": 128
     },
@@ -36162,6 +36149,66 @@
       "clickCount": 5,
       "bitrate": 192,
       "streamUrl": "http://rs2.stream24.org:8120/stream"
+    },
+    {
+      "id": "antenna_web_ransol_ad_321f3a41",
+      "title": "Antenna Web Ransol",
+      "subtitle": "Ad",
+      "location": "Andorra",
+      "genre": "Ad",
+      "countryCode": "AD",
+      "language": "catalan",
+      "clickCount": 8,
+      "bitrate": 320,
+      "streamUrl": "https://tinyurl.com/AntennaWebRansol"
+    },
+    {
+      "id": "swr1_bw_de_0b539185",
+      "title": "SWR1 - BW",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://dispatcher.rndfnk.com/swr/swr1/bw/mp3/128/stream.mp3?aggregator=web"
+    },
+    {
+      "id": "arnisa_radio_hd_al_e09751cb",
+      "title": "Arnisa Radio HD",
+      "subtitle": "Al",
+      "location": "Albania",
+      "genre": "Al",
+      "countryCode": "AL",
+      "language": "albanian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/7vdpuvp57zhvv"
+    },
+    {
+      "id": "radio_bet_ba_13aafe9a",
+      "title": "Radio Bet",
+      "subtitle": "Folk",
+      "location": "Bosnia And Herzegovina",
+      "genre": "Folk",
+      "countryCode": "BA",
+      "language": "bosnian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://cast1.asurahosting.com/proxy/betradio/stream"
+    },
+    {
+      "id": "rtv_doboj_ba_658c0360",
+      "title": "RTV Doboj",
+      "subtitle": "Ba",
+      "location": "Bosnia And Herzegovina",
+      "genre": "Ba",
+      "countryCode": "BA",
+      "language": "bosnian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "http://188.40.62.20:8034/stream"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-05T06:02:55Z",
+  "updated": "2026-12-06T05:52:50Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -14350,19 +14350,6 @@
       "countryCode": "FR"
     },
     {
-      "id": "rb2_la_pop_ulaire_flac_0b198130",
-      "title": "La Pop’ulaire FLAC",
-      "subtitle": "Pop",
-      "imageUrl": "",
-      "streamUrl": "http://hyperion.lapopulai.re:8000/radio.flac",
-      "location": "France",
-      "genre": "Pop",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 4,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_la_radio_des_artistes_oubli_s_5903243b",
       "title": "La Radio Des Artistes Oubliés",
       "subtitle": "Alternative, Pop",
@@ -27043,18 +27030,6 @@
       "streamUrl": "https://www.lemellotron.com/stream"
     },
     {
-      "id": "radiotop20_terrassa_es_ff2d5f5e",
-      "title": "RadioTop20 Terrassa",
-      "subtitle": "Dance",
-      "location": "Spain",
-      "genre": "Dance",
-      "countryCode": "ES",
-      "language": "castellano. español",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://app.sonicpanelradio.com/8448/stream"
-    },
-    {
       "id": "nostalgie_apt_fr_3c33192b",
       "title": "Nostalgie Apt",
       "subtitle": "Nostalgie",
@@ -27607,18 +27582,6 @@
       "streamUrl": "https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein"
     },
     {
-      "id": "bbc_afrique_radio_gb_bd80f7c9",
-      "title": "BBC Afrique Radio",
-      "subtitle": "Africa",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Africa",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 25,
-      "bitrate": 101,
-      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_afrique_radio.m3u8"
-    },
-    {
       "id": "kasari_fi_4d021c36",
       "title": "Kasari",
       "subtitle": "Decades",
@@ -27629,18 +27592,6 @@
       "clickCount": 11,
       "bitrate": 64,
       "streamUrl": "https://stream-redirect.bauermedia.fi/kasari/kasari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein"
-    },
-    {
-      "id": "bbc_radio_5_live_uk_hls_akamai_gb_27714514",
-      "title": "BBC Radio 5 Live (UK-HLS-Akamai)",
-      "subtitle": "Radio",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Radio",
-      "countryCode": "GB",
-      "language": null,
-      "clickCount": 11,
-      "bitrate": 339,
-      "streamUrl": "http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_high_sbr_v1/ak/bbc_radio_five_live.m3u8"
     },
     {
       "id": "cyb_rip_radio_fr_0e6258ee",
@@ -29165,6 +29116,138 @@
       "clickCount": 6,
       "bitrate": 1095,
       "streamUrl": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
+    },
+    {
+      "id": "catalunya_r_dio_exclusiu_es_13ca65c8",
+      "title": "Catalunya Ràdio Exclusiu",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 12,
+      "bitrate": 96,
+      "streamUrl": "https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8"
+    },
+    {
+      "id": "3catinfo_r_dio_en_directe_es_9c10232f",
+      "title": "3CatInfo (ràdio) en directe",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://directes-radio-int.3catdirectes.cat/live-content/catalunya-informacio-hls/master.m3u8"
+    },
+    {
+      "id": "ser_catalunya_es_61f3fee4",
+      "title": "SER Catalunya",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CAT.mp3"
+    },
+    {
+      "id": "ser_club_tenerife_es_cbdbfeca",
+      "title": "SER Club Tenerife",
+      "subtitle": "Canarias",
+      "location": "Spain",
+      "genre": "Canarias",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 7,
+      "bitrate": 96,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_TENERIFE.mp3"
+    },
+    {
+      "id": "cope_puertollano_es_fe4ef35f",
+      "title": "Cope Puertollano",
+      "subtitle": "Talk",
+      "location": "Spain",
+      "genre": "Talk",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "http://copepuertollano.ddns.me:8000/stream"
+    },
+    {
+      "id": "tamil_olli_fr_f6b28eaf",
+      "title": "Tamil Olli",
+      "subtitle": "Fr",
+      "location": "France",
+      "genre": "Fr",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://radio3.pro-fhi.net:19035/stream.mp3"
+    },
+    {
+      "id": "radio_boomerang_fr_a21cf33c",
+      "title": "Radio Boomerang",
+      "subtitle": "Alternative",
+      "location": "France",
+      "genre": "Alternative",
+      "countryCode": "FR",
+      "language": "francaise",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://stream.radioboomerang.com:8970/streamboomerang"
+    },
+    {
+      "id": "ser_puertollano_es_b17baa2c",
+      "title": "SER Puertollano",
+      "subtitle": "Castilla-La Mancha",
+      "location": "Spain",
+      "genre": "Castilla-La Mancha",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 96,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PUERTOLLANO.mp3"
+    },
+    {
+      "id": "ser_reus_es_4d513b19",
+      "title": "SER Reus",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_REUS.mp3"
+    },
+    {
+      "id": "todo_el_deporte_en_radio_marca_elche_101_4_fm_es_94933ee1",
+      "title": "Todo el deporte en Radio MARCA Elche 101.4 FM",
+      "subtitle": "C Valenciana",
+      "location": "Spain",
+      "genre": "C Valenciana",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 96,
+      "streamUrl": "https://directo.teleelx.es:8000/radio.mp3"
+    },
+    {
+      "id": "100_johnny_fr_bb8d3214",
+      "title": "100% Johnny",
+      "subtitle": "Fr",
+      "location": "France",
+      "genre": "Fr",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://listen.radioking.com/radio/330148/stream/383350"
     }
   ]
 }
