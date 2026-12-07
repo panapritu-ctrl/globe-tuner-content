@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-06T05:52:50Z",
+  "updated": "2026-12-07T06:12:06Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -23991,15 +23991,6 @@
       "bitrate": 64
     },
     {
-      "id": "gwoka_radio_fr_0f8c10",
-      "title": "🕺 Gwoka Radio",
-      "subtitle": "Radio",
-      "location": "France",
-      "genre": "Radio",
-      "streamUrl": "https://ecmanager2.pro-fhi.net:1650/;",
-      "countryCode": "FR"
-    },
-    {
       "id": "rb2_g_n_rations_afrobeat_e4de79f6",
       "title": "🕺 Générations Afrobeat",
       "subtitle": "Radio",
@@ -26082,18 +26073,6 @@
       "streamUrl": "https://servidor15-2.brlogic.com:7292/live"
     },
     {
-      "id": "jordanne_fm_mauriac_fr_26a80757",
-      "title": "Jordanne FM Mauriac",
-      "subtitle": "Auvergne",
-      "location": "France",
-      "genre": "Auvergne",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://live.jordannefm.fr/JFM-MAU-WEB.mp3"
-    },
-    {
       "id": "https_lgrradio_com_gb_bc6d07d0",
       "title": "https://lgrradio.com/",
       "subtitle": "Radio",
@@ -27702,18 +27681,6 @@
       "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_one_dance.m3u8"
     },
     {
-      "id": "bbc_radio_5_sports_extra_uk_only_gb_7ca967df",
-      "title": "BBC Radio 5 Sports Extra (UK only)",
-      "subtitle": "Sports",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Sports",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 15,
-      "bitrate": 135,
-      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8"
-    },
-    {
       "id": "bbc_radio_1_dance_320kbps_gb_53cfa0ea",
       "title": "BBC Radio 1 Dance (320kbps)",
       "subtitle": "Bbc",
@@ -27724,18 +27691,6 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "https://as-hls-ww.live.cf.md.bbci.co.uk/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d320000.norewind.m3u8"
-    },
-    {
-      "id": "bbc_radio_5_sports_extra_3_uk_only_gb_15a11830",
-      "title": "BBC Radio 5 Sports Extra 3 (UK only)",
-      "subtitle": "Sports",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Sports",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 9,
-      "bitrate": 135,
-      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_sports_extra_3.m3u8"
     },
     {
       "id": "greatest_hits_radio_devon_gb_1cc8480f",
@@ -28384,18 +28339,6 @@
       "clickCount": 4,
       "bitrate": 64,
       "streamUrl": "https://streaming.nrjaudio.fm/ou3i6juizv6i"
-    },
-    {
-      "id": "france24_espa_ol_fr_b6b44060",
-      "title": "France24 Español",
-      "subtitle": "Noticias",
-      "location": "France",
-      "genre": "Noticias",
-      "countryCode": "FR",
-      "language": "spanish",
-      "clickCount": 7,
-      "bitrate": 105,
-      "streamUrl": "http://static.france24.com/live/F24_ES_LO_HLS/live_audio.m3u8"
     },
     {
       "id": "ayre24_radionoticias_es_566047d4",
@@ -29248,6 +29191,66 @@
       "clickCount": 6,
       "bitrate": 192,
       "streamUrl": "https://listen.radioking.com/radio/330148/stream/383350"
+    },
+    {
+      "id": "rfi_afrique_fr_609d078d",
+      "title": "RFI Afrique",
+      "subtitle": "Africa",
+      "location": "France",
+      "genre": "Africa",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 155,
+      "bitrate": 64,
+      "streamUrl": "http://live02.rfi.fr/rfiafrique-64.mp3"
+    },
+    {
+      "id": "loca_fm_deep_house_es_6415d7d3",
+      "title": "Loca FM Deep House",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://s2.we4stream.com/listen/loca_deep_house/live"
+    },
+    {
+      "id": "vibesfm_es_77f51abb",
+      "title": "VibesFM",
+      "subtitle": "Jersey Club",
+      "location": "Spain",
+      "genre": "Jersey Club",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 8,
+      "bitrate": 192,
+      "streamUrl": "https://vibesfm.blueglint.uk/stream.mp3"
+    },
+    {
+      "id": "loca_fm_melodic_techno_es_6fb0cbf0",
+      "title": "Loca FM Melodic Techno",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://s2.we4stream.com/listen/loca_melodic_techno/live"
+    },
+    {
+      "id": "utaj_rven_seurakunnan_kirkkoradio_fi_62f66358",
+      "title": "Utajärven seurakunnan Kirkkoradio",
+      "subtitle": "Fi",
+      "location": "Finland",
+      "genre": "Fi",
+      "countryCode": "FI",
+      "language": "finnish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://listen.radioking.com/radio/486611/stream/543311"
     }
   ]
 }

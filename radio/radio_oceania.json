@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-06T05:52:49Z",
+  "updated": "2026-12-07T06:12:06Z",
   "region": "oceania",
   "stations": [
     {
@@ -3362,19 +3362,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_australian_digital_radio_network_country_b0c170c7",
-      "title": "Australian Digital Radio Network - Country (MP3)",
-      "subtitle": "Country",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER140",
-      "location": "Sydney NSW, Australia",
-      "genre": "Country",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_australian_digital_radio_network_country_a1987c59",
       "title": "Australian Digital Radio Network - Country - 1990s (MP3)",
       "subtitle": "1990S, Country",
@@ -3408,19 +3395,6 @@
       "streamUrl": "http://abm21.com.au:8000/CONTAINER53",
       "location": "Sydney NSW, Australia",
       "genre": "2010",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_dance_m_6c56ca4b",
-      "title": "Australian Digital Radio Network - Dance (MP3)",
-      "subtitle": "Dance",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER52",
-      "location": "Sydney NSW, Australia",
-      "genre": "Dance",
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
@@ -15685,18 +15659,6 @@
       "streamUrl": "https://ice25.securenetsystems.net/PWIPWI"
     },
     {
-      "id": "listnr_drum_bass_au_882f9d58",
-      "title": "LiSTNR - Drum & Bass",
-      "subtitle": "Dance",
-      "location": "Australia",
-      "genre": "Dance",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 0,
-      "streamUrl": "https://wz0liw.scahw.com.au/live/drumnbass_128.stream/playlist.m3u8"
-    },
-    {
       "id": "australian_digital_radio_network_johnny_cash_mp3_au_2d12bd11",
       "title": "Australian Digital Radio Network - Johnny Cash (MP3)",
       "subtitle": "Johnny Cash",
@@ -15755,18 +15717,6 @@
       "clickCount": 6,
       "bitrate": 130,
       "streamUrl": "https://sa46.scastream.com.au/live/3fox_128.stream/playlist.m3u8"
-    },
-    {
-      "id": "listnr_lofi_study_beats_au_d0cd0728",
-      "title": "LiSTNR - Lofi Study Beats",
-      "subtitle": "Lofi Study Beats",
-      "location": "Australia",
-      "genre": "Lofi Study Beats",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 0,
-      "streamUrl": "http://wz0liw.scahw.com.au/live/lo-fi.stream/playlist.m3u8"
     },
     {
       "id": "australian_digital_radio_network_afro_house_mp3_au_51ca90fd",
@@ -15899,18 +15849,6 @@
       "clickCount": 5,
       "bitrate": 130,
       "streamUrl": "https://mediaworks.streamguys1.com/more_net_icy"
-    },
-    {
-      "id": "listnr_rainforest_soundscapes_au_1f3f70f4",
-      "title": "LiSTNR - Rainforest [Soundscapes]",
-      "subtitle": "Rainforest",
-      "location": "Australia",
-      "genre": "Rainforest",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "http://wz0liw.scahw.com.au/live/rainforest_128.stream/playlist.m3u8"
     },
     {
       "id": "australian_digital_radio_network_the_beatles_mp3_au_2ea29d4c",
@@ -16655,6 +16593,42 @@
       "clickCount": 6,
       "bitrate": 320,
       "streamUrl": "https://tinyurl.com/Antenna-Web-Nauru"
+    },
+    {
+      "id": "listnr_drum_bass_au_882f9d58",
+      "title": "LiSTNR - Drum & Bass",
+      "subtitle": "Dance",
+      "location": "Australia",
+      "genre": "Dance",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://wz0liw.scahw.com.au/live/drumnbass_128.stream/playlist.m3u8"
+    },
+    {
+      "id": "australian_digital_radio_network_big_room_house_mp3_au_c92f7ade",
+      "title": "Australian Digital Radio Network - Big Room House (MP3)",
+      "subtitle": "Big Room House",
+      "location": "Australia",
+      "genre": "Big Room House",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "http://abm22.com.au:8000/CONTAINER8"
+    },
+    {
+      "id": "100_7_life_fm_riverland_au_d7b1d299",
+      "title": "100.7 Life FM Riverland",
+      "subtitle": "Au",
+      "location": "Australia",
+      "genre": "Au",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/5LFMAAC_SC"
     }
   ]
 }

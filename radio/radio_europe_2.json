@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-06T05:52:49Z",
+  "updated": "2026-12-07T06:12:06Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -34751,30 +34751,6 @@
       "streamUrl": "https://stream.skymedia.ee/live/rrock"
     },
     {
-      "id": "dr_p4_k_benhavn_aac_dk_b9ea5518",
-      "title": "DR P4 København (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 7,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4kobenhavn/masterab.m3u8"
-    },
-    {
-      "id": "bayern1_obb_de_6d39ba57",
-      "title": "Bayern1 Obb",
-      "subtitle": "70/8",
-      "location": "Germany",
-      "genre": "70/8",
-      "countryCode": "DE",
-      "language": "bayrisch",
-      "clickCount": 6,
-      "bitrate": 0,
-      "streamUrl": "https://streams.br.de/bayern1obb_2.m3u"
-    },
-    {
       "id": "weihnachtsmusik_fm_neue_pop_weihnachten_de_f5e395ed",
       "title": "Weihnachtsmusik.fm Neue Pop Weihnachten",
       "subtitle": "Christmas Music",
@@ -35205,18 +35181,6 @@
       "clickCount": 4,
       "bitrate": 256,
       "streamUrl": "http://streamlive1.hearthis.at:8000/11642296.ogg"
-    },
-    {
-      "id": "dr_p4_nordjylland_aac_dk_412ae0ef",
-      "title": "DR P4 Nordjylland (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 4,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4nordjylland/masterab.m3u8"
     },
     {
       "id": "dr_p4_stjylland_aac_dk_86d978b1",
@@ -36287,18 +36251,6 @@
       "streamUrl": "https://listen.atomic.radio/hitradar.m3u8"
     },
     {
-      "id": "br3_de_0929b2ae",
-      "title": "BR3",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 9,
-      "bitrate": 0,
-      "streamUrl": "https://streams.br.de/bayern3_2.m3u"
-    },
-    {
       "id": "antenne_ingolstadt_de_3518359b",
       "title": "ANTENNE INGOLSTADT",
       "subtitle": "Radio",
@@ -36525,6 +36477,102 @@
       "clickCount": 6,
       "bitrate": 0,
       "streamUrl": "https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/"
+    },
+    {
+      "id": "xmas_de_45db00c4",
+      "title": "XMas",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/xmas"
+    },
+    {
+      "id": "psychedelic_goa_trance_pro_darkspy_de_bcc3c65b",
+      "title": "Psychedelic Goa Trance Pro Darkspy",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://psychedelicgoatranceprodarkspy.stream.laut.fm/psychedelic_goa_trance_pro_darkspy"
+    },
+    {
+      "id": "i_love_anime_manga_de_f70eabee",
+      "title": "I love Anime/Manga",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://iloveanimemanga.stream.laut.fm/iloveanimemanga"
+    },
+    {
+      "id": "energy_christmas_hits_de_60a2cf0e",
+      "title": "Energy Christmas Hits",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://frontend.streamonkey.net/energy-christmashits?aggregator=surfmusik"
+    },
+    {
+      "id": "irish_folk_de_665d9a6a",
+      "title": "Irish Folk",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://irish-folk.stream.laut.fm/irish-folk"
+    },
+    {
+      "id": "dopamine_fm_de_690bf2b4",
+      "title": "DOPAMINE FM",
+      "subtitle": "Ai-Run",
+      "location": "Germany",
+      "genre": "Ai-Run",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://fm.lazers.st/seek/stream"
+    },
+    {
+      "id": "radio_bob_rock_made_in_germany_de_1b51fafc",
+      "title": "RADIO BOB! Rock made in Germany",
+      "subtitle": "Deutschrock",
+      "location": "Germany",
+      "genre": "Deutschrock",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://streams.radiobob.de/rockmadeingermany/mp3-192/"
+    },
+    {
+      "id": "radio_sabur_dk_0d1d3345",
+      "title": "Radio Sabur",
+      "subtitle": "Documentary",
+      "location": "Denmark",
+      "genre": "Documentary",
+      "countryCode": "DK",
+      "language": "bosnian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://dzemat.sabur.dk/radio/radio.mp3"
     }
   ]
 }

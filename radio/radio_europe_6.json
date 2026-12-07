@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-06T05:52:50Z",
+  "updated": "2026-12-07T06:12:06Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -8816,19 +8816,6 @@
       "streamUrl": "https://radio.jazzfm.mk/listen/jazzfm/live"
     },
     {
-      "id": "rb_just_music_radio_24075e72",
-      "title": "Just Music Radio",
-      "subtitle": "Blues, Disco",
-      "imageUrl": "https://justmusicradio.mk/wp-content/uploads/2020/05/95997763_1489679141241833_2955882538482008064_n-1.png",
-      "streamUrl": "https://radiostream.neotel.mk/justmusicradio",
-      "location": "Republic Of North Macedonia",
-      "genre": "Blues",
-      "countryCode": "MK",
-      "language": "english",
-      "clickCount": 2,
-      "bitrate": 256
-    },
-    {
       "id": "rb_kanal_103_96152e10",
       "title": "Kanal 103",
       "subtitle": "Alternative, Dance",
@@ -15621,19 +15608,6 @@
       "countryCode": "NL",
       "language": "dutch",
       "clickCount": 5,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_sangam_a5700462",
-      "title": "Radio Sangam",
-      "subtitle": "Bollywood, Dutch",
-      "imageUrl": "https://www.radiosangam.nl/wp-content/uploads/2016/02/260pxlogo.png",
-      "streamUrl": "https://mediaserv68.live-streams.nl:8067/stream",
-      "location": "Zuid-Holland, Den Haag, The Netherlands",
-      "genre": "Bollywood",
-      "countryCode": "NL",
-      "language": "dutch",
-      "clickCount": 2,
       "bitrate": 128
     },
     {
@@ -24550,18 +24524,6 @@
       "streamUrl": "https://ice12.fluidstream.net/ria60_ca.aac"
     },
     {
-      "id": "gpr_sportradio_nl_ac85a294",
-      "title": "GPR Sportradio",
-      "subtitle": "Sports",
-      "location": "The Netherlands",
-      "genre": "Sports",
-      "countryCode": "NL",
-      "language": "dutch",
-      "clickCount": 5,
-      "bitrate": 192,
-      "streamUrl": "https://28553.live.streamtheworld.com/GRAND_PRIX_RADIO.mp3"
-    },
-    {
       "id": "omroep_venray_radio_nl_8099a54f",
       "title": "Omroep Venray Radio",
       "subtitle": "Regional",
@@ -27862,18 +27824,6 @@
       "streamUrl": "https://netradio.ziniur.lt/easyfm.mp3"
     },
     {
-      "id": "estakada99_lt_c79d098c",
-      "title": "estakada99",
-      "subtitle": "24/7",
-      "location": "Lithuania",
-      "genre": "24/7",
-      "countryCode": "LT",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "https://live.e99.live/main"
-    },
-    {
       "id": "radioplaylive_it_0d8ca244",
       "title": "RadioPlayLive",
       "subtitle": "Deep House",
@@ -27920,18 +27870,6 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://visual.shoutca.st/stream/naffinradio"
-    },
-    {
-      "id": "radijo_musikii_lt_26dd207b",
-      "title": "Radijo Musikii",
-      "subtitle": "Radio",
-      "location": "Lithuania",
-      "genre": "Radio",
-      "countryCode": "LT",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://stream.radijo-musikii.net/radio/8000/radio.mp3"
     },
     {
       "id": "radio_vilnius_lt_c4ac5207",
@@ -28880,6 +28818,54 @@
       "clickCount": 6,
       "bitrate": 192,
       "streamUrl": "https://streams.pinguinradio.com/PinguinRadio192.mp3"
+    },
+    {
+      "id": "radio_armisa_it_a855d5fe",
+      "title": "Radio Armisa",
+      "subtitle": "Anni 80",
+      "location": "Italy",
+      "genre": "Anni 80",
+      "countryCode": "IT",
+      "language": "english",
+      "clickCount": 1413,
+      "bitrate": 0,
+      "streamUrl": "https://onair.armisa.it/listen/armisa/radio.mp3"
+    },
+    {
+      "id": "kiss_fm_netherlands_nl_e33d2430",
+      "title": "KISS FM Netherlands",
+      "subtitle": "Pop Dance",
+      "location": "The Netherlands",
+      "genre": "Pop Dance",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 12,
+      "bitrate": 192,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_FM_NEDERLAND.mp3"
+    },
+    {
+      "id": "afro_house_night_it_23732a37",
+      "title": "AFRO HOUSE NIGHT",
+      "subtitle": "It",
+      "location": "Italy",
+      "genre": "It",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/qyetbbtattvtv"
+    },
+    {
+      "id": "joke_fm_lu_f01facd5",
+      "title": "JOKE FM",
+      "subtitle": "Comedy",
+      "location": "Luxembourg",
+      "genre": "Comedy",
+      "countryCode": "LU",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://stream.bigfm.de/jokefm/mp3-128/jokefm"
     }
   ]
 }
