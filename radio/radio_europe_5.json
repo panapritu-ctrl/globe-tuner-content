@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-07T06:12:06Z",
+  "updated": "2026-12-08T09:54:23Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -11185,19 +11185,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_hrvatski_radio_pop_glazba_b5a95956",
-      "title": "Hrvatski radio - Pop glazba",
-      "subtitle": "Easy Listening, Pop",
-      "imageUrl": "https://radio.hrt.hr/static/pop.jpg",
-      "streamUrl": "http://27783.live.streamtheworld.com:3690/HR_POP_SC",
-      "location": "Croatia",
-      "genre": "Easy Listening",
-      "countryCode": "HR",
-      "language": "croatian",
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_hrvatski_radio_rock_ae9f57bd",
       "title": "Hrvatski radio - Rock",
       "subtitle": "Rock",
@@ -15360,19 +15347,6 @@
       "language": "english",
       "clickCount": 1,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_zugr_di_c75a5dd7",
-      "title": "Zugrádió",
-      "subtitle": "Radio",
-      "imageUrl": "http://zugradio.hu/favicon.ico",
-      "streamUrl": "http://zuglofm.netregator.hu:7812/zuglofm128.mp3",
-      "location": "Budapest, Hungary",
-      "genre": "Radio",
-      "countryCode": "HU",
-      "language": "hungarian",
-      "clickCount": 0,
-      "bitrate": 256
     },
     {
       "id": "rb2_club_dance_2_07f971c1",
@@ -28273,18 +28247,6 @@
       "streamUrl": "http://nr6.newradio.it:9124/;"
     },
     {
-      "id": "rso_91_7_thessaloniki_gr_260d187c",
-      "title": "RSO 91.7 Thessaloniki",
-      "subtitle": "Greek",
-      "location": "Greece",
-      "genre": "Greek",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "http://tachyon.shoutca.st:8594/stream"
-    },
-    {
       "id": "cmc_rock_hr_18caa325",
       "title": "CMC Rock",
       "subtitle": "Radio",
@@ -29255,6 +29217,114 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/a9ydz10hsxltv"
+    },
+    {
+      "id": "ai_waves_music_gr_12b3ab9e",
+      "title": "AI Waves Music",
+      "subtitle": "Ai Music",
+      "location": "Greece",
+      "genre": "Ai Music",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 192,
+      "streamUrl": "https://solid1.streamupsolutions.com/proxy/bagzsobq?mp=/stream"
+    },
+    {
+      "id": "anderson_gr_33ab7db9",
+      "title": "Anderson",
+      "subtitle": "Greek Folk",
+      "location": "Greece",
+      "genre": "Greek Folk",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 256,
+      "streamUrl": "https://webinternetradios.eu:48256/"
+    },
+    {
+      "id": "studio_033_gr_ddb7f999",
+      "title": "Studio 033",
+      "subtitle": "Greek Folk",
+      "location": "Greece",
+      "genre": "Greek Folk",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 256,
+      "streamUrl": "https://webinternetradio.eu:48008/"
+    },
+    {
+      "id": "pentagrammo_gr_5a2d46b8",
+      "title": "Pentagrammo",
+      "subtitle": "Greek Folk",
+      "location": "Greece",
+      "genre": "Greek Folk",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 256,
+      "streamUrl": "https://webinternetradio.eu:48110/"
+    },
+    {
+      "id": "star_93_5_gr_33be1197",
+      "title": "Star 93.5",
+      "subtitle": "Greek Pop",
+      "location": "Greece",
+      "genre": "Greek Pop",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://casty.youmix.gr/listen/starfm935/radio"
+    },
+    {
+      "id": "shuffle_radio_ie_a013c4b0",
+      "title": "Shuffle Radio",
+      "subtitle": "80S",
+      "location": "Ireland",
+      "genre": "80S",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://artemis.streamerr.co/listen/shuffleradio/radio.mp3"
+    },
+    {
+      "id": "station_gr_448da15f",
+      "title": "Μεθόριος",
+      "subtitle": "Greek Music",
+      "location": "Greece",
+      "genre": "Greek Music",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://sc2.streamwithq.com:2000/stream/radiomethorios/stream"
+    },
+    {
+      "id": "89_5_fm_gr_5451cd09",
+      "title": "Εκκλησία της Ελλάδος 89.5 FM",
+      "subtitle": "Church",
+      "location": "Greece",
+      "genre": "Church",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://fra-pioneer01.dedicateware.com:3555/stream?t=1796649849546"
+    },
+    {
+      "id": "maistros_radio_gr_66eaf6c9",
+      "title": "Maistros Radio",
+      "subtitle": "Greek",
+      "location": "Greece",
+      "genre": "Greek",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://radio.maistrosmusic.gr/listen/maistros_radio/radio.mp3"
     }
   ]
 }

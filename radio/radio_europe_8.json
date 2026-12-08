@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-07T06:12:06Z",
+  "updated": "2026-12-08T09:54:23Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -22066,18 +22066,6 @@
       "streamUrl": "http://91.218.212.67:8000/stream"
     },
     {
-      "id": "mfm_station_ua_4ca961e3",
-      "title": "MFM STATION",
-      "subtitle": "Dance",
-      "location": "Ukraine",
-      "genre": "Dance",
-      "countryCode": "UA",
-      "language": "ukrainian",
-      "clickCount": 7,
-      "bitrate": 320,
-      "streamUrl": "https://globalic.stream:1305/stream"
-    },
-    {
       "id": "mfm_ukraine_ua_d48ecae5",
       "title": "MFM Ukraine",
       "subtitle": "Radio",
@@ -25078,18 +25066,6 @@
       "streamUrl": "https://n25-eu.rcs.revma.com/qp6w2wzrruhvv?rj-ttl=5&amp"
     },
     {
-      "id": "soulless_ua_2d8342ae",
-      "title": "SOULLESS",
-      "subtitle": "Deep House",
-      "location": "Ukraine",
-      "genre": "Deep House",
-      "countryCode": "UA",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 192,
-      "streamUrl": "https://soullessradio.com/listen/soulless/radio.mp3"
-    },
-    {
       "id": "station_ru_d0118e8e",
       "title": "Новогоднее радио",
       "subtitle": "Pop",
@@ -25100,18 +25076,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://s3.radiostreams.ru/novogodneeradio"
-    },
-    {
-      "id": "chill_lounge_ua_3b5ca3c0",
-      "title": "Радіо Київстар Chill & Lounge",
-      "subtitle": "256 Kbit/S",
-      "location": "Ukraine",
-      "genre": "256 Kbit/S",
-      "countryCode": "UA",
-      "language": "ukranian",
-      "clickCount": 6,
-      "bitrate": 281,
-      "streamUrl": "https://radio.kyivstar.ua/stream/chill/master.m3u8"
     },
     {
       "id": "radio_caprice_groove_metal_128_ru_08c14a8e",
@@ -25532,18 +25496,6 @@
       "clickCount": 8,
       "bitrate": 128,
       "streamUrl": "https://wr15-ice.stream.khz.se/wr15_mp3"
-    },
-    {
-      "id": "power_club_se_cf6cd226",
-      "title": "Power Club",
-      "subtitle": "Club",
-      "location": "Sweden",
-      "genre": "Club",
-      "countryCode": "SE",
-      "language": "swedish",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://wr06-ice.stream.khz.se/wr06_mp3"
     },
     {
       "id": "star_80_s_se_de5fd4d9",
@@ -26528,6 +26480,102 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://hfm.volna.top/HypeFM"
+    },
+    {
+      "id": "fm_ru_a856d710",
+      "title": "Пионер FM",
+      "subtitle": "Radio",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 265,
+      "streamUrl": "https://myradio24.org/pionerfm_256"
+    },
+    {
+      "id": "station_ua_f8270b9b",
+      "title": "Радіо ПТРК",
+      "subtitle": "Information",
+      "location": "Ukraine",
+      "genre": "Information",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://service.ptrk.tv:8443/PTRK"
+    },
+    {
+      "id": "relax_lo_fi_ru_0a1428ae",
+      "title": "Relax Lo-Fi",
+      "subtitle": "Лëгкая Музыка",
+      "location": "The Russian Federation",
+      "genre": "Лëгкая Музыка",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 64,
+      "streamUrl": "https://pub0101.101.ru/stream/pro/aac/64/358"
+    },
+    {
+      "id": "101_ru_ru_6a296dac",
+      "title": "101.ru Агата Кристи",
+      "subtitle": "64Kbps",
+      "location": "The Russian Federation",
+      "genre": "64Kbps",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 6,
+      "bitrate": 64,
+      "streamUrl": "https://srv01.gpmradio.ru:8443/stream/pro/aac/64/139"
+    },
+    {
+      "id": "baby_fm_ua_a89f614e",
+      "title": "Baby FM",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "http://a5.radioheart.ru:8012/RH1916"
+    },
+    {
+      "id": "hits_80s_ua_7c646906",
+      "title": "HITS 80s",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "http://stream.laut.fm/hits_80s"
+    },
+    {
+      "id": "radio_fragly_ua_efaab5aa",
+      "title": "Radio Fragly",
+      "subtitle": "60S",
+      "location": "Ukraine",
+      "genre": "60S",
+      "countryCode": "UA",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 256,
+      "streamUrl": "https://c40.radioboss.fm:8092/stream"
+    },
+    {
+      "id": "radio_helix_104_4_fm_xk_61cdd4ec",
+      "title": "Radio Helix 104.4 FM",
+      "subtitle": "Balkan",
+      "location": "Kosovo",
+      "genre": "Balkan",
+      "countryCode": "XK",
+      "language": "albanian",
+      "clickCount": 6,
+      "bitrate": 320,
+      "streamUrl": "https://radyo1.radyo-dinle.tc:8276/stream"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-07T06:12:06Z",
+  "updated": "2026-12-08T09:54:23Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -1230,19 +1230,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_love_radio_legazpi_6a545c91",
-      "title": "Love Radio Legazpi",
-      "subtitle": "Radio",
-      "imageUrl": "https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/GUPrjc_6Tn55iX-9luNFi.webp",
-      "streamUrl": "http://176.9.104.253:8035/stream",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 96
     },
     {
       "id": "rb2_love_radio_lucena_bd617187",
@@ -12949,18 +12936,6 @@
       "streamUrl": "http://142.44.212.114:9345/stream"
     },
     {
-      "id": "joyt_rk_fm_tr_04bbf839",
-      "title": "joytürk fm",
-      "subtitle": "Radio",
-      "location": "Türkiye",
-      "genre": "Radio",
-      "countryCode": "TR",
-      "language": null,
-      "clickCount": 8,
-      "bitrate": 64,
-      "streamUrl": "https://27913.live.streamtheworld.com/JOY_TURK_SC"
-    },
-    {
       "id": "amfmph_streams_demo_32k_aac_ph_504f5dc5",
       "title": "AMFMPH Streams Demo (32K AAC)",
       "subtitle": "Radio",
@@ -17173,18 +17148,6 @@
       "streamUrl": "https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3"
     },
     {
-      "id": "radyo_delal_tr_49c52051",
-      "title": "Radyo Delal",
-      "subtitle": "Radio",
-      "location": "Türkiye",
-      "genre": "Radio",
-      "countryCode": "TR",
-      "language": "kurdi",
-      "clickCount": 7,
-      "bitrate": 250,
-      "streamUrl": "https://wowza1.radyotvonline.com/idilpr/radyodelal.stream/playlist.m3u8"
-    },
-    {
       "id": "al_jazeera_video_qa_dc56315c",
       "title": "Al Jazeera Video",
       "subtitle": "English",
@@ -17965,18 +17928,6 @@
       "streamUrl": "https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1"
     },
     {
-      "id": "mexalounge_radio_tr_218aab58",
-      "title": "Mexalounge Radio",
-      "subtitle": "Afro House",
-      "location": "Türkiye",
-      "genre": "Afro House",
-      "countryCode": "TR",
-      "language": null,
-      "clickCount": 9,
-      "bitrate": 0,
-      "streamUrl": "https://radyohost.ugnhosting.com/cp/links.php?p=8018&m=pls"
-    },
-    {
       "id": "dhanak_pk_063167dd",
       "title": "Dhanak",
       "subtitle": "Pakistan",
@@ -18527,6 +18478,42 @@
       "clickCount": 6,
       "bitrate": 0,
       "streamUrl": "https://moondigitaledge.radyotvonline.net/zenland/playlist.m3u8"
+    },
+    {
+      "id": "radyo_g_ne_94_8_fm_tr_f607a2a0",
+      "title": "Radyo Güneş 94.8 FM",
+      "subtitle": "Arabesk",
+      "location": "Türkiye",
+      "genre": "Arabesk",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://stream.turkiyeradyolari.com:9390/stream"
+    },
+    {
+      "id": "hebigat_radio_ph_08a295d6",
+      "title": "Hebigat Radio",
+      "subtitle": "2000S",
+      "location": "The Philippines",
+      "genre": "2000S",
+      "countryCode": "PH",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://radio.didaskitchen.com/stream.flac"
+    },
+    {
+      "id": "wenyi_coffee_radio_tw_2d3ff2b7",
+      "title": "文翼復興 (WENYI · COFFEE Radio)",
+      "subtitle": "Boutique",
+      "location": "Taiwan, Republic Of China",
+      "genre": "Boutique",
+      "countryCode": "TW",
+      "language": "chinese",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "http://72.62.196.139/listen/wenyi-fuxing/radio.mp3"
     }
   ]
 }
