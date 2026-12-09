@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-08T09:54:23Z",
+  "updated": "2026-12-09T09:40:20Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -10929,19 +10929,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_hrt_prvi_program_170cfe25",
-      "title": "HRT Prvi program",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://27743.live.streamtheworld.com/PROGRAM1AAC.aac",
-      "location": "Croatia",
-      "genre": "Radio",
-      "countryCode": "HR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 64
-    },
-    {
       "id": "rb2_hrt_radio_dubrovnik_961d3c6b",
       "title": "HRT Radio Dubrovnik",
       "subtitle": "Dubrovnik, Hrt",
@@ -14372,19 +14359,6 @@
       "genre": "Hits",
       "streamUrl": "https://oxygenmusic.hu:8443/oxygenmusic_192",
       "countryCode": "HU"
-    },
-    {
-      "id": "rb2_oxygen_music_gy_r_dabdf677",
-      "title": "Oxygen Music Győr",
-      "subtitle": "Radio",
-      "imageUrl": "https://oxygenmusic.hu/logo192.png",
-      "streamUrl": "https://oxygenmusic.hu:8443/oxygenmusic_gyor_hd",
-      "location": "Győr-Moson-Sopron, Hungary",
-      "genre": "Radio",
-      "countryCode": "HU",
-      "language": "hungarian",
-      "clickCount": 1,
-      "bitrate": 160
     },
     {
       "id": "oxygen_oldies_hu_454578",
@@ -28343,18 +28317,6 @@
       "streamUrl": "https://audio.social3.hr/listen/antena_aac/radio"
     },
     {
-      "id": "radio_ciccio_riccio_it_d00ba74b",
-      "title": "Radio Ciccio Riccio",
-      "subtitle": "Varied",
-      "location": "Italy",
-      "genre": "Varied",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 5,
-      "bitrate": 0,
-      "streamUrl": "https://stream5.xdevel.com/audio0s975942-758/stream/icecast.audio"
-    },
-    {
       "id": "station_gr_26af09f0",
       "title": "Λόφος",
       "subtitle": "Student Radio",
@@ -29325,6 +29287,66 @@
       "clickCount": 5,
       "bitrate": 192,
       "streamUrl": "https://radio.maistrosmusic.gr/listen/maistros_radio/radio.mp3"
+    },
+    {
+      "id": "athens_radio_trance_gr_6d60c330",
+      "title": "Athens Radio Trance",
+      "subtitle": "Electronic Dance Music",
+      "location": "Greece",
+      "genre": "Electronic Dance Music",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 6,
+      "bitrate": 320,
+      "streamUrl": "https://cast.streams.ovh:8008/;"
+    },
+    {
+      "id": "christmas_spirit_radio_gr_d8e3afbc",
+      "title": "Christmas Spirit Radio",
+      "subtitle": "Gr",
+      "location": "Greece",
+      "genre": "Gr",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/6bnzm7wklpovv"
+    },
+    {
+      "id": "sto_kokkino_fm_gr_8813ffc8",
+      "title": "Sto Kokkino FM",
+      "subtitle": "Gr",
+      "location": "Greece",
+      "genre": "Gr",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://stream.radiojar.com/red-source"
+    },
+    {
+      "id": "ambient_lounge_on_mixlive_ie_ie_04c2c253",
+      "title": "Ambient Lounge on MixLive.ie",
+      "subtitle": "Ie",
+      "location": "Ireland",
+      "genre": "Ie",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://listen.openstream.co/6273/audio"
+    },
+    {
+      "id": "minimal_techno_on_mixlive_ie_ie_7a5aceb7",
+      "title": "Minimal & Techno on MixLive.ie",
+      "subtitle": "Ie",
+      "location": "Ireland",
+      "genre": "Ie",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://listen.openstream.co/6521/audio"
     }
   ]
 }

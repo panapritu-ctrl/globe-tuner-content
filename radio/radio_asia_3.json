@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-08T09:54:23Z",
+  "updated": "2026-12-09T09:40:20Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -1203,19 +1203,6 @@
       "countryCode": "PH",
       "language": null,
       "clickCount": 1,
-      "bitrate": 96
-    },
-    {
-      "id": "rb2_love_radio_la_union_a5e0b440",
-      "title": "Love Radio La Union",
-      "subtitle": "Radio",
-      "imageUrl": "https://api.loveradio.com.ph/v1/media/display?bucket=static.loveradio.com.ph&key=stations/2023/8/RL8u6sq8nwlzAvNfMy0Nq.webp",
-      "streamUrl": "http://148.251.43.149:8675/stream",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 2,
       "bitrate": 96
     },
     {
@@ -6024,15 +6011,6 @@
       "location": "Türkiye",
       "genre": "News",
       "streamUrl": "https://ciner-live.ercdn.net/bloombergradyo/bloombergradyo_1.m3u8",
-      "countryCode": "TR"
-    },
-    {
-      "id": "borusan_klasik_tr_ccfd28",
-      "title": "Borusan Klasik",
-      "subtitle": "Classical",
-      "location": "Türkiye",
-      "genre": "Classical",
-      "streamUrl": "http://27783.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
       "countryCode": "TR"
     },
     {
@@ -11940,18 +11918,6 @@
       "bitrate": 96
     },
     {
-      "id": "metro_fm_tr_02a3c993",
-      "title": "Metro FM",
-      "subtitle": "Radio",
-      "location": "Türkiye",
-      "genre": "Radio",
-      "countryCode": "TR",
-      "language": null,
-      "clickCount": 40,
-      "bitrate": 64,
-      "streamUrl": "http://28503.live.streamtheworld.com:3690/METRO_FMAAC_SC"
-    },
-    {
       "id": "kral_pop_tr_088c1ad4",
       "title": "KRAL POP",
       "subtitle": "Radio",
@@ -15252,18 +15218,6 @@
       "streamUrl": "https://radio.tv5.com.ph/truefm/audio.stream/playlist.m3u8"
     },
     {
-      "id": "kiss_102_3_bohol_ph_f9043ba8",
-      "title": "Kiss 102.3 Bohol",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 64,
-      "streamUrl": "http://live.kiss102fmbohol.com:8000/kiss"
-    },
-    {
       "id": "mcot_loei_fm_100_00_th_d5255c50",
       "title": "MCOT Loei FM 100.00",
       "subtitle": "Local Radio",
@@ -16584,18 +16538,6 @@
       "streamUrl": "http://listen.smilemediaph.com/listen/zexfm/radio.mp3"
     },
     {
-      "id": "rmn_dxdr_981_dipolog_ph_e7b3051d",
-      "title": "RMN DXDR 981 Dipolog",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://livestream.rmn.ph/dxdrdipolog"
-    },
-    {
       "id": "ifm_laoag_ph_748bb44e",
       "title": "iFM Laoag",
       "subtitle": "Radio",
@@ -16932,18 +16874,6 @@
       "streamUrl": "http://asima.out.airtime.pro:8000/asima_a"
     },
     {
-      "id": "90_5_smart_news_th_b3b7c4fe",
-      "title": "90.5 Smart News มิติข่าว",
-      "subtitle": "Radio",
-      "location": "Thailand",
-      "genre": "Radio",
-      "countryCode": "TH",
-      "language": null,
-      "clickCount": 8,
-      "bitrate": 0,
-      "streamUrl": "http://live3.smartbomb.co.th:8624/;stream.mp3"
-    },
-    {
       "id": "sadaquran_tr_611407f5",
       "title": "SadaQuran",
       "subtitle": "Islamic Devotional",
@@ -17038,18 +16968,6 @@
       "clickCount": 4,
       "bitrate": 3128,
       "streamUrl": "https://cdn-edge.iiptvcdn.com/live_event/smil:a834-75a7-a662-db55-5fa3.smil/playlist.m3u8?null"
-    },
-    {
-      "id": "alanya_fm_tr_ff94f1ad",
-      "title": "Alanya FM",
-      "subtitle": "Türk Pop",
-      "location": "Türkiye",
-      "genre": "Türk Pop",
-      "countryCode": "TR",
-      "language": "tr",
-      "clickCount": 4,
-      "bitrate": 48,
-      "streamUrl": "https://radyo.yayin.com.tr:5156/stream?"
     },
     {
       "id": "radyo_7_kur_an_arap_a_t_rk_e_meal_tr_f9536cd6",
@@ -18514,6 +18432,114 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "http://72.62.196.139/listen/wenyi-fuxing/radio.mp3"
+    },
+    {
+      "id": "metro_fm_tr_60245fbd",
+      "title": "Metro FM",
+      "subtitle": "Radio",
+      "location": "Türkiye",
+      "genre": "Radio",
+      "countryCode": "TR",
+      "language": null,
+      "clickCount": 198,
+      "bitrate": 64,
+      "streamUrl": "http://28033.live.streamtheworld.com:3690/METRO_FMAAC_SC"
+    },
+    {
+      "id": "90_5_smart_news_th_b3b7c4fe",
+      "title": "90.5 Smart News มิติข่าว",
+      "subtitle": "Radio",
+      "location": "Thailand",
+      "genre": "Radio",
+      "countryCode": "TH",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "http://live3.smartbomb.co.th:8624/;stream.mp3"
+    },
+    {
+      "id": "fm_100_5_mcot_news_network_th_a04190d3",
+      "title": "FM 100.5 MCOT News Network",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 185,
+      "streamUrl": "http://rstream.mcot.net:8000/fm1005"
+    },
+    {
+      "id": "dontreeseason_modern_9875_fm_th_77bb5cec",
+      "title": "DontreeSeason Modern 9875 FM",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://80.hostpleng.com/api.php?url=http://112.121.150.133:8203/live"
+    },
+    {
+      "id": "harbi_damar_fm_tr_ec929087",
+      "title": "Harbi Damar FM",
+      "subtitle": "Arabesk",
+      "location": "Türkiye",
+      "genre": "Arabesk",
+      "countryCode": "TR",
+      "language": "tür",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/0mhfv2bgkf9uv"
+    },
+    {
+      "id": "borusan_klasik_tr_c25cb7fc",
+      "title": "Borusan Klasik",
+      "subtitle": "Classical",
+      "location": "Türkiye",
+      "genre": "Classical",
+      "countryCode": "TR",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 64,
+      "streamUrl": "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC"
+    },
+    {
+      "id": "xfm_davao_city_ph_9f370729",
+      "title": "XFM Davao City",
+      "subtitle": "Radio",
+      "location": "The Philippines",
+      "genre": "Radio",
+      "countryCode": "PH",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 64,
+      "streamUrl": "http://us1.amfmph.com:8724/live"
+    },
+    {
+      "id": "8090_music_th_410e7cf4",
+      "title": "8090 Music",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 256,
+      "streamUrl": "https://8090music.duckdns.org/listen/8090_music/radio.mp3"
+    },
+    {
+      "id": "chiang_mai_radio_93_75_th_a9faaff0",
+      "title": "Chiang Mai Radio 93.75",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "http://112.121.151.133:8124/live"
     }
   ]
 }

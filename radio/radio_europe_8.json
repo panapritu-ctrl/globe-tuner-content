@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-08T09:54:23Z",
+  "updated": "2026-12-09T09:40:20Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -20698,18 +20698,6 @@
       "streamUrl": "https://radio.kyivstar.ua/stream/tophits/master.m3u8"
     },
     {
-      "id": "101_ru_ru_f6280ef1",
-      "title": "101.ru Любэ",
-      "subtitle": "101.Ru",
-      "location": "The Russian Federation",
-      "genre": "101.Ru",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 4,
-      "bitrate": 64,
-      "streamUrl": "https://pub0101.101.ru/stream/pro/aac/64/158"
-    },
-    {
       "id": "soundpark_deep_ru_f6d0b36f",
       "title": "soundpark deep",
       "subtitle": "Radio",
@@ -22364,18 +22352,6 @@
       "clickCount": 3,
       "bitrate": 0,
       "streamUrl": "https://radio.mediacdn.ru/uldash.mp3"
-    },
-    {
-      "id": "musical_decadence_radio_ru_771ba021",
-      "title": "Musical Decadence Radio",
-      "subtitle": "#Electro",
-      "location": "The Russian Federation",
-      "genre": "#Electro",
-      "countryCode": "RU",
-      "language": "english",
-      "clickCount": 10,
-      "bitrate": 128,
-      "streamUrl": "https://stream.musicaldecadence.ru/live"
     },
     {
       "id": "lounge_fm_chill_out_ua_ea2e92e6",
@@ -25006,42 +24982,6 @@
       "streamUrl": "https://get-radio.sipout.ai/stream/cinema.mp3"
     },
     {
-      "id": "station_ru_3c868601",
-      "title": "Радио дача",
-      "subtitle": "Radio",
-      "location": "The Russian Federation",
-      "genre": "Radio",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 20,
-      "bitrate": 0,
-      "streamUrl": "http://listen13.vdfm.ru:8000/dacha"
-    },
-    {
-      "id": "anima_amoris_minimal_deep_techno_ru_dbc08017",
-      "title": "Anima Amoris Minimal Deep Techno",
-      "subtitle": "Minimal",
-      "location": "The Russian Federation",
-      "genre": "Minimal",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 0,
-      "streamUrl": "https://amoris.sknt.ru/minimal.mp3"
-    },
-    {
-      "id": "rock_irk_ru_main_mix_ru_1dac1b1a",
-      "title": "rock.irk.ru :: main-mix",
-      "subtitle": "Acoustic",
-      "location": "The Russian Federation",
-      "genre": "Acoustic",
-      "countryCode": "RU",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 35,
-      "streamUrl": "https://live.rock.irk.ru/hls/main-mix/live.m3u8"
-    },
-    {
       "id": "r_dio_expres_best_of_90s_sk_285d9e9c",
       "title": "Rádio Expres - Best Of 90s",
       "subtitle": "90'S",
@@ -25484,18 +25424,6 @@
       "clickCount": 8,
       "bitrate": 128,
       "streamUrl": "https://wr04-ice.stream.khz.se/wr04_mp3"
-    },
-    {
-      "id": "disco_54_se_82ca6570",
-      "title": "Disco 54",
-      "subtitle": "Disco",
-      "location": "Sweden",
-      "genre": "Disco",
-      "countryCode": "SE",
-      "language": "swedish",
-      "clickCount": 8,
-      "bitrate": 128,
-      "streamUrl": "https://wr15-ice.stream.khz.se/wr15_mp3"
     },
     {
       "id": "star_80_s_se_de5fd4d9",
@@ -26576,6 +26504,54 @@
       "clickCount": 6,
       "bitrate": 320,
       "streamUrl": "https://radyo1.radyo-dinle.tc:8276/stream"
+    },
+    {
+      "id": "station_ru_3c868601",
+      "title": "Радио дача",
+      "subtitle": "Radio",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "http://listen13.vdfm.ru:8000/dacha"
+    },
+    {
+      "id": "rock_irk_ru_main_mix_ru_1dac1b1a",
+      "title": "rock.irk.ru :: main-mix",
+      "subtitle": "Acoustic",
+      "location": "The Russian Federation",
+      "genre": "Acoustic",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 35,
+      "streamUrl": "https://live.rock.irk.ru/hls/main-mix/live.m3u8"
+    },
+    {
+      "id": "jemn_mel_die_sk_a9ddd5ee",
+      "title": "Jemné Melódie",
+      "subtitle": "Central-Europe",
+      "location": "Slovakia",
+      "genre": "Central-Europe",
+      "countryCode": "SK",
+      "language": "slovak",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "http://stream.bauermedia.sk/melody-hi.mp3"
+    },
+    {
+      "id": "chill_lounge_ua_3b5ca3c0",
+      "title": "Радіо Київстар Chill & Lounge",
+      "subtitle": "256 Kbit/S",
+      "location": "Ukraine",
+      "genre": "256 Kbit/S",
+      "countryCode": "UA",
+      "language": "ukranian",
+      "clickCount": 5,
+      "bitrate": 281,
+      "streamUrl": "https://radio.kyivstar.ua/stream/chill/master.m3u8"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-08T09:54:23Z",
+  "updated": "2026-12-09T09:40:20Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -3787,19 +3787,6 @@
       "genre": "Talk & Speech",
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ZARAGOZA.mp3",
       "countryCode": "ES"
-    },
-    {
-      "id": "rb2_ser_segovia_20241023_9609d143",
-      "title": "SER - Segovia (20241023)",
-      "subtitle": "Noticias, Variado",
-      "imageUrl": "",
-      "streamUrl": "http://20073.live.streamtheworld.com/SER_ASO_SEGOVIA_SC",
-      "location": "Spain",
-      "genre": "Noticias",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 96
     },
     {
       "id": "rb2_ser_cuellar_ca2af901",
@@ -29357,6 +29344,42 @@
       "clickCount": 5,
       "bitrate": 0,
       "streamUrl": "https://stream.rcs.revma.com/5n0e0dhnfm3vv"
+    },
+    {
+      "id": "radio_tia_media_fr_3bedfbfa",
+      "title": "Radio TIA Media",
+      "subtitle": "Da",
+      "location": "France",
+      "genre": "Da",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://radio.radio-associative-humanitaire-tia-media.fr/listen/radio-tia-media/radio.mp3"
+    },
+    {
+      "id": "jordanne_fm_fr_61a460ef",
+      "title": "Jordanne FM",
+      "subtitle": "Fr",
+      "location": "France",
+      "genre": "Fr",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://jordannefmaurillac.ice.infomaniak.ch/jordannefm-aurillac-128.mp3"
+    },
+    {
+      "id": "nostalgie_vice_80_fr_0c6f2911",
+      "title": "Nostalgie VICE 80",
+      "subtitle": "80S",
+      "location": "France",
+      "genre": "80S",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://streaming.nrjaudio.fm/oup3izbgddr9"
     }
   ]
 }

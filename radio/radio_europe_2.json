@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-08T09:54:23Z",
+  "updated": "2026-12-09T09:40:20Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -36130,18 +36130,6 @@
       "streamUrl": "https://stream.rcast.net/69794"
     },
     {
-      "id": "artexicy_ovr_1_de_021feee8",
-      "title": "ARTEXICY-OVR-1",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 28,
-      "bitrate": 0,
-      "streamUrl": "https://httpbin.org/response-headers?Server=ARTEXICYSRV&Content-Type=audio/mpeg&icy-name=ARTEXICYNAME&icy-description=ARTEXICYDESC&icy-url=http%3A%2F%2Fartexicy.example%2F&icy-genre=ARTEXICYGENRE"
-    },
-    {
       "id": "artex_ext_5292_target_de_13dbf552",
       "title": "ARTEX-EXT-5292-TARGET",
       "subtitle": "Radio",
@@ -36620,6 +36608,18 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://live.radio-selection.de/onair"
+    },
+    {
+      "id": "dopephonk_atomicradio_de_e9cff5c6",
+      "title": "DOPEPHONK - atomicradio",
+      "subtitle": "Atomicradio",
+      "location": "Germany",
+      "genre": "Atomicradio",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 352,
+      "streamUrl": "https://listen.atomic.radio/dopephonk.m3u8"
     }
   ]
 }
