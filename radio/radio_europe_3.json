@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-09T09:40:20Z",
+  "updated": "2026-12-10T13:03:18Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -16640,19 +16640,6 @@
       "bitrate": 320
     },
     {
-      "id": "rb2_plan_te_fm_96149007",
-      "title": "Planète FM",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://planetefm.ice.infomaniak.ch/planetefm-64.aac",
-      "location": "Hauts-de-France, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 0,
-      "bitrate": 64
-    },
-    {
       "id": "platine_45_radio_fr_3604e9",
       "title": "Platine 45 Radio",
       "subtitle": "2000S",
@@ -17873,19 +17860,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_rsb_radio_sainte_baume_96179844",
-      "title": "RSB (Radio Sainte Baume)",
-      "subtitle": "Radio",
-      "imageUrl": "http://www.radiosaintebaume.com/upload/57d16780cc7594.73729768.ico",
-      "streamUrl": "http://radiosaintebaume.ice.infomaniak.ch/radiosaintebaume-128.mp3",
-      "location": "Provence-Alpes-Côte d'Azur, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 0,
-      "bitrate": 140
     },
     {
       "id": "rtl_fr_042d31",
@@ -19705,19 +19679,6 @@
       "genre": "Radio",
       "countryCode": "FR",
       "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_juda_ca_strasbourg_961aa09e",
-      "title": "Radio Judaïca Strasbourg",
-      "subtitle": "Religion",
-      "imageUrl": "http://www.radiojudaicastrasbourg.fr/favicon.ico",
-      "streamUrl": "http://radiojudaicastrasbourg.ice.infomaniak.ch/radiojudaicastrasbourg-128.mp3",
-      "location": "Grand Est, France",
-      "genre": "Religion",
-      "countryCode": "FR",
-      "language": "french",
       "clickCount": 0,
       "bitrate": 128
     },
@@ -29380,6 +29341,162 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://streaming.nrjaudio.fm/oup3izbgddr9"
+    },
+    {
+      "id": "mixia_fm_espa_a_es_70ba4e62",
+      "title": "MIXIA FM España",
+      "subtitle": "90S",
+      "location": "Spain",
+      "genre": "90S",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 8,
+      "bitrate": 110,
+      "streamUrl": "https://mixiafm.floot.app/_cdn/senal/mixia-fm-es.m3u8"
+    },
+    {
+      "id": "bunker_klub_radio_es_48133a0c",
+      "title": "Bunker Klub Radio",
+      "subtitle": "Dance",
+      "location": "Spain",
+      "genre": "Dance",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 8,
+      "bitrate": 192,
+      "streamUrl": "https://stream.idelta.es/listen/digitalfm_dance/radio.mp3"
+    },
+    {
+      "id": "live_sessions_undergound_es_00970799",
+      "title": "Live Sessions Undergound",
+      "subtitle": "Deep House",
+      "location": "Spain",
+      "genre": "Deep House",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://raspberrypi.tail08d292.ts.net/stream/live-sessions.aac"
+    },
+    {
+      "id": "onda_cero_lleida_es_b2bd19fb",
+      "title": "Onda Cero Lleida",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LLEIDAAAC.m3u8"
+    },
+    {
+      "id": "esencia_dance_es_4f6bc882",
+      "title": "Esencia Dance",
+      "subtitle": "Dance",
+      "location": "Spain",
+      "genre": "Dance",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream-286.surfernetwork.com/gc8qxxfvm3quv"
+    },
+    {
+      "id": "dial_latino_es_b7c09eac",
+      "title": "Dial Latino",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 56,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_02AAC.aac"
+    },
+    {
+      "id": "m40_70_s_fr_c515284d",
+      "title": "M40 70'S",
+      "subtitle": "Oldies",
+      "location": "France",
+      "genre": "Oldies",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://live.m40radio.fr/listen/m40-70s/m40-70s-128.mp3?aw_0_req.gdpr=false&_t=1796862320105"
+    },
+    {
+      "id": "m40_c_line_dion_fr_575fc5a8",
+      "title": "M40 Céline Dion",
+      "subtitle": "Radio",
+      "location": "France",
+      "genre": "Radio",
+      "countryCode": "FR",
+      "language": "francaise",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://live.m40radio.fr/listen/m40-celine-dion/m40-celine-dion-128.mp3?aw_0_req.gdpr=false&_t=1796863085573"
+    },
+    {
+      "id": "m40_disco_fr_a2e97c67",
+      "title": "M40 Disco",
+      "subtitle": "Radio",
+      "location": "France",
+      "genre": "Radio",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://live.m40radio.fr/listen/m40-disco/m40-disco-128.mp3?aw_0_req.gdpr=false&_t=1796863299627"
+    },
+    {
+      "id": "loca_fm_chill_out_es_6eb47eba",
+      "title": "Loca FM Chill Out",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://s2.we4stream.com/listen/loca_chill_out/live"
+    },
+    {
+      "id": "esencia_latino_es_757c3d57",
+      "title": "Esencia Latino",
+      "subtitle": "Latin",
+      "location": "Spain",
+      "genre": "Latin",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://stream-288.surfernetwork.com/ct07cf1qn3quv"
+    },
+    {
+      "id": "reggaenord_fi_65b7ac2f",
+      "title": "ReggaeNord",
+      "subtitle": "Fi",
+      "location": "Finland",
+      "genre": "Fi",
+      "countryCode": "FI",
+      "language": "finnish",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://a10.asurahosting.com:7700/radio.mp3"
+    },
+    {
+      "id": "kaaosradio_chiptune_fi_3a9138cc",
+      "title": "Kaaosradio Chiptune",
+      "subtitle": "Chiptune",
+      "location": "Finland",
+      "genre": "Chiptune",
+      "countryCode": "FI",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://kaaosradio.fi:8001/chip"
     }
   ]
 }

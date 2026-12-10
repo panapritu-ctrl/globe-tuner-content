@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-09T09:40:20Z",
+  "updated": "2026-12-10T13:03:18Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -5588,19 +5588,6 @@
       "language": "german",
       "clickCount": 1,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_meditation_1000_6fe2127d",
-      "title": "Meditation 1000",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://stream.laut.fm/meditation",
-      "location": "Bavaria, Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 128
     },
     {
       "id": "rb2_meer_radio_88_0_fm_9647d296",
@@ -13454,19 +13441,6 @@
       "language": "english",
       "clickCount": 0,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_russia_today_germany_f3c8ee2d",
-      "title": "Russia Today Germany",
-      "subtitle": "Ard, Bbc World News",
-      "imageUrl": "https://th.bing.com/th/id/OIP.fFhTxl0dHi7zOZGQEOor6wAAAA",
-      "streamUrl": "https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8",
-      "location": "Moscow (Russia), Germany",
-      "genre": "Ard",
-      "countryCode": "DE",
-      "language": "english",
-      "clickCount": 2,
-      "bitrate": 4664
     },
     {
       "id": "rb2_schlager_a7575973",
@@ -22977,19 +22951,6 @@
       "genre": "News",
       "countryCode": "ES",
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_SEVILLA.mp3"
-    },
-    {
-      "id": "rb2_cadena_ser_3ca6ceb6",
-      "title": "Cadena Ser +",
-      "subtitle": "Debates Y Deportes, Noticias",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240620_101739265.jpg?alt=media&token=c3ddd8ca-8050-4aa8-9caf-3433ce5d24b7",
-      "streamUrl": "https://27953.live.streamtheworld.com/CADENASER_ALT1AAC.aac",
-      "location": "Spain",
-      "genre": "Debates Y Deportes",
-      "countryCode": "ES",
-      "language": "espaňol",
-      "clickCount": 8,
-      "bitrate": 56
     },
     {
       "id": "rb2_cadena_ser_alcoy_a3d0bb5a",
@@ -35278,18 +35239,6 @@
       "streamUrl": "http://libretime.modul303.com:8000/normal"
     },
     {
-      "id": "hardjasp_de_c35f1b75",
-      "title": "HardJasp",
-      "subtitle": "Hardstyle",
-      "location": "Germany",
-      "genre": "Hardstyle",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 7,
-      "bitrate": 0,
-      "streamUrl": "https://listen.nobexradio.com/station_hardjasp"
-    },
-    {
       "id": "ucb_dk_c1be93ae",
       "title": "UCB",
       "subtitle": "Christian",
@@ -36214,18 +36163,6 @@
       "streamUrl": "https://fluxmusic.api.radiosphere.io/channels/chillout-radio/stream.mp3?quality=1"
     },
     {
-      "id": "wdr_1_live_de_1b20d7de",
-      "title": "WDR 1 LIVE",
-      "subtitle": "De",
-      "location": "Germany",
-      "genre": "De",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 8,
-      "bitrate": 192,
-      "streamUrl": "https://addrad.io/4WRP7j"
-    },
-    {
       "id": "rpr1_best_of_80s_de_cec4d697",
       "title": "RPR1. Best of 80s",
       "subtitle": "80S",
@@ -36620,6 +36557,114 @@
       "clickCount": 5,
       "bitrate": 352,
       "streamUrl": "https://listen.atomic.radio/dopephonk.m3u8"
+    },
+    {
+      "id": "main_kinzig_radio_de_2dd343ff",
+      "title": "Main-Kinzig-Radio",
+      "subtitle": "Oldies",
+      "location": "Germany",
+      "genre": "Oldies",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://radiostream.mainkinzigradio.de/listen/main-kinzig-radio/radio.mp3"
+    },
+    {
+      "id": "br_bayern_4_klassik_de_48b42f38",
+      "title": "BR Bayern 4 Klassik",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "http://streams.br.de/br-klassik_2.m3u"
+    },
+    {
+      "id": "wdr_1_live_de_1b20d7de",
+      "title": "WDR 1 LIVE",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 192,
+      "streamUrl": "https://addrad.io/4WRP7j"
+    },
+    {
+      "id": "bayern_1_de_dbed9bbb",
+      "title": "Bayern 1",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "http://addrad.io/4WRNMM"
+    },
+    {
+      "id": "rt_deutsch_de_b3cdbe9f",
+      "title": "RT Deutsch",
+      "subtitle": "Ard Zdf",
+      "location": "Germany",
+      "genre": "Ard Zdf",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 4664,
+      "streamUrl": "https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8"
+    },
+    {
+      "id": "dr_p5_k_benhavn_aac_dk_590a0c64",
+      "title": "DR P5 København (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 6,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
+    },
+    {
+      "id": "guitargalaxy_de_17d7d89e",
+      "title": "Guitargalaxy",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://guitargalaxy.stream.laut.fm/guitargalaxy"
+    },
+    {
+      "id": "ndr_2_niedersachsen_j_de_14c8518e",
+      "title": "NDR 2 - Niedersachsen j",
+      "subtitle": "80S",
+      "location": "Germany",
+      "genre": "80S",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 102,
+      "streamUrl": "https://ndr-radio.ard-mcdn.de/ndr/radio/ndr2nds/hls/master.m3u8"
+    },
+    {
+      "id": "country_road_58_autodj_de_00fd41d1",
+      "title": "Country-Road-58,AutoDJ",
+      "subtitle": "Americana Usw",
+      "location": "Germany",
+      "genre": "Americana Usw",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 320,
+      "streamUrl": "https://country-road-58.spcast.eu/stream"
     }
   ]
 }

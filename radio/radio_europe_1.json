@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-09T09:40:20Z",
+  "updated": "2026-12-10T13:03:18Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -6275,19 +6275,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_radio_campus_bruxelles_92_1_cef12917",
-      "title": "Radio Campus Bruxelles 92.1",
-      "subtitle": "Jazz",
-      "imageUrl": "",
-      "streamUrl": "http://164.15.252.129:8000/stream.aacplus",
-      "location": "Brussels, Belgium",
-      "genre": "Jazz",
-      "countryCode": "BE",
-      "language": "french",
-      "clickCount": 2,
-      "bitrate": 64
-    },
-    {
       "id": "radio_centraal_106_7fm_be_126b97",
       "title": "Radio Centraal 106.7FM",
       "subtitle": "Avante-Garde",
@@ -11186,19 +11173,6 @@
       "genre": "Indie",
       "countryCode": "CH",
       "streamUrl": "http://stream.srg-ssr.ch/m/couleur3/aacp_96"
-    },
-    {
-      "id": "rb2_country_radio_switzerland_9d570191",
-      "title": "Country Radio Switzerland",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://countryradioswitzerland.ice.infomaniak.ch/crs-128.mp3",
-      "location": "Switzerland",
-      "genre": "Radio",
-      "countryCode": "CH",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_country_radio_switzerland_crs_8ac2325b",
@@ -34753,18 +34727,6 @@
       "streamUrl": "http://oberkrain.sp.radio.fm/stream"
     },
     {
-      "id": "br_bayern_4_klassik_de_48b42f38",
-      "title": "BR Bayern 4 Klassik",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 10,
-      "bitrate": 0,
-      "streamUrl": "http://streams.br.de/br-klassik_2.m3u"
-    },
-    {
       "id": "mdr_de_8d1f4dc8",
       "title": "MDR",
       "subtitle": "Radio",
@@ -36323,6 +36285,66 @@
       "clickCount": 4,
       "bitrate": 320,
       "streamUrl": "https://albania.radioantennaweb.com/Elbasan"
+    },
+    {
+      "id": "80er_zone_at_e51b38e7",
+      "title": "80er-Zone",
+      "subtitle": "At",
+      "location": "Austria",
+      "genre": "At",
+      "countryCode": "AT",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/80er-zone"
+    },
+    {
+      "id": "radio_busova_a_101_9_fm_ba_37f0496b",
+      "title": "Radio Busovača 101.9 fm",
+      "subtitle": "Ba",
+      "location": "Bosnia And Herzegovina",
+      "genre": "Ba",
+      "countryCode": "BA",
+      "language": "bosnian",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://ec2s.crolive.com.hr:1515/stream"
+    },
+    {
+      "id": "station_bg_a07eede2",
+      "title": "БНР – Радио Кърджали",
+      "subtitle": "Public Radio",
+      "location": "Bulgaria",
+      "genre": "Public Radio",
+      "countryCode": "BG",
+      "language": "bulgarian",
+      "clickCount": 5,
+      "bitrate": 64,
+      "streamUrl": "http://stream.bnr.bg:8038/radio-kardzhali.aac"
+    },
+    {
+      "id": "hirschmilch_radio_psytrance_de_165b442e",
+      "title": "Hirschmilch Radio - Psytrance",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://hirschmilch.de:7001/psytrance.mp3"
+    },
+    {
+      "id": "radio_energy_nrj_de_bdcf2bc3",
+      "title": "Radio Energy ( nrj )",
+      "subtitle": "Pop",
+      "location": "Germany",
+      "genre": "Pop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://edge03.streamonkey.net/energy-berlin?aggregator=shorty"
     }
   ]
 }

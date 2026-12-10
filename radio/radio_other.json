@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-09T09:40:20Z",
+  "updated": "2026-12-10T13:03:17Z",
   "region": "other",
   "stations": [
     {
@@ -2680,18 +2680,6 @@
       "streamUrl": "http://radio2.sikhnet.com:8047/live"
     },
     {
-      "id": "forever_classic_1970_s_canberra_dab_radio_aac_au_bc3b26d2",
-      "title": "Forever Classic 1970's - Canberra - DAB Radio (AAC+)",
-      "subtitle": "1970S",
-      "location": "Australia",
-      "genre": "1970S",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 2,
-      "bitrate": 96,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/FOREVER_CLASSIC_70S_CANBERRAAAC.aac"
-    },
-    {
       "id": "forever_classic_1970_s_goulburn_88_0_fm_aac_au_2038b97f",
       "title": "Forever Classic 1970's - Goulburn - 88.0 FM (AAC+)",
       "subtitle": "1970S",
@@ -3242,18 +3230,6 @@
       "clickCount": 4,
       "bitrate": 256,
       "streamUrl": "http://strm112.1.fm/funkyexpress_mobile_mp3"
-    },
-    {
-      "id": "radio_adelaide_adelaide_101_5_fm_aac_au_59406920",
-      "title": "Radio Adelaide - Adelaide - 101.5 FM (AAC+)",
-      "subtitle": "Community Radio",
-      "location": "Australia",
-      "genre": "Community Radio",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ADEAAC.aac"
     },
     {
       "id": "star_fm_belgium_be_b140b378",
@@ -6578,18 +6554,6 @@
       "clickCount": 5,
       "bitrate": 0,
       "streamUrl": "https://stream.zeno.fm/df0rsjia6uwuv"
-    },
-    {
-      "id": "radio_j_dar_cadena_ser_es_1d4fbe84",
-      "title": "Radio Jódar - Cadena SER",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 96,
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_JODAR.mp3"
     },
     {
       "id": "xtrafm_costa_brava_es_c292c993",
@@ -16480,18 +16444,6 @@
       "streamUrl": "https://podradio.us/stream/cinema-dialogue"
     },
     {
-      "id": "halloween_radio_main_us_d5efe840",
-      "title": "Halloween Radio Main",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 64,
-      "streamUrl": "https://radio1.streamserver.link:8000/hrm-aac"
-    },
-    {
       "id": "power_105_3_atlanta_s_1_hit_music_station_wwpw_fm_us_7323bffc",
       "title": "Power 105.3 | Atlanta's #1 Hit Music Station! - WWPW-FM",
       "subtitle": "Chr",
@@ -19334,18 +19286,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "https://urbanhitalancienne.ice.infomaniak.ch/urbanhitalancienne.mp3"
-    },
-    {
-      "id": "radio_wa3_fr_dddbda5e",
-      "title": "Radio Wa3 (راديو وع)",
-      "subtitle": "Ambient",
-      "location": "France",
-      "genre": "Ambient",
-      "countryCode": "FR",
-      "language": "arabic",
-      "clickCount": 3,
-      "bitrate": 0,
-      "streamUrl": "https://stream.wa3.live/wa3.mp3"
     },
     {
       "id": "radio_entre_2_mers_fr_5538d950",
@@ -26920,18 +26860,6 @@
       "streamUrl": "https://stream10.vestaradio.com/RADIO-JLK"
     },
     {
-      "id": "france24_fran_ais_fr_1ab4e9e9",
-      "title": "France24 Français",
-      "subtitle": "Information",
-      "location": "France",
-      "genre": "Information",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 7,
-      "bitrate": 105,
-      "streamUrl": "http://static.france24.com/live/F24_FR_LO_HLS/live_audio.m3u8"
-    },
-    {
       "id": "wvwp_lp_101_1_wayne_west_virginia_us_978e8498",
       "title": "WVWP-LP 101.1 Wayne, West Virginia",
       "subtitle": "Blues",
@@ -29522,6 +29450,234 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://www.streamcontrol.net:8444/s/14010/"
+    },
+    {
+      "id": "radio_srf_3_aac_192_ch_644b7279",
+      "title": "Radio SRF 3 (AAC 192)",
+      "subtitle": "Pop",
+      "location": "Switzerland",
+      "genre": "Pop",
+      "countryCode": "CH",
+      "language": "german",
+      "clickCount": 45,
+      "bitrate": 176,
+      "streamUrl": "https://stream.srg-ssr.ch/srgssr/srf3/aac/192"
+    },
+    {
+      "id": "pop_radio_swiss_ch_282d70bb",
+      "title": "Pop | Radio Swiss",
+      "subtitle": "Mp3",
+      "location": "Switzerland",
+      "genre": "Mp3",
+      "countryCode": "CH",
+      "language": "english",
+      "clickCount": 24,
+      "bitrate": 128,
+      "streamUrl": "https://stream.srg-ssr.ch/m/rsp/mp3_128"
+    },
+    {
+      "id": "all_oldies_247_us_b398d48a",
+      "title": "All Oldies 247",
+      "subtitle": "Mi",
+      "location": "The United States Of America",
+      "genre": "Mi",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 13,
+      "bitrate": 48,
+      "streamUrl": "https://stream.ventraradio.com:8443/wvgxhd1MP3"
+    },
+    {
+      "id": "folk_alley_classic_folk_aac_us_efbd35d1",
+      "title": "Folk Alley Classic Folk [AAC]",
+      "subtitle": "Radio",
+      "location": "The United States Of America",
+      "genre": "Radio",
+      "countryCode": "US",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 64,
+      "streamUrl": "http://freshgrass.streamguys1.com/ss1-64aac"
+    },
+    {
+      "id": "srf_virus_ch_b59d952e",
+      "title": "SRF Virus",
+      "subtitle": "Alternative",
+      "location": "Switzerland",
+      "genre": "Alternative",
+      "countryCode": "CH",
+      "language": "german",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "http://stream.srg-ssr.ch/srgssr/srfvirus/mp3/128"
+    },
+    {
+      "id": "1967_hits_radio_us_afca6fe8",
+      "title": "1967 Hits Radio",
+      "subtitle": "Pa",
+      "location": "The United States Of America",
+      "genre": "Pa",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/3s3560229zhvv"
+    },
+    {
+      "id": "wcok_1060_am_107_3_fm_sparta_north_carolina_us_da0022ba",
+      "title": "WCOK 1060 AM / 107.3 FM - Sparta, North Carolina",
+      "subtitle": "Baptist",
+      "location": "The United States Of America",
+      "genre": "Baptist",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 8,
+      "bitrate": 64,
+      "streamUrl": "http://radio.shoutcheap.com:8551/stream"
+    },
+    {
+      "id": "flashback_fm_nonstop_ch_6bfa4e58",
+      "title": "FLASHBACK FM Nonstop",
+      "subtitle": "80S",
+      "location": "Switzerland",
+      "genre": "80S",
+      "countryCode": "CH",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://stream.streambase.ch/ffmnnstp/mp3-192/"
+    },
+    {
+      "id": "indiana_105_5_fm_us_259cec99",
+      "title": "Indiana 105.5 FM",
+      "subtitle": "In",
+      "location": "The United States Of America",
+      "genre": "In",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 64,
+      "streamUrl": "https://live.amperwave.net/direct/adamsradio-wljefmaac-ibc1"
+    },
+    {
+      "id": "wotr_fm_on_the_record_us_009157e6",
+      "title": "WOTR.fm - On The Record",
+      "subtitle": "80S",
+      "location": "The United States Of America",
+      "genre": "80S",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://radio.wotr.fm/listen/wotr_fm/radio.mp3"
+    },
+    {
+      "id": "wbed_fun_90_1_bedford_indiana_us_6237d6b4",
+      "title": "WBED \"Fun 90.1\" Bedford, Indiana",
+      "subtitle": "Classic Hits",
+      "location": "The United States Of America",
+      "genre": "Classic Hits",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "http://23.29.119.99:8089/live.mp3"
+    },
+    {
+      "id": "wuit_90_3_radio_transformaci_n_durham_north_carolina_us_26e8ec04",
+      "title": "WUIT 90.3 \"Radio Transformación\" Durham, North Carolina",
+      "subtitle": "Christian Music",
+      "location": "The United States Of America",
+      "genre": "Christian Music",
+      "countryCode": "US",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://audio.livecastnet.com:2025/stream"
+    },
+    {
+      "id": "wbtv_lp_99_3_burlington_vermont_us_ef5ade4d",
+      "title": "WBTV-LP 99.3 Burlington, Vermont",
+      "subtitle": "Community Radio",
+      "location": "The United States Of America",
+      "genre": "Community Radio",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 256,
+      "streamUrl": "https://icecast2.993wbtv.org/wbtv_fm_256"
+    },
+    {
+      "id": "folk_alley_fresh_cuts_aac_us_3df0aad1",
+      "title": "Folk Alley Fresh Cuts [AAC]",
+      "subtitle": "Radio",
+      "location": "The United States Of America",
+      "genre": "Radio",
+      "countryCode": "US",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 64,
+      "streamUrl": "http://freshgrass.streamguys1.com/freshcuts-64aac"
+    },
+    {
+      "id": "alltime_oldies_us_f0ba1cc5",
+      "title": "Alltime Oldies",
+      "subtitle": "Oldies",
+      "location": "The United States Of America",
+      "genre": "Oldies",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://hemnos.cdnstream.com/1296_128"
+    },
+    {
+      "id": "oldies_98_3_fm_us_bfbb890a",
+      "title": "Oldies 98.3 FM",
+      "subtitle": "Oldies",
+      "location": "The United States Of America",
+      "genre": "Oldies",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://streaming.live365.com/a25188"
+    },
+    {
+      "id": "kihl_lp_103_7_hilo_hawaii_us_04c634c6",
+      "title": "KIHL-LP 103.7 Hilo, Hawaii",
+      "subtitle": "Calvary Chapel",
+      "location": "The United States Of America",
+      "genre": "Calvary Chapel",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "http://streaming.live365.com/a95022"
+    },
+    {
+      "id": "magic_of_the_mouse_radio_us_889652d9",
+      "title": "Magic of the Mouse Radio",
+      "subtitle": "Children",
+      "location": "The United States Of America",
+      "genre": "Children",
+      "countryCode": "US",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://das-edge62-live365-dal03.cdnstream.com/a07079"
+    },
+    {
+      "id": "radio_srf_1_regionaljournal_bern_freiburg_wallis_ch_589a25a2",
+      "title": "Radio SRF 1 Regionaljournal Bern, Freiburg, Wallis",
+      "subtitle": "Local News",
+      "location": "Switzerland",
+      "genre": "Local News",
+      "countryCode": "CH",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "http://stream.srg-ssr.ch/m/regi_be_fr_vs/mp3_128"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-09T09:40:20Z",
+  "updated": "2026-12-10T13:03:17Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -6803,19 +6803,6 @@
       "bitrate": 64
     },
     {
-      "id": "rb_vesti_fm_960b9e98",
-      "title": "Вести ФМ (Vesti FM)",
-      "subtitle": "News",
-      "imageUrl": "",
-      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
-      "location": "The Russian Federation",
-      "genre": "News",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 98,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_90_3_fm_a98306d0",
       "title": "Вести ФМ Липецк 90.3 FM",
       "subtitle": "Army, Lipetsk",
@@ -9456,19 +9443,6 @@
       "bitrate": 256
     },
     {
-      "id": "rb2_89_3_fm_fe6d4342",
-      "title": "Новое радио Краснодар 89.3 FM",
-      "subtitle": "Music, Pop",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240927_222223176.jpg?alt=media&token=d3d1f53b-3c81-4743-a658-2704ed466054",
-      "streamUrl": "http://emgregion.hostingradio.ru:8064/krasnodar.novoe.mp3",
-      "location": "The Russian Federation",
-      "genre": "Music",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_96_0_fm_b5205000",
       "title": "Новое радио Нижний Новгород 96.0 FM",
       "subtitle": "Music, Nizhniy Novgorod",
@@ -10014,19 +9988,6 @@
       "language": "russian",
       "clickCount": 8,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_nostalgie_97_4_fm_091310ef",
-      "title": "Радио Nostalgie Сосновый Бор 97.4 FM",
-      "subtitle": "Music, Pop",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241030_182408770.jpg?alt=media&token=bafc64f8-a6b6-40a7-8b8c-620ff29757b7",
-      "streamUrl": "http://s0.radioheart.ru:8000/NOSTALGIE_SBOR",
-      "location": "The Russian Federation",
-      "genre": "Music",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 1,
-      "bitrate": 160
     },
     {
       "id": "rb2_sputnik_256_51d264ea",
@@ -11073,19 +11034,6 @@
       "streamUrl": "https://radiopiligrim.ru/icecast/live",
       "location": "The Russian Federation",
       "genre": "Christian",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_station_b56df2c5",
-      "title": "Радио Радонеж",
-      "subtitle": "Orthodoxy",
-      "imageUrl": "",
-      "streamUrl": "http://icecast.radonezh.cdnvideo.ru:8000/rad128",
-      "location": "The Russian Federation,Moscow (Russia), The Russian Federation",
-      "genre": "Orthodoxy",
       "countryCode": "RU",
       "language": "russian",
       "clickCount": 0,
@@ -13120,19 +13068,6 @@
       "language": "rus",
       "clickCount": 2,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_fm_90_6e1eaeaf",
-      "title": "Салют Fm 90Стые",
-      "subtitle": "Retro",
-      "imageUrl": "",
-      "streamUrl": "https://stream.salyutfm.ru:8100/stream",
-      "location": "The Russian Federation",
-      "genre": "Retro",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_fm_rock_6cf70b81",
@@ -26552,6 +26487,66 @@
       "clickCount": 5,
       "bitrate": 281,
       "streamUrl": "https://radio.kyivstar.ua/stream/chill/master.m3u8"
+    },
+    {
+      "id": "vesti_fm_ru_77473eac",
+      "title": "вести фм (Vesti FM)",
+      "subtitle": "Radio",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 28,
+      "bitrate": 64,
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps"
+    },
+    {
+      "id": "musical_decadence_radio_ru_771ba021",
+      "title": "Musical Decadence Radio",
+      "subtitle": "#Electro",
+      "location": "The Russian Federation",
+      "genre": "#Electro",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stream.musicaldecadence.ru/live"
+    },
+    {
+      "id": "80s_90s_party_radio_sk_75215ac6",
+      "title": "80s 90s Party Radio",
+      "subtitle": "Central-Europe",
+      "location": "Slovakia",
+      "genre": "Central-Europe",
+      "countryCode": "SK",
+      "language": "slovak",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/bdh16ndn6s8uv"
+    },
+    {
+      "id": "station_ru_dea39b59",
+      "title": "Радио стиховед",
+      "subtitle": "Suno",
+      "location": "The Russian Federation",
+      "genre": "Suno",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://radio.stihoved.ru/stream"
+    },
+    {
+      "id": "dj_digital_radio_ru_c33bf81a",
+      "title": "DJ DIGITAL RADIO",
+      "subtitle": "Breaks",
+      "location": "The Russian Federation",
+      "genre": "Breaks",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://myradio24.org/djdigital"
     }
   ]
 }

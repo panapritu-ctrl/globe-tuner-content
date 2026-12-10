@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-09T09:40:20Z",
+  "updated": "2026-12-10T13:03:17Z",
   "region": "africa",
   "stations": [
     {
@@ -4840,19 +4840,6 @@
       "bitrate": 96
     },
     {
-      "id": "rb2_ejazz_xtra_ef16e5e0",
-      "title": "EJAZZ Xtra",
-      "subtitle": "Radio",
-      "imageUrl": "https://extra.ejazzug.com/favicon.ico",
-      "streamUrl": "https://c32.radioboss.fm:18320/stream",
-      "location": "Uganda",
-      "genre": "Radio",
-      "countryCode": "UG",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_east_africa_radio_35e5d0d2",
       "title": "East Africa Radio",
       "subtitle": "Rock",
@@ -6956,15 +6943,6 @@
       "bitrate": 128
     },
     {
-      "id": "thobelafm_za_3bdf21",
-      "title": "ThobelaFM",
-      "subtitle": "Radio",
-      "location": "Gauteng/limpopo, South Africa",
-      "genre": "Radio",
-      "countryCode": "ZA",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/THOBELAAAC.aac"
-    },
-    {
       "id": "rb2_tuks_fm_9619fd8c",
       "title": "Tuks FM",
       "subtitle": "Alternative, Rock",
@@ -7610,18 +7588,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3"
-    },
-    {
-      "id": "agidigbo_88_7_fm_ng_4ea540c7",
-      "title": "Agidigbo 88.7 FM",
-      "subtitle": "Community Radio",
-      "location": "Nigeria",
-      "genre": "Community Radio",
-      "countryCode": "NG",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://agidigbostream.com.ng/radio/8000/radio.mp3"
     },
     {
       "id": "radio_azawan_192_kbps_ma_b12783f7",
@@ -9158,18 +9124,6 @@
       "clickCount": 7,
       "bitrate": 0,
       "streamUrl": "https://streaming.fabrik.fm/izwi/echocast/audio/index.m3u8"
-    },
-    {
-      "id": "umgungundlovu_fm_107_6_za_0d6123b6",
-      "title": "uMgungundlovu FM 107.6",
-      "subtitle": "Community",
-      "location": "South Africa",
-      "genre": "Community",
-      "countryCode": "ZA",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 0,
-      "streamUrl": "https://streaming.fabrik.fm/umgungundlovufm/echocast/audio/low/index.m3u8"
     },
     {
       "id": "amaryllis_e_radio_mw_bd8dd1af",
@@ -14356,18 +14310,6 @@
       "streamUrl": "https://stream4.vestaradio.com/RadioESJC"
     },
     {
-      "id": "la_voix_de_l_esperance_ci_14ae3c3d",
-      "title": "LA VOIX DE L'ESPERANCE",
-      "subtitle": "Christian",
-      "location": "Coted Ivoire",
-      "genre": "Christian",
-      "countryCode": "CI",
-      "language": "french",
-      "clickCount": 12,
-      "bitrate": 128,
-      "streamUrl": "https://jookiidigit.radioca.st/rve.mp3"
-    },
-    {
       "id": "teste_lolo_cm_14a0485b",
       "title": "Teste lolo",
       "subtitle": "Comedy",
@@ -15050,18 +14992,6 @@
       "clickCount": 9,
       "bitrate": 320,
       "streamUrl": "https://tinyurl.com/AntennaWebRabat"
-    },
-    {
-      "id": "preces_radio_ng_763ab5e3",
-      "title": "Preces Radio",
-      "subtitle": "Africa",
-      "location": "Nigeria",
-      "genre": "Africa",
-      "countryCode": "NG",
-      "language": "english",
-      "clickCount": 9,
-      "bitrate": 128,
-      "streamUrl": "https://s4.radio.co/s522dfe16a/listen"
     },
     {
       "id": "mphangwe_fm_88_9_zm_b60930f3",
@@ -17642,6 +17572,234 @@
       "clickCount": 4,
       "bitrate": 64,
       "streamUrl": "https://paineldj6.com.br:20115/stream"
+    },
+    {
+      "id": "thobelafm_za_ef2b3dcc",
+      "title": "ThobelaFM",
+      "subtitle": "Radio",
+      "location": "South Africa",
+      "genre": "Radio",
+      "countryCode": "ZA",
+      "language": null,
+      "clickCount": 44,
+      "bitrate": 48,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/THOBELAAAC.aac"
+    },
+    {
+      "id": "africa_guide_ml_41b62eb4",
+      "title": "Africa Guide",
+      "subtitle": "Africa",
+      "location": "Mali",
+      "genre": "Africa",
+      "countryCode": "ML",
+      "language": "french",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/s2pd86gx71zuv"
+    },
+    {
+      "id": "gotchscape_radio_ke_54d31b10",
+      "title": "Gotchscape Radio",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/qgfdxg45by8uv"
+    },
+    {
+      "id": "560_smooth_jazz_ke_38f6e4ac",
+      "title": "560 Smooth Jazz",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/tvtat3ru2a0uv"
+    },
+    {
+      "id": "nuru_naiangaze_radio_kenya_ke_e0405909",
+      "title": "Nuru Naiangaze Radio (Kenya)",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 52,
+      "streamUrl": "https://a2.asurahosting.com/hls/nuru_naiangaze_radio/live.m3u8"
+    },
+    {
+      "id": "preces_radio_ng_763ab5e3",
+      "title": "Preces Radio",
+      "subtitle": "Africa",
+      "location": "Nigeria",
+      "genre": "Africa",
+      "countryCode": "NG",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://s4.radio.co/s522dfe16a/listen"
+    },
+    {
+      "id": "hero_radio_sudan_sd_0cc31869",
+      "title": "Hero Radio (Sudan)",
+      "subtitle": "Africa",
+      "location": "The Sudan",
+      "genre": "Africa",
+      "countryCode": "SD",
+      "language": "arabic",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://a2.asurahosting.com:6790/sudan.mp3"
+    },
+    {
+      "id": "vos_fm_radio_tz_08c75712",
+      "title": "Vos Fm Radio",
+      "subtitle": "Africa",
+      "location": "United Republic Of Tanzania",
+      "genre": "Africa",
+      "countryCode": "TZ",
+      "language": "english",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/1iyvqiofnrxtv"
+    },
+    {
+      "id": "yfm_979_takoradi_gh_4f66b258",
+      "title": "YFm 979 Takoradi",
+      "subtitle": "Entertainment",
+      "location": "Ghana",
+      "genre": "Entertainment",
+      "countryCode": "GH",
+      "language": "akan",
+      "clickCount": 6,
+      "bitrate": 64,
+      "streamUrl": "https://atunwadigital.streamguys1.com/yfm979takoradi"
+    },
+    {
+      "id": "hoodradio_kenya_ke_47372d1c",
+      "title": "HoodRadio Kenya",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/c5rnvrw071zuv"
+    },
+    {
+      "id": "mba_radio_ke_ebc05dfd",
+      "title": "MBA Radio",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/3k686ry0xwzuv"
+    },
+    {
+      "id": "mugambo_wa_mugikuyu_fm_ke_63fa63ec",
+      "title": "Mugambo Wa Mugikuyu FM",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 96,
+      "streamUrl": "https://stream.zeno.fm/47e5brvztfeuv"
+    },
+    {
+      "id": "muuga_fm_ke_5da212dc",
+      "title": "Muuga Fm",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 66,
+      "streamUrl": "https://muugafm-atunwadigital.streamguys1.com/muugafm"
+    },
+    {
+      "id": "bethel_radio_kenya_ke_bb20ce2d",
+      "title": "Bethel Radio (Kenya)",
+      "subtitle": "Africa",
+      "location": "Kenya",
+      "genre": "Africa",
+      "countryCode": "KE",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://a5.asurahosting.com:7290/Kenya"
+    },
+    {
+      "id": "radio_kassara_barikama_ml_c4991c7d",
+      "title": "Radio Kassara barikama",
+      "subtitle": "Africa",
+      "location": "Mali",
+      "genre": "Africa",
+      "countryCode": "ML",
+      "language": "french",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zenolive.com/u5u4gvaxh4duv"
+    },
+    {
+      "id": "choice_fm_national_radio_mw_2da98c28",
+      "title": "Choice FM National Radio",
+      "subtitle": "Talk",
+      "location": "Malawi",
+      "genre": "Talk",
+      "countryCode": "MW",
+      "language": "chichewa",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://live.netradio.pro/listen/choicemw/radio.mp3"
+    },
+    {
+      "id": "tmc_radio_ng_843da0a7",
+      "title": "TMC Radio",
+      "subtitle": "Africa",
+      "location": "Nigeria",
+      "genre": "Africa",
+      "countryCode": "NG",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/ywf2an9go2cvv"
+    },
+    {
+      "id": "ahupa_visual_radio_rw_b3de81ee",
+      "title": "Ahupa Visual Radio",
+      "subtitle": "Africa",
+      "location": "Rwanda",
+      "genre": "Africa",
+      "countryCode": "RW",
+      "language": "english",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/mptnyfvb7ehvv"
+    },
+    {
+      "id": "wavemaster_radio_ci_410602d7",
+      "title": "WaveMaster Radio",
+      "subtitle": "Afrobeat",
+      "location": "Coted Ivoire",
+      "genre": "Afrobeat",
+      "countryCode": "CI",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://wavemaster.diskstation.me/listen/wavemaster_radio/radio.mp3"
     }
   ]
 }

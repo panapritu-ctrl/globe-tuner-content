@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-09T09:40:20Z",
+  "updated": "2026-12-10T13:03:18Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -9722,19 +9722,6 @@
       "bitrate": 320
     },
     {
-      "id": "rb2_radio_gmusic_soft_6d65bdbd",
-      "title": "Radio GMusic Soft",
-      "subtitle": "Soft Music",
-      "imageUrl": "https://sp-ao.shortpixel.ai/client/to_auto,q_glossy,ret_img,w_180,h_180/https://radiogmusic.com/wp-content/uploads/2020/04/cropped-fav-icon-180x180.png",
-      "streamUrl": "https://s9.webradio-hosting.com/proxy/rgmsoft/stream",
-      "location": "Bucuresti, Romania",
-      "genre": "Soft Music",
-      "countryCode": "RO",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_radio_gmusic_trap_d7aabb31",
       "title": "Radio GMusic Trap",
       "subtitle": "Trap",
@@ -10791,19 +10778,6 @@
       "countryCode": "RO",
       "language": "română",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radioplay_dance_romania_cluj_napoca_13f2e28a",
-      "title": "RadioPlay Dance Romania -Cluj Napoca",
-      "subtitle": "Dance",
-      "imageUrl": "https://radioplay.ro/wp-content/uploads/2019/04/rpmare-180x180.png",
-      "streamUrl": "https://mscp1.gazduireradio.ro:1130/stream",
-      "location": "Romania",
-      "genre": "Dance",
-      "countryCode": "RO",
-      "language": "română",
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -15123,19 +15097,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_16bit_fm_cafe_3b9ea753",
-      "title": "16Bit.FM Cafe",
-      "subtitle": "Chillout, Relaxation",
-      "imageUrl": "",
-      "streamUrl": "http://16bitfm.com:8000/cafe_mp3_128",
-      "location": "Moscow, The Russian Federation",
-      "genre": "Chillout",
-      "countryCode": "RU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_16bit_fm_ibeat_2d57c3d6",
       "title": "16Bit.FM iBeat",
       "subtitle": "Dance, Electronic",
@@ -15675,19 +15636,6 @@
       "genre": "Electronic",
       "countryCode": "RU",
       "streamUrl": "https://myradio24.org/5129"
-    },
-    {
-      "id": "rb2_badbeatradio_eff291fd",
-      "title": "BadBeatRadio",
-      "subtitle": "Big Beat",
-      "imageUrl": "",
-      "streamUrl": "http://misato.ru-hoster.com:8061/badbeatradio",
-      "location": "The Russian Federation",
-      "genre": "Big Beat",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 256
     },
     {
       "id": "rb2_baltiyskiy_bereg_a281e41c",
@@ -25912,18 +25860,6 @@
       "streamUrl": "https://pstnet3.shoutcastnet.com:10284/stream"
     },
     {
-      "id": "antena_krusevac_rs_793f27dd",
-      "title": "Antena Krusevac",
-      "subtitle": "Radio",
-      "location": "Serbia",
-      "genre": "Radio",
-      "countryCode": "RS",
-      "language": "serbian",
-      "clickCount": 8,
-      "bitrate": 320,
-      "streamUrl": "http://antenaradio.org:4560/;stream.nsv"
-    },
-    {
       "id": "grouaradio_pl_14afd43b",
       "title": "GrouaRadio",
       "subtitle": "Ai Music",
@@ -26546,6 +26482,42 @@
       "clickCount": 5,
       "bitrate": 0,
       "streamUrl": "https://stream.radiojar.com/8q8770pucfhvv"
+    },
+    {
+      "id": "radio_manele_vechi_ro_ro_25e76f00",
+      "title": "Radio Manele Vechi RO",
+      "subtitle": "Eastern-Europe",
+      "location": "Romania",
+      "genre": "Eastern-Europe",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 8,
+      "bitrate": 128,
+      "streamUrl": "https://live.radiomanelevechi.ro/9000/stream"
+    },
+    {
+      "id": "akademickie_radio_centrum_lublin_pl_735ad6b0",
+      "title": "Akademickie Radio Centrum (Lublin)",
+      "subtitle": "Rock",
+      "location": "Poland",
+      "genre": "Rock",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://radio.centrum.fm/live"
+    },
+    {
+      "id": "radio_cova_da_beira_pt_f515ccc5",
+      "title": "Radio Cova Da Beira",
+      "subtitle": "Portugal",
+      "location": "Portugal",
+      "genre": "Portugal",
+      "countryCode": "PT",
+      "language": "portuguese",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://centova.radio.com.pt/proxy/467?mp=%2Fstream"
     }
   ]
 }
