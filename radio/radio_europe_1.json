@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-10T13:03:18Z",
+  "updated": "2026-12-11T13:45:34Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -9705,19 +9705,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_99_0_fm_ca6ac624",
-      "title": "Радио Вероника Русе 99.0 FM",
-      "subtitle": "Etno, Folk Music",
-      "imageUrl": "https://top-radio.ru/assets/image/radio/180/veronika.png",
-      "streamUrl": "https://28933.live.streamtheworld.com/RADIO_VERONIKAAAC_H.aac",
-      "location": "Bulgaria",
-      "genre": "Etno",
-      "countryCode": "BG",
-      "language": "bulgarian",
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_93_1_fm_7ecdb771",
       "title": "Радио Веселина Русе 93.1 FM",
       "subtitle": "Local Radio, Music",
@@ -13334,19 +13321,6 @@
       "countryCode": "CH",
       "language": "english",
       "clickCount": 3,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_z_rich_nord_2b96ded7",
-      "title": "Radio Zürich Nord",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://bayern.streampanel.cloud:11145/stream",
-      "location": "Zürich, Switzerland",
-      "genre": "Radio",
-      "countryCode": "CH",
-      "language": null,
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -36345,6 +36319,66 @@
       "clickCount": 5,
       "bitrate": 0,
       "streamUrl": "https://edge03.streamonkey.net/energy-berlin?aggregator=shorty"
+    },
+    {
+      "id": "radio_volksmusik_at_936c1867",
+      "title": "Radio Volksmusik",
+      "subtitle": "At",
+      "location": "Austria",
+      "genre": "At",
+      "countryCode": "AT",
+      "language": "german",
+      "clickCount": 7,
+      "bitrate": 192,
+      "streamUrl": "https://rautemusik-de-hz-fal-stream15.radiohost.de/volksmusik"
+    },
+    {
+      "id": "bigfm_us_rap_hip_hop_de_b2395121",
+      "title": "bigFM US Rap & Hip-Hop",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://stream.bigfm.de/ushiphop/mp3-128/tingfm"
+    },
+    {
+      "id": "0_n_deutsch_pop_on_radio_de_3066927b",
+      "title": "- 0 N - Deutsch Pop on Radio",
+      "subtitle": "Balladen",
+      "location": "Germany",
+      "genre": "Balladen",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://0n-deutschpop.radionetz.de/0n-deutschpop.mp3"
+    },
+    {
+      "id": "radio_saw_party_de_5cc3bcca",
+      "title": "radio SAW-Party",
+      "subtitle": "Party Hits",
+      "location": "Germany",
+      "genre": "Party Hits",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://stream.radiosaw.de/saw-party/mp3-192/radio-browser/"
+    },
+    {
+      "id": "maretimo_latin_radio_de_34d8184d",
+      "title": "Maretimo Latin Radio",
+      "subtitle": "Latin Music",
+      "location": "Germany",
+      "genre": "Latin Music",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://s35.derstream.net/maretimo-latin.mp3?"
     }
   ]
 }

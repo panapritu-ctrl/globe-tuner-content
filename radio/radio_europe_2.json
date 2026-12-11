@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-10T13:03:18Z",
+  "updated": "2026-12-11T13:45:34Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -20757,19 +20757,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_radio_varde_54222894",
-      "title": "Radio Varde",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://stream.wlmm.dk/radiovardemp3",
-      "location": "Varde, Denmark",
-      "genre": "Radio",
-      "countryCode": "DK",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_radio_viborg_a401551f",
       "title": "Radio Viborg",
       "subtitle": "Local News, Pop Music",
@@ -36665,6 +36652,42 @@
       "clickCount": 5,
       "bitrate": 320,
       "streamUrl": "https://country-road-58.spcast.eu/stream"
+    },
+    {
+      "id": "comedy_legend_radio_de_ef1f826a",
+      "title": "Comedy Legend Radio",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://comedy-legend.stream.laut.fm/comedy-legend"
+    },
+    {
+      "id": "radio_regenbogen_flashback_de_cc689185",
+      "title": "Radio Regenbogen - Flashback",
+      "subtitle": "Dance",
+      "location": "Germany",
+      "genre": "Dance",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://stream.regenbogen.de/flashback/aac-128/radiobrowser"
+    },
+    {
+      "id": "antenne_pirmasens_de_acf63549",
+      "title": "Antenne Pirmasens",
+      "subtitle": "Modern",
+      "location": "Germany",
+      "genre": "Modern",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 5,
+      "bitrate": 192,
+      "streamUrl": "https://radiogroup-stream09.radiohost.de/antenne-pirmasens_mp3-192?ref=website&_art=dD0xNzQyNjI5MDk1JmQ9NDUxYzIyYjMzMmExNTkxYzk5ZTU"
     }
   ]
 }

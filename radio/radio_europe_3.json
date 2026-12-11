@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-10T13:03:18Z",
+  "updated": "2026-12-11T13:45:34Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -2310,19 +2310,6 @@
       "genre": "Sports News",
       "countryCode": "ES",
       "streamUrl": "http://radioweb.radiomarcabarcelona.com:9000/stream"
-    },
-    {
-      "id": "rb2_radio_marca_coru_a_ffc8f3c2",
-      "title": "Radio Marca Coruña",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3?dist=radiomarcaweb",
-      "location": "La Coruña, Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "castellano. español",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_marca_donostia_62574f3f",
@@ -13311,19 +13298,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_iaradio_new_wave_2c5e5b6b",
-      "title": "IAradio New Wave",
-      "subtitle": "New Wave",
-      "imageUrl": "",
-      "streamUrl": "https://iaradionewwave.ice.infomaniak.ch/iaradionewwave-128.mp3",
-      "location": "Île-de-France, France",
-      "genre": "New Wave",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_iaradio_op_ra_215a1ab7",
       "title": "IAradio Opéra",
       "subtitle": "Opéra",
@@ -15570,19 +15544,6 @@
       "imageUrl": "http://www.monafm.fr/favicon.ico",
       "streamUrl": "http://monafm.ice.infomaniak.ch/monafm-high.mp3",
       "location": "Hauts-de-France, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_mona_fm_plus_de_fiesta_963f899d",
-      "title": "Mona FM Plus De Fiesta",
-      "subtitle": "Radio",
-      "imageUrl": "http://www.monafm.fr/upload/56780b7eab7e73.51115541.ico",
-      "streamUrl": "https://www.radioking.com/play/mona-fm-plus-de-fiesta",
-      "location": "France",
       "genre": "Radio",
       "countryCode": "FR",
       "language": "french",
@@ -29497,6 +29458,174 @@
       "clickCount": 5,
       "bitrate": 0,
       "streamUrl": "https://kaaosradio.fi:8001/chip"
+    },
+    {
+      "id": "radio_merindad_de_campoo_es_04a865b9",
+      "title": "Radio Merindad de Campoo",
+      "subtitle": "Culture",
+      "location": "Spain",
+      "genre": "Culture",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://server8.emitironline.com:18774/stream"
+    },
+    {
+      "id": "one_station_fr_d2ecd788",
+      "title": "One Station",
+      "subtitle": "Funk",
+      "location": "France",
+      "genre": "Funk",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://stream.onestation.fr/128.mp3"
+    },
+    {
+      "id": "iaradio_new_wave_fr_8b8e048f",
+      "title": "IAradio New Wave",
+      "subtitle": "New Wave",
+      "location": "France",
+      "genre": "New Wave",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://iaradionewwave.ice.infomaniak.ch/iaradionewwave-128.mp3"
+    },
+    {
+      "id": "fg_phonk_gaming_fr_f7562e30",
+      "title": "FG Phonk & Gaming",
+      "subtitle": "Electronic",
+      "location": "France",
+      "genre": "Electronic",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 7,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/vzx3q9762quvv"
+    },
+    {
+      "id": "radiol_almer_a_es_a35c1b97",
+      "title": "Radiolé Almería",
+      "subtitle": "Andalucía",
+      "location": "Spain",
+      "genre": "Andalucía",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 128,
+      "streamUrl": "https://streaming.indalteco.net/proxy/radiole?mp=/radiole.mp3"
+    },
+    {
+      "id": "ser_torrelavega_es_d4e6f0ab",
+      "title": "SER Torrelavega",
+      "subtitle": "Local News",
+      "location": "Spain",
+      "genre": "Local News",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 6,
+      "bitrate": 96,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_TORRELAVEGA.mp3"
+    },
+    {
+      "id": "fg_mix_trance_fr_6c5b3b3c",
+      "title": "FG Mix Trance",
+      "subtitle": "Electronic",
+      "location": "France",
+      "genre": "Electronic",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 6,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/v025nezpey3vv"
+    },
+    {
+      "id": "rock_fm_barcelona_es_19b52b4a",
+      "title": "Rock FM Barcelona",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 5,
+      "bitrate": 130,
+      "streamUrl": "https://rockfm-barcelona.flumotion.com/playlist.m3u8"
+    },
+    {
+      "id": "aurorafm_es_51ba4f32",
+      "title": "AuroraFM",
+      "subtitle": "Classic Hits",
+      "location": "Spain",
+      "genre": "Classic Hits",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 5,
+      "bitrate": 256,
+      "streamUrl": "https://stream-176.surfernetwork.com/fr2oqqujakivv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmcjJvcXF1amFraXZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjZPUkZwRElPVDllRXlHYWZQYS1ZenciLCJpYXQiOjE3OTYxNjU4ODAsImV4cCI6MTc5NjE2NTk0MH0.aKgjDDA8DSVliSyU4n1eaURXdQJwYdprFVJHA5Fdl1Q"
+    },
+    {
+      "id": "los40_guadix_es_0bb8c024",
+      "title": "LOS40 Guadix",
+      "subtitle": "Andalucía",
+      "location": "Spain",
+      "genre": "Andalucía",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ASO_GUADIX.mp3"
+    },
+    {
+      "id": "onda_cero_almer_a_es_9b0f82fd",
+      "title": "Onda Cero Almería",
+      "subtitle": "Andalucía",
+      "location": "Spain",
+      "genre": "Andalucía",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALMERIAAAC.m3u8"
+    },
+    {
+      "id": "ser_castro_urdiales_es_2173f22c",
+      "title": "SER Castro Urdiales",
+      "subtitle": "Local News",
+      "location": "Spain",
+      "genre": "Local News",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CASTRO_URDIALES.mp3"
+    },
+    {
+      "id": "mixia_fm_espa_a_mp3_es_783b4ca9",
+      "title": "MIXIA FM España (MP3)",
+      "subtitle": "Ai",
+      "location": "Spain",
+      "genre": "Ai",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://www.mixiafm.com/_api/radio/mp3?ed=es"
+    },
+    {
+      "id": "fg_mix_techno_fr_c8e51659",
+      "title": "FG Mix Techno",
+      "subtitle": "Electronic",
+      "location": "France",
+      "genre": "Electronic",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 5,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/vat1rx60e2uvv"
     }
   ]
 }

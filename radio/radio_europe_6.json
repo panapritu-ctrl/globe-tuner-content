@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-10T13:03:18Z",
+  "updated": "2026-12-11T13:45:34Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -378,19 +378,6 @@
       "genre": "60S",
       "countryCode": "IT",
       "streamUrl": "http://ice10.fluidstream.net/anni60tn.aac"
-    },
-    {
-      "id": "rb2_radio_italia_cina_tv_5dc6ee6b",
-      "title": "Radio Italia Cina TV 意大利中国电台电视频道",
-      "subtitle": "Music, Oldies",
-      "imageUrl": "https://www.radioitaliacina.com/wp-content/uploads/radio-italia-cina-logo.jpg",
-      "streamUrl": "https://585b674743bbb.streamlock.net/9054/9054/playlist.m3u8",
-      "location": "Italy",
-      "genre": "Music",
-      "countryCode": "IT",
-      "language": "chinese",
-      "clickCount": 3,
-      "bitrate": 1566
     },
     {
       "id": "rb2_radio_italia_sanremo_3f4fc0e0",
@@ -7445,19 +7432,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_superhits_fdf47098",
-      "title": "SuperHits",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.ehr.fm/content/channels/1097ed8f-d318-4a08-89bd-a1fa548674f5.png?w=205&h=205&fm=webp&s=ab323f7af1c6835a75ef5b27185f360d",
-      "streamUrl": "https://stream.ehrhiti.lv:8000/Stream_21.aac",
-      "location": "Latvia",
-      "genre": "Radio",
-      "countryCode": "LV",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 96
     },
     {
       "id": "rb2_top_radio_9a22e57f",
@@ -15344,19 +15318,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 256
-    },
-    {
-      "id": "rb2_radio_monique_963_aac_96_d0255a93",
-      "title": "Radio Monique 963 AAC 96",
-      "subtitle": "60S, 70S",
-      "imageUrl": "https://www.radiomonique.nl/apple-touch-icon.png",
-      "streamUrl": "https://happy.radiomonique.nl/listen/happy_oldies/radio96.acc",
-      "location": "The Netherlands",
-      "genre": "60S",
-      "countryCode": "NL",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 96
     },
     {
       "id": "rb2_radio_noord_832d1cdd",
@@ -26775,18 +26736,6 @@
       "streamUrl": "https://radio.powerfm.lv:1095/stream"
     },
     {
-      "id": "booty_bay_pirate_radio_nl_7c95c7e6",
-      "title": "Booty Bay Pirate Radio",
-      "subtitle": "Radio",
-      "location": "The Netherlands",
-      "genre": "Radio",
-      "countryCode": "NL",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 256,
-      "streamUrl": "https://radio.octowow.st/listen/booty_bay_pirate_radio/radio.mp3"
-    },
-    {
       "id": "pearl_fm_98_1_philipsburg_nl_eb2ad2fa",
       "title": "Pearl FM 98.1 Philipsburg",
       "subtitle": "Philipsburg",
@@ -28993,6 +28942,54 @@
       "clickCount": 7,
       "bitrate": 192,
       "streamUrl": "https://lyd.nrk.no/nrk_radio_alltid_nyheter_mp3_h"
+    },
+    {
+      "id": "geras2_fm_lt_18b98be4",
+      "title": "Geras2 FM",
+      "subtitle": "Radio",
+      "location": "Lithuania",
+      "genre": "Radio",
+      "countryCode": "LT",
+      "language": null,
+      "clickCount": 6,
+      "bitrate": 192,
+      "streamUrl": "https://stream.goldfm.lt/gerasfm.mp3"
+    },
+    {
+      "id": "abc_music_it_5845e2eb",
+      "title": "ABC Music",
+      "subtitle": "It",
+      "location": "Italy",
+      "genre": "It",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 5,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/abcmusic"
+    },
+    {
+      "id": "radio_laziale_it_805f35fd",
+      "title": "Radio Laziale",
+      "subtitle": "Calcio",
+      "location": "Italy",
+      "genre": "Calcio",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 5,
+      "bitrate": 1702,
+      "streamUrl": "https://router.xdevel.com/video5s975363-2398/stream/playlist.m3u8"
+    },
+    {
+      "id": "radio_24_it_ea76fbbf",
+      "title": "Radio 24",
+      "subtitle": "It",
+      "location": "Italy",
+      "genre": "It",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 5,
+      "bitrate": 64,
+      "streamUrl": "http://shoutcast2.radio24.it:8000/stream.nsv"
     }
   ]
 }
