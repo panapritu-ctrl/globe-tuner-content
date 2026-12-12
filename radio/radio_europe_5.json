@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-11T13:45:04Z",
+  "updated": "2026-12-12T13:45:09Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -802,19 +802,6 @@
       "imageUrl": "https://www.facebook.com/favicon.ico",
       "streamUrl": "https://stream-55.zeno.fm/k11h6usv7hhvv?zs=4D70nU6MSvaGZpghIWT-tA&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
       "location": "Athens, Greece",
-      "genre": "Radio",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_amore_87_5_fm_d83fd7c8",
-      "title": "RADIO AMORE 87,5 FM",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.radioamore.gr/images/amore_logo.gif",
-      "streamUrl": "https://sh.onweb.gr:7072/;",
-      "location": "Greece",
       "genre": "Radio",
       "countryCode": "GR",
       "language": null,
@@ -4778,19 +4765,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_sfera_52fe7ea5",
-      "title": "Sfera Λαϊκά",
-      "subtitle": "Greek Folk",
-      "imageUrl": "https://static.app.sfera.gr/radios/62c421c7a8ef1d2c5dd0e5cf/laika-1657020871805.jpg",
-      "streamUrl": "https://politismedia-sec3.live24.gr/sfera1022laika",
-      "location": "Athens, Greece",
-      "genre": "Greek Folk",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_sferikos_c64db815",
       "title": "Sferikos Αλεξανδρούπολης",
       "subtitle": "Music, News",
@@ -6323,19 +6297,6 @@
       "genre": "Greek Music",
       "countryCode": "GR",
       "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_x_radio_cdb324b4",
-      "title": "X Radio",
-      "subtitle": "Pop",
-      "imageUrl": "",
-      "streamUrl": "http://cast.radiohost.ovh:8850/stream?",
-      "location": "Greece",
-      "genre": "Pop",
-      "countryCode": "GR",
-      "language": "greek",
       "clickCount": 0,
       "bitrate": 128
     },
@@ -29397,6 +29358,54 @@
       "clickCount": 6,
       "bitrate": 151,
       "streamUrl": "https://live.visir.is/hls-radio/fm957/playlist.m3u8"
+    },
+    {
+      "id": "105fm_gr_feff5a3f",
+      "title": "105FM",
+      "subtitle": "Antifa News",
+      "location": "Greece",
+      "genre": "Antifa News",
+      "countryCode": "GR",
+      "language": "english",
+      "clickCount": 18,
+      "bitrate": 320,
+      "streamUrl": "https://105fm.espiv.net/listen/105fm/stream.mp3"
+    },
+    {
+      "id": "92_8_gr_d2a72fba",
+      "title": "Δυτικά 92.8",
+      "subtitle": "Greek Folk",
+      "location": "Greece",
+      "genre": "Greek Folk",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 9,
+      "bitrate": 0,
+      "streamUrl": "https://cast5.asurahosting.com/proxy/sinidisi/stream"
+    },
+    {
+      "id": "oxygen_xmas_hu_e062403a",
+      "title": "Oxygen Xmas",
+      "subtitle": "Radio",
+      "location": "Hungary",
+      "genre": "Radio",
+      "countryCode": "HU",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 160,
+      "streamUrl": "http://oxygenmusic.hu:8000/xmas_320"
+    },
+    {
+      "id": "open_106_7_gr_5ec7419e",
+      "title": "ΕΡΤ Open 106.7",
+      "subtitle": "News",
+      "location": "Greece",
+      "genre": "News",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 7,
+      "bitrate": 128,
+      "streamUrl": "https://netradio.live24.gr/erasport"
     }
   ]
 }

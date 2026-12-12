@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-11T13:45:34Z",
+  "updated": "2026-12-12T13:45:10Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -18741,19 +18741,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_fm_96483438",
-      "title": "Закарпаття FM",
-      "subtitle": "Adult Contemporary",
-      "imageUrl": "http://zakarpattyafm.com.ua/wp-content/themes/zakfm/ico.png",
-      "streamUrl": "http://195.234.148.51:8000/;",
-      "location": "Ukraine",
-      "genre": "Adult Contemporary",
-      "countryCode": "UA",
-      "language": "ukrainian",
-      "clickCount": 2,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_station_8373f4cb",
       "title": "Звичайне україномовне радіо",
       "subtitle": "128 Kbit/S, Https",
@@ -25272,18 +25259,6 @@
       "streamUrl": "https://wr04-ice.stream.khz.se/wr04_mp3"
     },
     {
-      "id": "star_80_s_se_de5fd4d9",
-      "title": "Star 80's",
-      "subtitle": "80'S",
-      "location": "Sweden",
-      "genre": "80'S",
-      "countryCode": "SE",
-      "language": "swedish",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "http://wr02-ice.stream.khz.se/wr02_mp3"
-    },
-    {
       "id": "sk_rg_rdsradion_se_fa53b217",
       "title": "Skärgårdsradion",
       "subtitle": "Radio",
@@ -26520,16 +26495,76 @@
       "streamUrl": "http://79.111.14.76:8004/femalemetal"
     },
     {
-      "id": "elf_radio_moscow_mp3_ru_1e0a51d9",
-      "title": "ELF Radio Moscow (mp3)",
-      "subtitle": "Chilloout",
+      "id": "smooth_jazz_jazz_ru_e5238f2e",
+      "title": "Smooth Jazz (Радио JAZZ)",
+      "subtitle": "Radio",
       "location": "The Russian Federation",
-      "genre": "Chilloout",
+      "genre": "Radio",
       "countryCode": "RU",
-      "language": "english",
-      "clickCount": 5,
+      "language": null,
+      "clickCount": 11,
       "bitrate": 128,
-      "streamUrl": "https://mp3.elfradio.ru/play.mp3"
+      "streamUrl": "https://jfm1.hostingradio.ru:14536/sjstream.mp3"
+    },
+    {
+      "id": "1000_hits_spain_ua_a07dba67",
+      "title": "1000 HITS Spain",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "http://c2.auracast.net:8022/stream"
+    },
+    {
+      "id": "radio_dfm_ufa_91_5_fm_ru_9a3cd2bb",
+      "title": "Radio DFM Ufa 91.5 FM",
+      "subtitle": "Dance",
+      "location": "The Russian Federation",
+      "genre": "Dance",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 8,
+      "bitrate": 256,
+      "streamUrl": "http://92.50.177.134:8000/dfm_ufa"
+    },
+    {
+      "id": "anima_amoris_minimal_deep_techno_ru_dbc08017",
+      "title": "Anima Amoris Minimal Deep Techno",
+      "subtitle": "Minimal",
+      "location": "The Russian Federation",
+      "genre": "Minimal",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 8,
+      "bitrate": 0,
+      "streamUrl": "https://amoris.sknt.ru/minimal.mp3"
+    },
+    {
+      "id": "256kbps_ru_bf6ba54f",
+      "title": "Радио Орфей - Русская хоровая 256kbps",
+      "subtitle": "Choir",
+      "location": "The Russian Federation",
+      "genre": "Choir",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 8,
+      "bitrate": 256,
+      "streamUrl": "https://channels.fonotron.ru:8000/Chan_64_256.mp3"
+    },
+    {
+      "id": "sun_fm_ukraine_ua_468f07bc",
+      "title": "SUN FM Ukraine",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 8,
+      "bitrate": 64,
+      "streamUrl": "https://ec5.yesstreaming.net:2225/stream"
     }
   ]
 }
