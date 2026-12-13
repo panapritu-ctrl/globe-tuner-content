@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-12T13:45:10Z",
+  "updated": "2026-12-13T11:44:18Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -4137,19 +4137,6 @@
       "language": "italian",
       "clickCount": 2,
       "bitrate": 96
-    },
-    {
-      "id": "rb2_radioradio_4db8710a",
-      "title": "Radioradio",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://sr6.inmystream.it/proxy/rrshout?mp=/stream",
-      "location": "Lazio, Rome, Italy",
-      "genre": "Radio",
-      "countryCode": "IT",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 64
     },
     {
       "id": "rb2_radiorizzonti_inblu_3e56c12c",
@@ -27048,18 +27035,6 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_LATVIESU_HITI.mp3"
     },
     {
-      "id": "radio_tev_lv_lv_93acbde1",
-      "title": "Radio TEV LV",
-      "subtitle": "News",
-      "location": "Latvia",
-      "genre": "News",
-      "countryCode": "LV",
-      "language": "latvian",
-      "clickCount": 4,
-      "bitrate": 192,
-      "streamUrl": "https://streams.radiotev.lv:8443/lv"
-    },
-    {
       "id": "club_fm_macedonia_mk_2dc7930d",
       "title": "Club FM Macedonia",
       "subtitle": "Radio",
@@ -29062,6 +29037,18 @@
       "clickCount": 8,
       "bitrate": 192,
       "streamUrl": "https://lyd.nrk.no/nrk_radio_p1_trondelag_mp3_h"
+    },
+    {
+      "id": "radioradio_it_ae413533",
+      "title": "Radioradio",
+      "subtitle": "Radio",
+      "location": "Italy",
+      "genre": "Radio",
+      "countryCode": "IT",
+      "language": null,
+      "clickCount": 13,
+      "bitrate": 64,
+      "streamUrl": "https://sr6.inmystream.it/proxy/rrshout?mp=/stream"
     }
   ]
 }

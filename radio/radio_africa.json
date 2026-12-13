@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-12T13:45:10Z",
+  "updated": "2026-12-13T11:44:17Z",
   "region": "africa",
   "stations": [
     {
@@ -3169,15 +3169,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 32
-    },
-    {
-      "id": "rfi_haoussa_ng_85550c",
-      "title": "RFI Haoussa",
-      "subtitle": "Radio",
-      "location": "Nigeria",
-      "genre": "Radio",
-      "countryCode": "NG",
-      "streamUrl": "http://live02.rfi.fr/rfihaoussa-96k.mp3"
     },
     {
       "id": "radio_east_ng_7e6e7b",
@@ -8199,18 +8190,6 @@
       "clickCount": 3,
       "bitrate": 320,
       "streamUrl": "https://stream10.vestaradio.com/RADIO-PULSAR-KATIOLA"
-    },
-    {
-      "id": "livextra_fm_gh_776ee5a4",
-      "title": "LiveXtra Fm",
-      "subtitle": "Music",
-      "location": "Ghana",
-      "genre": "Music",
-      "countryCode": "GH",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 0,
-      "streamUrl": "https://node-29.zeno.fm/7586sp6mua0uv?rj-ttl=5&rj-tok=AAABdtK_vI8AwopbZYmWFHLrNw"
     },
     {
       "id": "sompa_101_1fm_tarkwa_gh_f9ad2577",
@@ -14153,18 +14132,6 @@
       "streamUrl": "https://stream-158.zeno.fm/5germze1b5zuv"
     },
     {
-      "id": "makie_max_radio_tz_fbfe3b6c",
-      "title": "Makie Max Radio",
-      "subtitle": "Entertainment",
-      "location": "United Republic Of Tanzania",
-      "genre": "Entertainment",
-      "countryCode": "TZ",
-      "language": "kiswahili",
-      "clickCount": 10,
-      "bitrate": 96,
-      "streamUrl": "https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1"
-    },
-    {
       "id": "tbk_radio_974_re_174f147b",
       "title": "TBK Radio 974",
       "subtitle": "974",
@@ -17943,6 +17910,54 @@
       "clickCount": 7,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/jlcgxhhwoymvv"
+    },
+    {
+      "id": "rfi_haoussa_ng_0e127693",
+      "title": "RFI Haoussa",
+      "subtitle": "Radio",
+      "location": "Nigeria",
+      "genre": "Radio",
+      "countryCode": "NG",
+      "language": null,
+      "clickCount": 29,
+      "bitrate": 96,
+      "streamUrl": "http://live02.rfi.fr/rfihaoussa-96k.mp3"
+    },
+    {
+      "id": "tiako_be_la_radio_mg_218c5f13",
+      "title": "Tiako be... La radio",
+      "subtitle": "Africa",
+      "location": "Madagascar",
+      "genre": "Africa",
+      "countryCode": "MG",
+      "language": "french",
+      "clickCount": 12,
+      "bitrate": 64,
+      "streamUrl": "https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac"
+    },
+    {
+      "id": "antenna_web_gaborone_bw_217cd0ec",
+      "title": "Antenna Web Gaborone",
+      "subtitle": "Africa",
+      "location": "Botswana",
+      "genre": "Africa",
+      "countryCode": "BW",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 320,
+      "streamUrl": "https://tinyurl.com/AntennaWebGaborone"
+    },
+    {
+      "id": "udpsradio_cd_de9754f5",
+      "title": "UDPSRADIO",
+      "subtitle": "Africa",
+      "location": "The Democratic Republic Of The Congo",
+      "genre": "Africa",
+      "countryCode": "CD",
+      "language": "french",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/5fm8q327e8zuv"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-12T13:45:10Z",
+  "updated": "2026-12-13T11:44:18Z",
   "region": "other",
   "stations": [
     {
@@ -5296,18 +5296,6 @@
       "streamUrl": "https://streaming.nrjaudio.fm/ou6pk3xp336f?origine=fluxradios&aw_0_1st.station=CHERIE-FRENCHY"
     },
     {
-      "id": "topradio_topschaamteloos_be_c7fe915b",
-      "title": "TOPradio TOPschaamteloos",
-      "subtitle": "Radio",
-      "location": "Belgium",
-      "genre": "Radio",
-      "countryCode": "BE",
-      "language": "dutch",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://27793.live.streamtheworld.com/TOPSCHAAMTELOZE.mp3"
-    },
-    {
       "id": "radio_dance_o_matic_es_f4f28aab",
       "title": "Radio Dance o Matic",
       "subtitle": "80'S",
@@ -8102,18 +8090,6 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "https://stream.dulcet.cloud/lullaby"
-    },
-    {
-      "id": "halloween_radio_kids_us_d7615d70",
-      "title": "Halloween Radio Kids",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 64,
-      "streamUrl": "https://radio1.streamserver.link:8030/hrk-aac"
     },
     {
       "id": "midnite_radio_the_original_us_35933189",
@@ -29870,6 +29846,18 @@
       "clickCount": 8,
       "bitrate": 160,
       "streamUrl": "https://radio.l-works.net/listen"
+    },
+    {
+      "id": "radio_beo_ch_fc99614a",
+      "title": "Radio BeO",
+      "subtitle": "Radio",
+      "location": "Switzerland",
+      "genre": "Radio",
+      "countryCode": "CH",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "http://stream11.radiobeo.ch:8000/radiobeo.mp3"
     }
   ]
 }
