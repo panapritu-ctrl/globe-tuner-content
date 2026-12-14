@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-13T11:44:18Z",
+  "updated": "2026-12-14T12:30:01Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -1380,19 +1380,6 @@
       "streamUrl": "https://icy.unitedradio.it/rmcweb020",
       "location": "Italy",
       "genre": "Deep House",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_monte_kanate_8d9234a3",
-      "title": "Radio Monte Kanate",
-      "subtitle": "Pop",
-      "imageUrl": "http://www.radiomontekanate.it/favicon.ico",
-      "streamUrl": "http://84.33.83.98:8000/stream1",
-      "location": "Italy",
-      "genre": "Pop",
       "countryCode": "IT",
       "language": "italian",
       "clickCount": 0,
@@ -27671,18 +27658,6 @@
       "streamUrl": "https://visual.shoutca.st/stream/naffinradio"
     },
     {
-      "id": "radio_vilnius_lt_c4ac5207",
-      "title": "Radio Vilnius",
-      "subtitle": "Electronic",
-      "location": "Lithuania",
-      "genre": "Electronic",
-      "countryCode": "LT",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "https://transliacija.audiomastering.lt/radiovilnius-mp3"
-    },
-    {
       "id": "dance_station_radio_lv_c39da81f",
       "title": "Dance Station Radio",
       "subtitle": "Drum Bass",
@@ -27933,18 +27908,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://radio2.dixi.md/listen/a_la_paris/stream.aac"
-    },
-    {
-      "id": "fm_italia_it_52ece4e9",
-      "title": "FM Italia",
-      "subtitle": "Adult Contemporary",
-      "location": "Italy",
-      "genre": "Adult Contemporary",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 5,
-      "bitrate": 0,
-      "streamUrl": "http://onair7.xdevel.com:8700/;stream.nsv"
     },
     {
       "id": "double_d_radio_it_fe1fbd66",
@@ -29049,6 +29012,54 @@
       "clickCount": 13,
       "bitrate": 64,
       "streamUrl": "https://sr6.inmystream.it/proxy/rrshout?mp=/stream"
+    },
+    {
+      "id": "superhits_lv_d74fad94",
+      "title": "SuperHits",
+      "subtitle": "Radio",
+      "location": "Latvia",
+      "genre": "Radio",
+      "countryCode": "LV",
+      "language": null,
+      "clickCount": 15,
+      "bitrate": 96,
+      "streamUrl": "https://stream.ehrhiti.lv:8000/Stream_21.aac"
+    },
+    {
+      "id": "radio_parsifal_it_e73add8a",
+      "title": "Radio Parsifal",
+      "subtitle": "Radio",
+      "location": "Italy",
+      "genre": "Radio",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://stream5.xdevel.com/audio0s976542-1302/stream/icecast.audio"
+    },
+    {
+      "id": "radio_ciccio_riccio_it_d00ba74b",
+      "title": "Radio Ciccio Riccio",
+      "subtitle": "Varied",
+      "location": "Italy",
+      "genre": "Varied",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://stream5.xdevel.com/audio0s975942-758/stream/icecast.audio"
+    },
+    {
+      "id": "nrk_jazz_no_0aed0057",
+      "title": "NRK Jazz",
+      "subtitle": "No",
+      "location": "Norway",
+      "genre": "No",
+      "countryCode": "NO",
+      "language": "norwegian",
+      "clickCount": 14,
+      "bitrate": 192,
+      "streamUrl": "https://lyd.nrk.no/nrk_radio_jazz_mp3_h"
     }
   ]
 }

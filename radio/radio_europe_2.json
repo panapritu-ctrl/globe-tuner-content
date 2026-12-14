@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-13T11:43:44Z",
+  "updated": "2026-12-14T12:30:01Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -35018,18 +35018,6 @@
       "streamUrl": "http://streamlive1.hearthis.at:8000/11642296.ogg"
     },
     {
-      "id": "dr_p3_aac_dk_c42bfd7b",
-      "title": "DR P3 (AAC)",
-      "subtitle": "Pop",
-      "location": "Denmark",
-      "genre": "Pop",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 12,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p3/masterab.m3u8"
-    },
-    {
       "id": "antenne_schlager_weihnachten_de_239a2259",
       "title": "Antenne Schlager Weihnachten",
       "subtitle": "Radio",
@@ -35088,18 +35076,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://audio.mabu-beatz-radio.com:8003/techno"
-    },
-    {
-      "id": "dr_p4_fyn_aac_dk_50d1da47",
-      "title": "DR P4 Fyn (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 5,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8"
     },
     {
       "id": "arabella_kuschelpop_de_704a03e3",
@@ -36660,6 +36636,30 @@
       "clickCount": 7,
       "bitrate": 95,
       "streamUrl": "https://live-bauerdk.sharp-stream.com/RP32_premium_96.aac"
+    },
+    {
+      "id": "dr_p3_aac_dk_c42bfd7b",
+      "title": "DR P3 (AAC)",
+      "subtitle": "Pop",
+      "location": "Denmark",
+      "genre": "Pop",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 40,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p3/masterab.m3u8"
+    },
+    {
+      "id": "eurodance_laut_fm_de_d8f4bcaa",
+      "title": "Eurodance /laut.fm/",
+      "subtitle": "90'S",
+      "location": "Germany",
+      "genre": "90'S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 18,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/eurodance"
     }
   ]
 }

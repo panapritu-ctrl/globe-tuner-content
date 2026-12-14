@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-13T11:44:17Z",
+  "updated": "2026-12-14T12:30:01Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -5095,15 +5095,6 @@
       "genre": "News",
       "countryCode": "TH",
       "streamUrl": "https://cdn-th2.livestreaming.in.th/shoutcast/8610"
-    },
-    {
-      "id": "bkk_fm_th",
-      "title": "BKK.FM",
-      "subtitle": "Alternative / Alternative Rock",
-      "location": "Bangkok, Thailand",
-      "genre": "Electronic",
-      "countryCode": "TH",
-      "streamUrl": "https://rsas.bkk.fm/radio"
     },
     {
       "id": "rb2_bluewave_97_cr_8e3840ba",
@@ -10219,19 +10210,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_station_fa102bd1",
-      "title": "台中城市廣播",
-      "subtitle": "Information, Music",
-      "imageUrl": "",
-      "streamUrl": "http://fm901.cityfm.tw:8080/901.mp3",
-      "location": "Taiwan, Republic Of China",
-      "genre": "Information",
-      "countryCode": "TW",
-      "language": "chinese",
-      "clickCount": 2,
-      "bitrate": 128
-    },
-    {
       "id": "rb_station_4527d225",
       "title": "台中廣播",
       "subtitle": "Public Radio",
@@ -15174,18 +15152,6 @@
       "streamUrl": "http://61.220.75.207:8106/"
     },
     {
-      "id": "bombo_radyo_tuguegarao_ph_1bdd3451",
-      "title": "Bombo Radyo Tuguegarao",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zenolive.com/w8pcsam29heuv"
-    },
-    {
       "id": "radio_pakistan_peshawar_pk_a745be7f",
       "title": "Radio Pakistan Peshawar",
       "subtitle": "Radio",
@@ -17622,18 +17588,6 @@
       "streamUrl": "https://sslyayin.netyayin.net:10907/stream.nsv"
     },
     {
-      "id": "kent_fm_tr_aace675c",
-      "title": "Kent FM",
-      "subtitle": "Radio",
-      "location": "Türkiye",
-      "genre": "Radio",
-      "countryCode": "TR",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 0,
-      "streamUrl": "https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8"
-    },
-    {
       "id": "temp_fm_uz_dcdf27e8",
       "title": "Temp FM",
       "subtitle": "Rest-Asia",
@@ -18306,18 +18260,6 @@
       "streamUrl": "https://alevifm.80.yayin.com.tr/"
     },
     {
-      "id": "nbt_north_digital_tv_channel_11_th_276013b8",
-      "title": "NBT North: digital TV channel 11",
-      "subtitle": "Radio",
-      "location": "Thailand",
-      "genre": "Radio",
-      "countryCode": "TH",
-      "language": "thai",
-      "clickCount": 5,
-      "bitrate": 3128,
-      "streamUrl": "https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8?null"
-    },
-    {
       "id": "radyo_bozcaada_tr_17b03e6e",
       "title": "Radyo Bozcaada",
       "subtitle": "Greek Pop",
@@ -18436,6 +18378,18 @@
       "clickCount": 10,
       "bitrate": 160,
       "streamUrl": "https://stream.zenolive.com/gzvmgtp78heuv"
+    },
+    {
+      "id": "i_stanbul_fm_alaturka_tr_d7bf3955",
+      "title": "İstanbul FM Alaturka",
+      "subtitle": "Radio",
+      "location": "Türkiye",
+      "genre": "Radio",
+      "countryCode": "TR",
+      "language": "tr",
+      "clickCount": 15,
+      "bitrate": 64,
+      "streamUrl": "https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-13T11:44:17Z",
+  "updated": "2026-12-14T12:30:01Z",
   "region": "americas",
   "part": 1,
   "of": 5,
@@ -2890,19 +2890,6 @@
       "subtitle": "Radio",
       "imageUrl": "https://admin.auto-messenger.ru/storage/city_radio/10805/24202/conversions/1tdgE472eyZ9nNCj6jjfvTGWhxMHI6-metabmFjaW9uYWwtc2FuLWp1YW4ucG5n--lg.webp",
       "streamUrl": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad23",
-      "location": "Argentina",
-      "genre": "Radio",
-      "countryCode": "AR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 39
-    },
-    {
-      "id": "rb2_lra_26_radio_nacional_resistencia_f262a00b",
-      "title": "LRA 26 Radio Nacional Resistencia",
-      "subtitle": "Radio",
-      "imageUrl": "https://admin.auto-messenger.ru/storage/city_radio/10647/24057/conversions/QNplJZ2IOYEhQcnIL3yBG3eXLNNLXR-metabmFjaW9uYWwtcmVzaXN0ZW5jaWEuanBn--lg.webp",
-      "streamUrl": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad26",
       "location": "Argentina",
       "genre": "Radio",
       "countryCode": "AR",
@@ -16365,19 +16352,6 @@
       "bitrate": 64
     },
     {
-      "id": "rb2_r_dio_rede_aleluia_99_5_fm_efc9a2ad",
-      "title": "Rádio Rede Aleluia 99.5 FM",
-      "subtitle": "Christian-Gospel, Faith",
-      "imageUrl": "https://redealeluia.com.br/wp-content/uploads/2025/10/cropped-Rede-Aleluia-Roxo-V-300x177.png",
-      "streamUrl": "https://azrmcsoftbroadcast.com.br/listen/rd99fm/rd99fm.aac",
-      "location": "São Paulo, Brazil",
-      "genre": "Christian-Gospel",
-      "countryCode": "BR",
-      "language": "português  brasil",
-      "clickCount": 2,
-      "bitrate": 96
-    },
-    {
       "id": "rb2_r_dio_rede_sucesso_98_3_fm_1312343d",
       "title": "Rádio Rede Sucesso 98.3 FM",
       "subtitle": "Radio",
@@ -18444,19 +18418,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_web_iju_iju_e9e32558",
-      "title": "Web Ijuí (Ijuí)",
-      "subtitle": "Radio",
-      "imageUrl": "https://pa-str.srvsite.com/arquivos/3696/favicon.ico",
-      "streamUrl": "http://stm22.srvaudio.com.br:10282/;",
-      "location": "Rio Grande do Sul, Brazil",
-      "genre": "Radio",
-      "countryCode": "BR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 64
-    },
-    {
       "id": "rb2_web_r_dio_arauto_da_imaculada_355e20ee",
       "title": "Web Rádio Arauto da Imaculada",
       "subtitle": "Católica",
@@ -18816,15 +18777,6 @@
       "language": "english",
       "clickCount": 2,
       "bitrate": 128
-    },
-    {
-      "id": "krem_radio_bz",
-      "title": "Krem Radio",
-      "subtitle": "Music / Talk",
-      "location": "Belize",
-      "genre": "Talk",
-      "countryCode": "BZ",
-      "streamUrl": "http://159.65.32.199:8016/;"
     },
     {
       "id": "100_greatest_heavy_metal_ca_d0df2a",
@@ -28011,18 +27963,6 @@
       "streamUrl": "https://app.micast.com.br/radio/brasil-2000-fm"
     },
     {
-      "id": "chom_97_7_montr_al_ca_3de6b46c",
-      "title": "CHOM 97.7 Montréal",
-      "subtitle": "Radio",
-      "location": "Canada",
-      "genre": "Radio",
-      "countryCode": "CA",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 0,
-      "streamUrl": "https://rogers-hls.leanstream.co/rogers/chomfm.stream/playlist.m3u8"
-    },
-    {
       "id": "radioq_ar_830cded0",
       "title": "RadioQ",
       "subtitle": "Musica",
@@ -28129,18 +28069,6 @@
       "clickCount": 13,
       "bitrate": 64,
       "streamUrl": "https://12.stmip.net:9624/stream?1770041914523"
-    },
-    {
-      "id": "ternura_fm_br_53d039dd",
-      "title": "Ternura FM",
-      "subtitle": "Local News",
-      "location": "Brazil",
-      "genre": "Local News",
-      "countryCode": "BR",
-      "language": null,
-      "clickCount": 13,
-      "bitrate": 48,
-      "streamUrl": "https://f100.fabricahost.com.br/ternurafm?f=1796214052N01M8VB6NHKZ2HXFRGKB1GA5JN8&tid=01M8VB6NHK2DWAP2NZ1NR38JSK"
     },
     {
       "id": "vybz_syndicate_radio_reggae_vybz_ca_07eb6ad1",
@@ -29761,6 +29689,18 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://s31.myradiostream.com/:7384/listen.mp3"
+    },
+    {
+      "id": "love_songs_web_radio_br_0d58ff56",
+      "title": "Love Songs Web Radio",
+      "subtitle": "Br",
+      "location": "Brazil",
+      "genre": "Br",
+      "countryCode": "BR",
+      "language": "portuguese",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/0c1eg1traeruv"
     }
   ]
 }

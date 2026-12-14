@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-13T11:44:17Z",
+  "updated": "2026-12-14T12:30:01Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -25139,18 +25139,6 @@
       "streamUrl": "https://stream5.radiogoose.ru/listen/bigroom/play"
     },
     {
-      "id": "ax_radio_ua_a3b5832c",
-      "title": "Ax Radio!",
-      "subtitle": "Dance",
-      "location": "Ukraine",
-      "genre": "Dance",
-      "countryCode": "UA",
-      "language": "english",
-      "clickCount": 9,
-      "bitrate": 0,
-      "streamUrl": "https://m.axradio.net/stream.mp3"
-    },
-    {
       "id": "station_ru_6aecc3f7",
       "title": "Радио Мелодия",
       "subtitle": "Old Time Radio",
@@ -25221,18 +25209,6 @@
       "clickCount": 9,
       "bitrate": 192,
       "streamUrl": "https://stream.raafm.com/listen/raafm_sinhala_pilot/radio.mp3"
-    },
-    {
-      "id": "rix_fm_fresh_se_b8e464c9",
-      "title": "RIX FM Fresh",
-      "subtitle": "Pop Music",
-      "location": "Sweden",
-      "genre": "Pop Music",
-      "countryCode": "SE",
-      "language": "swedish",
-      "clickCount": 8,
-      "bitrate": 128,
-      "streamUrl": "https://wr04-ice.stream.khz.se/wr04_mp3"
     },
     {
       "id": "sk_rg_rdsradion_se_fa53b217",
@@ -26553,6 +26529,78 @@
       "clickCount": 13,
       "bitrate": 128,
       "streamUrl": "https://mp3.elfradio.ru/play.mp3"
+    },
+    {
+      "id": "fm_ua_1135673c",
+      "title": "Закарпаття FM",
+      "subtitle": "Adult Contemporary",
+      "location": "Ukraine",
+      "genre": "Adult Contemporary",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 22,
+      "bitrate": 128,
+      "streamUrl": "http://195.234.148.51:8000/;"
+    },
+    {
+      "id": "ax_radio_ua_a3b5832c",
+      "title": "Ax Radio!",
+      "subtitle": "Dance",
+      "location": "Ukraine",
+      "genre": "Dance",
+      "countryCode": "UA",
+      "language": "english",
+      "clickCount": 17,
+      "bitrate": 0,
+      "streamUrl": "https://m.axradio.net/stream.mp3"
+    },
+    {
+      "id": "datamosh_ru_c148de67",
+      "title": "datamosh",
+      "subtitle": "Radio",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 15,
+      "bitrate": 192,
+      "streamUrl": "https://radio.datamosh.ru/listen/datamosh_radio/radio.mp3"
+    },
+    {
+      "id": "101_ru_mylene_farmer_ru_9b95316b",
+      "title": "101.ru Mylene Farmer",
+      "subtitle": "64Kbps",
+      "location": "The Russian Federation",
+      "genre": "64Kbps",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 15,
+      "bitrate": 64,
+      "streamUrl": "https://srv01.gpmradio.ru:8443/stream/pro/aac/64/166"
+    },
+    {
+      "id": "station_ru_5b5f3796",
+      "title": "Три Ангела",
+      "subtitle": "Christian",
+      "location": "The Russian Federation",
+      "genre": "Christian",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://radio.3angels.ru/live"
+    },
+    {
+      "id": "christmas_ru_bff683f6",
+      "title": "Радио Рекорд Christmas",
+      "subtitle": "Radio",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "http://radiorecord.hostingradio.ru/christmas96.aacp"
     }
   ]
 }
