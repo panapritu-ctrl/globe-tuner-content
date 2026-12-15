@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-14T12:29:27Z",
+  "updated": "2026-12-15T18:24:33Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -11922,19 +11922,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_victory_art_radio_97d73cba",
-      "title": "Victory Art Radio",
-      "subtitle": "Dance, Disco",
-      "imageUrl": "https://victoryofart.com/wp-content/uploads/2022/03/Logo-VA.png",
-      "streamUrl": "https://sonic.xservere.net/8150/stream",
-      "location": "Romania",
-      "genre": "Dance",
-      "countryCode": "RO",
-      "language": "romania",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "virgin_radio_romania_ro_961acc",
       "title": "Virgin Radio Romania",
       "subtitle": "Contemporary Hits",
@@ -13345,19 +13332,6 @@
       "language": "serbian",
       "clickCount": 2,
       "bitrate": 80
-    },
-    {
-      "id": "rb2_radio_021_100_doma_e_4fd158f6",
-      "title": "Radio 021 100% domaće",
-      "subtitle": "Radio",
-      "imageUrl": "https://radio021.rs/wp-content/uploads/2021/07/logo.png",
-      "streamUrl": "https://centova.dukahosting.com/proxy/021domaca/stream",
-      "location": "Vojvodina, Serbia",
-      "genre": "Radio",
-      "countryCode": "RS",
-      "language": "serbian",
-      "clickCount": 1,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_021_disco_funk_2330f476",
@@ -19731,18 +19705,6 @@
       "language": "russian",
       "clickCount": 0,
       "bitrate": 320
-    },
-    {
-      "id": "jedynka_pl_pl_8c4f00fa",
-      "title": "JEDYNKA.PL",
-      "subtitle": "Radio",
-      "location": "Poland",
-      "genre": "Radio",
-      "countryCode": "PL",
-      "language": "polish",
-      "clickCount": 7,
-      "bitrate": 194,
-      "streamUrl": "https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8"
     },
     {
       "id": "m80_r_dio_pt_2fbba908",
@@ -26655,6 +26617,42 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "https://stream.blokradio.com/hls/blok_radio/live.m3u8"
+    },
+    {
+      "id": "radio_ai_teleorman_ro_830e7ab1",
+      "title": "Radio AI Teleorman",
+      "subtitle": "Chill",
+      "location": "Romania",
+      "genre": "Chill",
+      "countryCode": "RO",
+      "language": "bulgarian",
+      "clickCount": 52,
+      "bitrate": 128,
+      "streamUrl": "https://radio.s366.online/api/radio/stream.mp3"
+    },
+    {
+      "id": "valoare_radio_manele_vechi_ro_f8ae0ed3",
+      "title": "Valoare Radio -Manele Vechi",
+      "subtitle": "Manele",
+      "location": "Romania",
+      "genre": "Manele",
+      "countryCode": "RO",
+      "language": "romania",
+      "clickCount": 31,
+      "bitrate": 128,
+      "streamUrl": "https://ssl.omegahost.ro/8000/stream"
+    },
+    {
+      "id": "capital_fm_manele_ro_655cd11f",
+      "title": "Capital FM - Manele",
+      "subtitle": "Manele",
+      "location": "Romania",
+      "genre": "Manele",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 24,
+      "bitrate": 128,
+      "streamUrl": "http://manele.capitalfm.ro:8020/;"
     }
   ]
 }

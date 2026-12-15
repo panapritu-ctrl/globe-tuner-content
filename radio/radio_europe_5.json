@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-14T12:30:01Z",
+  "updated": "2026-12-15T18:24:33Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -6711,19 +6711,6 @@
       "language": "greek",
       "clickCount": 1,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_station_6c5e575b",
-      "title": "Άμφισσα",
-      "subtitle": "Folk, Greek",
-      "imageUrl": "https://radioamfissa.gr/wp-content/uploads/2017/12/cropped-favicon-90x90.png",
-      "streamUrl": "http://stream3.468.gr:8104/;listen.pls",
-      "location": "Amfissa, Greece",
-      "genre": "Folk",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 0,
-      "bitrate": 192
     },
     {
       "id": "rb2_92_f2bb2b60",
@@ -26815,18 +26802,6 @@
       "streamUrl": "https://streamingv2.shoutcast.com/radio-zeta_48.aac"
     },
     {
-      "id": "rocker_r_di_hu_106bcd97",
-      "title": "Rocker Rádió",
-      "subtitle": "Classic Rock",
-      "location": "Hungary",
-      "genre": "Classic Rock",
-      "countryCode": "HU",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 256,
-      "streamUrl": "http://rockerradio.online/live.mp3"
-    },
-    {
       "id": "easy_italy_it_a58f4a10",
       "title": "EASY&ITALY",
       "subtitle": "Radio",
@@ -28843,18 +28818,6 @@
       "streamUrl": "https://radio.streamings.gr/proxy/thnxradio?mp=/stream?ver=262765"
     },
     {
-      "id": "radiozora_hu_f1bf3865",
-      "title": "RadiOzora",
-      "subtitle": "Darkpsy",
-      "location": "Hungary",
-      "genre": "Darkpsy",
-      "countryCode": "HU",
-      "language": "english",
-      "clickCount": 21,
-      "bitrate": 192,
-      "streamUrl": "http://trance.out.airtime.pro:8000/trance_a"
-    },
-    {
       "id": "hrt_radio_rijeka_hr_8382b48b",
       "title": "HRT Radio Rijeka",
       "subtitle": "Hrt",
@@ -29429,6 +29392,30 @@
       "clickCount": 14,
       "bitrate": 131,
       "streamUrl": "https://icecast.visir.is/orb80s.aac"
+    },
+    {
+      "id": "radiozora_hu_f1bf3865",
+      "title": "RadiOzora",
+      "subtitle": "Darkpsy",
+      "location": "Hungary",
+      "genre": "Darkpsy",
+      "countryCode": "HU",
+      "language": "english",
+      "clickCount": 23,
+      "bitrate": 192,
+      "streamUrl": "http://trance.out.airtime.pro:8000/trance_a"
+    },
+    {
+      "id": "pesti_kabar_hu_5593cf8e",
+      "title": "Pesti Kabaré",
+      "subtitle": "Comedy",
+      "location": "Hungary",
+      "genre": "Comedy",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 23,
+      "bitrate": 48,
+      "streamUrl": "http://79.139.60.24:8000/pestikabare1"
     }
   ]
 }

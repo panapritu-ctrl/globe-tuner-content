@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-14T12:30:01Z",
+  "updated": "2026-12-15T18:24:33Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -5744,19 +5744,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_zerouno_tv_music_taormina_6c535b4c",
-      "title": "Zerouno TV Music Taormina",
-      "subtitle": "Hits, Pop",
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNCTajqeW_mdqKWy-WFMDdKPau2AqEHWFrrKX4ZXzLgg&s=10",
-      "streamUrl": "https://ns3159873.ip-51-91-131.eu:2000/stream/ZerounoTVMusicTaormina",
-      "location": "Italy",
-      "genre": "Hits",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_antenna_web_assisi_eddaaf11",
       "title": "_Antenna Web Assisi",
       "subtitle": "Assisi, Firenze",
@@ -6917,28 +6904,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_ehr_5e61272f",
-      "title": "EHR+",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.ehr.fm/content/channels/fc039806-e0c3-49bc-82d8-4f421f45be63.png?w=205&h=205&fm=webp&s=3b8d5106ea026855e5700c9c260f45b4",
-      "streamUrl": "https://stream.ehrhiti.lv:8000/khr.aac",
-      "location": "Latvia",
-      "genre": "Radio",
-      "countryCode": "LV",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 96
-    },
-    {
-      "id": "european_hit_radio_dance_lv",
-      "title": "European Hit Radio - Dance",
-      "subtitle": "Dance / Ehr",
-      "location": "Latvia",
-      "genre": "Electronic",
-      "countryCode": "LV",
-      "streamUrl": "http://stream.europeanhitradio.com:8000/Stream_24.aac"
-    },
-    {
       "id": "rb2_european_hit_radio_darbam_dc64dd4a",
       "title": "European Hit Radio - Darbam",
       "subtitle": "Darbam, Ehr",
@@ -7011,19 +6976,6 @@
       "language": "latvian",
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_latvie_u_hiti_2c5424a0",
-      "title": "Latviešu hiti",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.ehr.fm/content/channels/e253bd86-c97a-4117-a7d8-4dd65fe00a2c.png?w=205&h=205&fm=webp&s=ce07c22c9642da2d67534f85b1c14180",
-      "streamUrl": "https://stream.ehrhiti.lv:8000/Stream_22.aac",
-      "location": "Latvia",
-      "genre": "Radio",
-      "countryCode": "LV",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 96
     },
     {
       "id": "rb2_latvijas_krist_gais_radio_70ddadaf",
@@ -8940,19 +8892,6 @@
       "streamUrl": "https://radiostar.pro/stream/starplus.php",
       "location": "Republic Of North Macedonia",
       "genre": "Macedonian Pop",
-      "countryCode": "MK",
-      "language": "macedonian",
-      "clickCount": 0,
-      "bitrate": 384
-    },
-    {
-      "id": "rb2_star_radio_world_hits_skopje_macedonia_34f253c7",
-      "title": "Star Radio (World Hits) Skopje, Macedonia",
-      "subtitle": "Pop, World Hits",
-      "imageUrl": "",
-      "streamUrl": "https://radiostar.pro/stream/worldretro.php",
-      "location": "Republic Of North Macedonia",
-      "genre": "Pop",
       "countryCode": "MK",
       "language": "macedonian",
       "clickCount": 0,
@@ -22954,18 +22893,6 @@
       "streamUrl": "https://21633.live.streamtheworld.com/DAB01_AAC.aac"
     },
     {
-      "id": "kink_90_s_nl_f0872178",
-      "title": "Kink 90's",
-      "subtitle": "90S",
-      "location": "The Netherlands",
-      "genre": "90S",
-      "countryCode": "NL",
-      "language": "dutch",
-      "clickCount": 9,
-      "bitrate": 192,
-      "streamUrl": "https://22533.live.streamtheworld.com/KINK_90S_SC"
-    },
-    {
       "id": "kiss_fm_chi_in_u_md_6ee8f245",
       "title": "Kiss FM Chișinău",
       "subtitle": "Hits",
@@ -29060,6 +28987,42 @@
       "clickCount": 14,
       "bitrate": 192,
       "streamUrl": "https://lyd.nrk.no/nrk_radio_jazz_mp3_h"
+    },
+    {
+      "id": "kink_90_s_nl_2d58a8ad",
+      "title": "Kink 90's",
+      "subtitle": "90S",
+      "location": "The Netherlands",
+      "genre": "90S",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 29,
+      "bitrate": 192,
+      "streamUrl": "https://22663.live.streamtheworld.com/KINK_90S_SC"
+    },
+    {
+      "id": "accademia_09_it_17a7e8bb",
+      "title": "Accademia 09",
+      "subtitle": "It",
+      "location": "Italy",
+      "genre": "It",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 23,
+      "bitrate": 64,
+      "streamUrl": "https://nr14.newradio.it:8920/stream"
+    },
+    {
+      "id": "radio_elmag_pop_rock_ex_yu_me_64f6471e",
+      "title": "Radio Elmag Pop Rock EX YU",
+      "subtitle": "Pop-Rock",
+      "location": "Montenegro",
+      "genre": "Pop-Rock",
+      "countryCode": "ME",
+      "language": "montenegro",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://radio.elmag.me/poprock.mp3"
     }
   ]
 }
