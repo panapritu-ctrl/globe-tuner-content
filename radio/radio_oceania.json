@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:03Z",
+  "updated": "2026-12-16T11:08:50Z",
   "region": "oceania",
   "stations": [
     {
@@ -3216,19 +3216,6 @@
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_christi_6c131a94",
-      "title": "Australian Digital Radio Network - Christian (MP3)",
-      "subtitle": "Christian",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER126",
-      "location": "Sydney NSW, Australia",
-      "genre": "Christian",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -16272,6 +16259,18 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "http://wz0liw.scahw.com.au/live/lo-fi.stream/playlist.m3u8"
+    },
+    {
+      "id": "listnr_christmas_classics_au_d627d934",
+      "title": "LISTNR - Christmas Classics",
+      "subtitle": "Radio",
+      "location": "Australia",
+      "genre": "Radio",
+      "countryCode": "AU",
+      "language": null,
+      "clickCount": 19,
+      "bitrate": 64,
+      "streamUrl": "https://sa47.scastream.com.au/live/xmasclassics.stream/playlist.m3u8"
     }
   ]
 }

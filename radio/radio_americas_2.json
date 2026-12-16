@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:49Z",
   "region": "americas",
   "part": 2,
   "of": 5,
@@ -21207,19 +21207,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_radio_fm103_rd_b4a234b9",
-      "title": "Radio fm103 (RD)",
-      "subtitle": "Tropical",
-      "imageUrl": "https://www.fm103.com.do/wp-content/themes/fm103/images/favicon.ico",
-      "streamUrl": "https://radio.radiord.net/8008/;stream.mp3",
-      "location": "San Pedro de Macorís, The Dominican Republic",
-      "genre": "Tropical",
-      "countryCode": "DO",
-      "language": "spanish",
-      "clickCount": 1,
-      "bitrate": 36
-    },
-    {
       "id": "rb2_ritmo_96_9f243ab0",
       "title": "Ritmo 96",
       "subtitle": "Radio",
@@ -27210,18 +27197,6 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIDA_GOSPEL_S01AAC.aac?dist=CRV-Web"
     },
     {
-      "id": "radio_guachi_cr_1395be81",
-      "title": "Radio Guachi",
-      "subtitle": "Radio",
-      "location": "Costa Rica",
-      "genre": "Radio",
-      "countryCode": "CR",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zeno.fm/jaovug37fhztv"
-    },
-    {
       "id": "dadena_radial_vida_890_am_bogot_co_83f0aead",
       "title": "dadena radial vida 890 am bogotá",
       "subtitle": "Cristiana",
@@ -28398,30 +28373,6 @@
       "streamUrl": "https://quincy.torontocast.com:4000/stream"
     },
     {
-      "id": "jammin_vibez_reggae_classics_mix_ca_54c6b100",
-      "title": "Jammin Vibez: Reggae Classics Mix",
-      "subtitle": "Gospel",
-      "location": "Canada",
-      "genre": "Gospel",
-      "countryCode": "CA",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 52,
-      "streamUrl": "https://radio.jamminvibezonline.ca/hls/reggae/live.m3u8"
-    },
-    {
-      "id": "duna_cl_68648ea7",
-      "title": "Duna",
-      "subtitle": "Business News",
-      "location": "Chile",
-      "genre": "Business News",
-      "countryCode": "CL",
-      "language": "español chile",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://hls-audio-cl-1-isp.dps.live/duna/gotardis/audio/now/livestream1.m3u8"
-    },
-    {
       "id": "station_ca_fa1dee1a",
       "title": "Гумор від ШІ",
       "subtitle": "Ai",
@@ -29560,6 +29511,30 @@
       "clickCount": 21,
       "bitrate": 256,
       "streamUrl": "https://tunein.radiomaniacos.cl/distorsion.mp3"
+    },
+    {
+      "id": "radio_disney_ecuador_93_7_fm_guayaquil_salinas_ec_cec33d59",
+      "title": "Radio Disney Ecuador 93.7 FM Guayaquil - Salinas",
+      "subtitle": "Disney",
+      "location": "Ecuador",
+      "genre": "Disney",
+      "countryCode": "EC",
+      "language": "español - latinoamerica",
+      "clickCount": 103,
+      "bitrate": 64,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ECU_GYAAC.aac"
+    },
+    {
+      "id": "latam_radio_online_cu_e32ad832",
+      "title": "LATAM Radio Online",
+      "subtitle": "Archive",
+      "location": "Cuba",
+      "genre": "Archive",
+      "countryCode": "CU",
+      "language": "italian",
+      "clickCount": 22,
+      "bitrate": 96,
+      "streamUrl": "https://latamradioonline.duckdns.org/listen/latam_radio_online/radio.mp3"
     }
   ]
 }

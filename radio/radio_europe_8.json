@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:50Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -3993,19 +3993,6 @@
       "bitrate": 96
     },
     {
-      "id": "rb2_radio_myata_gold_hits_2ee40b3e",
-      "title": "Radio Myata - Gold Hits",
-      "subtitle": "Radio",
-      "imageUrl": "https://radiomyata.ru/static/media/logo.56878591.png",
-      "streamUrl": "https://radio.dline-media.com/gold",
-      "location": "The Russian Federation",
-      "genre": "Radio",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_radio_myata_xtra_1b1dfca5",
       "title": "Radio Myata XTRA",
       "subtitle": "Russian Programming",
@@ -5999,19 +5986,6 @@
       "language": "english/russian",
       "clickCount": 1,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_dewoq_lo_fi_radio_1a95ddb0",
-      "title": "dewoq Lo-Fi Radio",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://radio.dewoq.ru/listen/dewoq_lo-fi_radio/radio.mp3",
-      "location": "Tatarstan, The Russian Federation",
-      "genre": "Radio",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 128
     },
     {
       "id": "rb2_love_radio_42d6ce8b",
@@ -9233,19 +9207,6 @@
       "language": "russian",
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_station_5473c906",
-      "title": "Неизвестный гений",
-      "subtitle": "Поп-Музыка",
-      "imageUrl": "https://top-radio.ru/assets/image/radio/180/radio-neizvestnii-genii.png",
-      "streamUrl": "https://radioice.neizvestniy-geniy.ru/live256",
-      "location": "The Russian Federation",
-      "genre": "Поп-Музыка",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_station_607f6a32",
@@ -24978,18 +24939,6 @@
       "streamUrl": "https://hls-01-radiorecord.hostingradio.ru/record-discofunk/112/playlist.m3u8"
     },
     {
-      "id": "fm_ua_32531a15",
-      "title": "Жидачів FM",
-      "subtitle": "Local Radio",
-      "location": "Ukraine",
-      "genre": "Local Radio",
-      "countryCode": "UA",
-      "language": "ukrainian",
-      "clickCount": 7,
-      "bitrate": 64,
-      "streamUrl": "https://complex.in.ua/zhudachiv"
-    },
-    {
       "id": "radio_record_future_bass_ru_0949543f",
       "title": "Radio Record Future Bass",
       "subtitle": "Edm",
@@ -26548,6 +26497,78 @@
       "clickCount": 19,
       "bitrate": 0,
       "streamUrl": "http://live.rockmaribor.si/RockMB"
+    },
+    {
+      "id": "radio_24_ua_84806bd9",
+      "title": "Radio 24",
+      "subtitle": "Music",
+      "location": "Ukraine",
+      "genre": "Music",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 39,
+      "bitrate": 128,
+      "streamUrl": "http://icecast.luxnet.ua/radio24"
+    },
+    {
+      "id": "polushon_se_6fb6b178",
+      "title": "Polushon",
+      "subtitle": "Experimental",
+      "location": "Sweden",
+      "genre": "Experimental",
+      "countryCode": "SE",
+      "language": null,
+      "clickCount": 36,
+      "bitrate": 128,
+      "streamUrl": "https://whsh4u-clients.com:18323/proxy/ndhfnbqx?mp=/stream"
+    },
+    {
+      "id": "sveiges_radio_p4_malm_hus_se_057feac7",
+      "title": "Sveiges Radio - P4 Malmöhus",
+      "subtitle": "Radio",
+      "location": "Sweden",
+      "genre": "Radio",
+      "countryCode": "SE",
+      "language": null,
+      "clickCount": 33,
+      "bitrate": 88,
+      "streamUrl": "https://sverigesradio.se/topsy/direkt/207-hi.mp3"
+    },
+    {
+      "id": "prodj_ua_97ba899e",
+      "title": "PRODj",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 21,
+      "bitrate": 320,
+      "streamUrl": "http://live.prodjradio.net:8000/?type=http&nocache=1489587513"
+    },
+    {
+      "id": "mi_dzynarodowe_radio_bia_oru_ru_bb344186",
+      "title": "Międzynarodowe Radio Białoruś",
+      "subtitle": "Eastern-Europe",
+      "location": "The Russian Federation",
+      "genre": "Eastern-Europe",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 20,
+      "bitrate": 256,
+      "streamUrl": "https://media2.datacenter.by/stream/belaruspl/stream"
+    },
+    {
+      "id": "station_ua_65be557b",
+      "title": "????? ????? (???????)",
+      "subtitle": "Accessibility",
+      "location": "Ukraine",
+      "genre": "Accessibility",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "https://radio.homer.in.ua/listen/rh/radio128.aac"
     }
   ]
 }

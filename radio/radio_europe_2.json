@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:50Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -35114,18 +35114,6 @@
       "streamUrl": "https://stream.starfm.de/hardrock/mp3-192/iradio"
     },
     {
-      "id": "modul303_mp3_160k_de_b2d9933c",
-      "title": "Modul303 [MP3 160k]",
-      "subtitle": "Ambient",
-      "location": "Germany",
-      "genre": "Ambient",
-      "countryCode": "DE",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "http://libretime.modul303.com:8000/normal"
-    },
-    {
       "id": "ucb_dk_c1be93ae",
       "title": "UCB",
       "subtitle": "Christian",
@@ -36672,6 +36660,18 @@
       "clickCount": 19,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8"
+    },
+    {
+      "id": "munich_vinyl_radio_de_18b406f1",
+      "title": "Munich Vinyl Radio",
+      "subtitle": "Jazz",
+      "location": "Germany",
+      "genre": "Jazz",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 25,
+      "bitrate": 320,
+      "streamUrl": "https://stream.munichvinylradio.de/listen/mvr/stream.aac"
     }
   ]
 }

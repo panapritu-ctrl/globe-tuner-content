@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:50Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -4952,15 +4952,6 @@
       "countryCode": "SY"
     },
     {
-      "id": "radio_helmna_sy_488ff7",
-      "title": "Radio Helmna",
-      "subtitle": "Radio",
-      "location": "Syrian Arab Republic",
-      "genre": "Radio",
-      "streamUrl": "https://radiohelmna.com/stream/;",
-      "countryCode": "SY"
-    },
-    {
       "id": "radio_nasaem_sy_d120bf",
       "title": "Radio Nasaem راديو نسائم",
       "subtitle": "Radio",
@@ -9468,19 +9459,6 @@
       "language": null,
       "clickCount": 3,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_https_turkmedya_live_ercdn_net_tv24_tv24_7eb0b049",
-      "title": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
-      "subtitle": "Classical",
-      "imageUrl": "",
-      "streamUrl": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
-      "location": "Türkiye",
-      "genre": "Classical",
-      "countryCode": "TR",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 2500
     },
     {
       "id": "rb2_imaj_fm_erzurum_38ccbf1e",
@@ -16624,18 +16602,6 @@
       "streamUrl": "https://radyoilef.ankara.edu.tr/live"
     },
     {
-      "id": "dzmm_radyo_patrol_630_ph_0f1b5a34",
-      "title": "DZMM Radyo Patrol 630",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 21,
-      "bitrate": 64,
-      "streamUrl": "http://209.126.124.126:8852/stream"
-    },
-    {
       "id": "powerturk_r_b_hip_hop_tr_b37dcc70",
       "title": "Powerturk R&B Hip Hop",
       "subtitle": "Radio",
@@ -16682,30 +16648,6 @@
       "clickCount": 6,
       "bitrate": 0,
       "streamUrl": "https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8"
-    },
-    {
-      "id": "mcot_100_5_th_2bf73158",
-      "title": "MCOT 100.5",
-      "subtitle": "Radio",
-      "location": "Thailand",
-      "genre": "Radio",
-      "countryCode": "TH",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 2000,
-      "streamUrl": "https://lcdn.mcot.net/RadioLive/smil:fm1005_live.smil/playlist.m3u8"
-    },
-    {
-      "id": "nbt_north_ease_digital_tv_channel_11_th_0a9022f5",
-      "title": "NBT North Ease: digital TV channel 11",
-      "subtitle": "Radio",
-      "location": "Thailand",
-      "genre": "Radio",
-      "countryCode": "TH",
-      "language": "thai",
-      "clickCount": 6,
-      "bitrate": 3128,
-      "streamUrl": "https://cdn-edge.iiptvcdn.com/live_event/smil:98ff-027d-46aa-1a6a-8480.smil/playlist.m3u8?null"
     },
     {
       "id": "vov_giao_th_ng_m_k_ng_fm_90_vn_28bfbedd",
@@ -17980,18 +17922,6 @@
       "streamUrl": "http://27823.live.streamtheworld.com/JOY_FMAAC_SC"
     },
     {
-      "id": "demokrat_fm_tr_2a8f8b44",
-      "title": "Demokrat FM",
-      "subtitle": "Rest-Europe",
-      "location": "Türkiye",
-      "genre": "Rest-Europe",
-      "countryCode": "TR",
-      "language": "turkish",
-      "clickCount": 10,
-      "bitrate": 320,
-      "streamUrl": "https://sonic.dcnet.com.tr/8078/stream"
-    },
-    {
       "id": "bilyonaryo_news_channel_ph_5f3f67cf",
       "title": "Bilyonaryo News Channel",
       "subtitle": "Radio",
@@ -18266,6 +18196,126 @@
       "clickCount": 19,
       "bitrate": 128,
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/YOL_ARKADASIM128AAC_SC"
+    },
+    {
+      "id": "dzmm_radyo_patrol_630_ph_0f1b5a34",
+      "title": "DZMM Radyo Patrol 630",
+      "subtitle": "Radio",
+      "location": "The Philippines",
+      "genre": "Radio",
+      "countryCode": "PH",
+      "language": null,
+      "clickCount": 36,
+      "bitrate": 64,
+      "streamUrl": "http://209.126.124.126:8852/stream"
+    },
+    {
+      "id": "home_radio_palawan_ph_e6db6413",
+      "title": "Home Radio Palawan",
+      "subtitle": "Opm",
+      "location": "The Philippines",
+      "genre": "Opm",
+      "countryCode": "PH",
+      "language": null,
+      "clickCount": 32,
+      "bitrate": 48,
+      "streamUrl": "http://142.44.212.114:9381/stream"
+    },
+    {
+      "id": "dzmm_radyo_patrol_630_ph_c26603d9",
+      "title": "DZMM Radyo Patrol 630",
+      "subtitle": "News",
+      "location": "The Philippines",
+      "genre": "News",
+      "countryCode": "PH",
+      "language": null,
+      "clickCount": 29,
+      "bitrate": 64,
+      "streamUrl": "https://us1.amfmph.com:8852/live"
+    },
+    {
+      "id": "love_radio_93_fm_th_b3f3ce2b",
+      "title": "Love Radio 93 FM",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 29,
+      "bitrate": 128,
+      "streamUrl": "https://media.onair.one:8090/onair"
+    },
+    {
+      "id": "bombo_radyo_laoag_ph_19da36bf",
+      "title": "Bombo Radyo Laoag",
+      "subtitle": "Radio",
+      "location": "The Philippines",
+      "genre": "Radio",
+      "countryCode": "PH",
+      "language": null,
+      "clickCount": 28,
+      "bitrate": 160,
+      "streamUrl": "https://stream.zenolive.com/gzvmgtp78heuv"
+    },
+    {
+      "id": "soraya_radio_th_53ab4a80",
+      "title": "Soraya Radio",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 21,
+      "bitrate": 128,
+      "streamUrl": "https://radio14.plathong.net/7146/stream.mp3"
+    },
+    {
+      "id": "looktung_eingdoi_th_b4f3ca36",
+      "title": "Looktung Eingdoi",
+      "subtitle": "Radio",
+      "location": "Thailand",
+      "genre": "Radio",
+      "countryCode": "TH",
+      "language": null,
+      "clickCount": 21,
+      "bitrate": 320,
+      "streamUrl": "https://radio.garden/api/ara/content/listen/8n_MZrpC/channel.mp3"
+    },
+    {
+      "id": "radio_trip_phuket_89_75_th_32fb10a4",
+      "title": "Radio Trip Phuket 89.75",
+      "subtitle": "Rest-Asia",
+      "location": "Thailand",
+      "genre": "Rest-Asia",
+      "countryCode": "TH",
+      "language": "english",
+      "clickCount": 20,
+      "bitrate": 80,
+      "streamUrl": "http://media.login.in.th:1150/stream.nsv"
+    },
+    {
+      "id": "radyo_home_t_rk_lerle_t_rkiye_tr_f66d70e7",
+      "title": "Radyo Home - Türkülerle Türkiye",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "https://moondigitaledge.radyotvonline.net/turkulerleturkiye/playlist.m3u8"
+    },
+    {
+      "id": "radio_ng_th_p_vn_a0a4f49c",
+      "title": "Radio Đồng Tháp",
+      "subtitle": "Radio",
+      "location": "Vietnam",
+      "genre": "Radio",
+      "countryCode": "VN",
+      "language": "tiếng việt",
+      "clickCount": 20,
+      "bitrate": 708,
+      "streamUrl": "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8"
     }
   ]
 }

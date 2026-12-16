@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:49Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -784,19 +784,6 @@
       "genre": "Radio",
       "countryCode": "ES",
       "language": "spanish",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_our_music_hub_spain_3fbec883",
-      "title": "Our Music Hub Spain",
-      "subtitle": "Radio",
-      "imageUrl": "https://azuracast.ourmusichub.com/api/station/our_music_hub_radio_-_spain/art/569437ff74c7e5c3aa5360ed",
-      "streamUrl": "https://azuracast.ourmusichub.com/listen/our_music_hub_radio_-_spain/spain.mp3",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
       "clickCount": 0,
       "bitrate": 128
     },
@@ -15434,19 +15421,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_mill_nium_radio_0def2073",
-      "title": "Millénium Radio",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://listen.radioking.com/radio/154186/stream/194791",
-      "location": "France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_milo_radio_82756524",
       "title": "Milo Radio",
       "subtitle": "Timeless",
@@ -28194,18 +28168,6 @@
       "streamUrl": "https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3"
     },
     {
-      "id": "rock_fm_espa_a_es_c1d26f33",
-      "title": "ROCK FM (España)",
-      "subtitle": "Rock",
-      "location": "Spain",
-      "genre": "Rock",
-      "countryCode": "ES",
-      "language": "castellano. español",
-      "clickCount": 21,
-      "bitrate": 64,
-      "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8"
-    },
-    {
       "id": "4u_power_metal_fr_50d68ad4",
       "title": "4U Power Metal",
       "subtitle": "Heavy Metal",
@@ -29716,6 +29678,30 @@
       "clickCount": 26,
       "bitrate": 128,
       "streamUrl": "https://cast1.asurahosting.com/proxy/javier1/stream"
+    },
+    {
+      "id": "rock_fm_espa_a_es_c1d26f33",
+      "title": "ROCK FM (España)",
+      "subtitle": "Rock",
+      "location": "Spain",
+      "genre": "Rock",
+      "countryCode": "ES",
+      "language": "castellano. español",
+      "clickCount": 56,
+      "bitrate": 64,
+      "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8"
+    },
+    {
+      "id": "france24_fran_ais_fr_1ab4e9e9",
+      "title": "France24 Français",
+      "subtitle": "Information",
+      "location": "France",
+      "genre": "Information",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 20,
+      "bitrate": 105,
+      "streamUrl": "http://static.france24.com/live/F24_FR_LO_HLS/live_audio.m3u8"
     }
   ]
 }

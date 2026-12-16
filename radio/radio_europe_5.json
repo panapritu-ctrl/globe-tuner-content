@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:50Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -3880,19 +3880,6 @@
       "countryCode": "GR",
       "language": null,
       "clickCount": 6,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radiomak_a3d62cb5",
-      "title": "RadioMak",
-      "subtitle": "News, Talk",
-      "imageUrl": "",
-      "streamUrl": "http://stream.radiojar.com/d3n35mr218hvv",
-      "location": "Athens, Greece",
-      "genre": "News",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 0,
       "bitrate": 128
     },
     {
@@ -10900,19 +10887,6 @@
       "countryCode": "HR",
       "language": "croatian",
       "clickCount": 0,
-      "bitrate": 64
-    },
-    {
-      "id": "rb2_hrt_radio_pula_961f670f",
-      "title": "HRT Radio Pula",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://28513.live.streamtheworld.com/PULAAAC_SC",
-      "location": "Croatia",
-      "genre": "Radio",
-      "countryCode": "HR",
-      "language": "croatian",
-      "clickCount": 1,
       "bitrate": 64
     },
     {
@@ -20246,19 +20220,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_popwave_web_radio_872f04f1",
-      "title": "PopWave Web Radio",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.popwavewebradio.it/pwwr_new_logo_white.png",
-      "streamUrl": "https://cast1.asurahosting.com/proxy/michelep/stream",
-      "location": "Italy",
-      "genre": "Radio",
-      "countryCode": "IT",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 96
-    },
-    {
       "id": "rb2_power_station_793c87f6",
       "title": "Power Station",
       "subtitle": "Radio",
@@ -25098,18 +25059,6 @@
       "streamUrl": "http://195.210.29.82:8001/bezs"
     },
     {
-      "id": "streamx_radio_hu_37021234",
-      "title": "StreamX Radio",
-      "subtitle": "Edm",
-      "location": "Hungary",
-      "genre": "Edm",
-      "countryCode": "HU",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 192,
-      "streamUrl": "https://radio.streamxradio.live/listen/streamx_radio/radio.mp3"
-    },
-    {
       "id": "otvoreni_radio_fitness_hr_bb54fb05",
       "title": "Otvoreni Radio Fitness",
       "subtitle": "Radio",
@@ -27282,18 +27231,6 @@
       "streamUrl": "http://152.53.229.53:8000/radio.mp3"
     },
     {
-      "id": "station_gr_7392f023",
-      "title": "Ρίζες",
-      "subtitle": "Folk",
-      "location": "Greece",
-      "genre": "Folk",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://rdst.win:59670/stream"
-    },
-    {
       "id": "silibre_gr_05aefa44",
       "title": "Silibre",
       "subtitle": "Greek Pop",
@@ -28518,18 +28455,6 @@
       "streamUrl": "https://icecast.megamix80.com/stream5"
     },
     {
-      "id": "euphonic_moments_radio_hu_71385c5e",
-      "title": "Euphonic Moments Radio",
-      "subtitle": "Ambient",
-      "location": "Hungary",
-      "genre": "Ambient",
-      "countryCode": "HU",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 256,
-      "streamUrl": "https://radio.euphonicmoments.com/listen/euphonic-moments/Euphonicmoments_radio256kbps.mp3"
-    },
-    {
       "id": "107_3_gr_bb40a0f1",
       "title": "Μουσικό Κανάλι Ελασσόνας 107.3",
       "subtitle": "Greek Pop",
@@ -29416,6 +29341,42 @@
       "clickCount": 23,
       "bitrate": 48,
       "streamUrl": "http://79.139.60.24:8000/pestikabare1"
+    },
+    {
+      "id": "euphonic_moments_radio_hu_71385c5e",
+      "title": "Euphonic Moments Radio",
+      "subtitle": "Ambient",
+      "location": "Hungary",
+      "genre": "Ambient",
+      "countryCode": "HU",
+      "language": "english",
+      "clickCount": 28,
+      "bitrate": 256,
+      "streamUrl": "https://radio.euphonicmoments.com/listen/euphonic-moments/Euphonicmoments_radio256kbps.mp3"
+    },
+    {
+      "id": "rocker_r_di_hu_106bcd97",
+      "title": "Rocker Rádió",
+      "subtitle": "Classic Rock",
+      "location": "Hungary",
+      "genre": "Classic Rock",
+      "countryCode": "HU",
+      "language": null,
+      "clickCount": 22,
+      "bitrate": 256,
+      "streamUrl": "http://rockerradio.online/live.mp3"
+    },
+    {
+      "id": "fm_italia_it_52ece4e9",
+      "title": "FM Italia",
+      "subtitle": "Adult Contemporary",
+      "location": "Italy",
+      "genre": "Adult Contemporary",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 20,
+      "bitrate": 0,
+      "streamUrl": "http://onair7.xdevel.com:8700/;stream.nsv"
     }
   ]
 }

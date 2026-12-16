@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:50Z",
   "region": "africa",
   "stations": [
     {
@@ -6453,19 +6453,6 @@
       "countryCode": "ZA",
       "language": null,
       "clickCount": 1,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_pep_feel_good_fm_1dfa15fc",
-      "title": "Pep Feel good fm",
-      "subtitle": "International",
-      "imageUrl": "",
-      "streamUrl": "https://edge.iono.fm/xice/feelgood_live_high.aac",
-      "location": "South Africa",
-      "genre": "International",
-      "countryCode": "ZA",
-      "language": null,
-      "clickCount": 0,
       "bitrate": 128
     },
     {
@@ -13304,18 +13291,6 @@
       "streamUrl": "https://ice.creacast.com/bipradio"
     },
     {
-      "id": "zaa_radio_gh_738c08d4",
-      "title": "Zaa Radio",
-      "subtitle": "Music",
-      "location": "Ghana",
-      "genre": "Music",
-      "countryCode": "GH",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "http://stream.zaaradio.com:60700/Zaa"
-    },
-    {
       "id": "parliament_radio_zm_a5cb473a",
       "title": "Parliament Radio",
       "subtitle": "News",
@@ -13962,18 +13937,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://listen.radioking.com/radio/445556/stream/500072"
-    },
-    {
-      "id": "rukiga_fm_ug_060e1cc8",
-      "title": "RUKIGA FM",
-      "subtitle": "Radio",
-      "location": "Uganda",
-      "genre": "Radio",
-      "countryCode": "UG",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 96,
-      "streamUrl": "https://stream1.rcast.net/74102"
     },
     {
       "id": "medina_fm_128_kbps_ma_941f572f",
@@ -17972,16 +17935,40 @@
       "streamUrl": "https://tinyurl.com/AntennaWebCiad"
     },
     {
-      "id": "rcv_radio_cabo_verde_direct_cv_65039499",
-      "title": "RCV Radio Cabo Verde direct",
-      "subtitle": "Radio",
-      "location": "Cabo Verde",
-      "genre": "Radio",
-      "countryCode": "CV",
-      "language": null,
-      "clickCount": 18,
+      "id": "radio_nasroulahi_fm_sn_11cbaa4a",
+      "title": "Radio Nasroulahi FM",
+      "subtitle": "Africa",
+      "location": "Senegal",
+      "genre": "Africa",
+      "countryCode": "SN",
+      "language": "french",
+      "clickCount": 22,
+      "bitrate": 56,
+      "streamUrl": "https://betelgeuse.dribbcast.com/proxy/nasroulahi?mp=%2Fstream"
+    },
+    {
+      "id": "jazzysoul_radio_nata_bw_179e4831",
+      "title": "JazzySoul Radio Nata",
+      "subtitle": "Africa",
+      "location": "Botswana",
+      "genre": "Africa",
+      "countryCode": "BW",
+      "language": "english",
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "https://az13.yesstreaming.net:8360/radio.mp3"
+    },
+    {
+      "id": "antenna_web_yaound_cm_a26ddade",
+      "title": "Antenna Web Yaoundé",
+      "subtitle": "Africa",
+      "location": "Cameroon",
+      "genre": "Africa",
+      "countryCode": "CM",
+      "language": "english",
+      "clickCount": 19,
       "bitrate": 320,
-      "streamUrl": "https://a3.asurahosting.com/listen/rcv/radio.mp3"
+      "streamUrl": "https://tinyurl.com/AntennaWebYaounde"
     }
   ]
 }

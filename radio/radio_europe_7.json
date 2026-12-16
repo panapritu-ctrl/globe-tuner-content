@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:33Z",
+  "updated": "2026-12-16T11:08:50Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -15019,19 +15019,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_16bit_fm_ibeat_2d57c3d6",
-      "title": "16Bit.FM iBeat",
-      "subtitle": "Dance, Electronic",
-      "imageUrl": "https://16bitfm.com/images/logo.png",
-      "streamUrl": "http://16bitfm.com:8000/main_mp3_128",
-      "location": "Moskow, The Russian Federation",
-      "genre": "Dance",
-      "countryCode": "RU",
-      "language": "english",
-      "clickCount": 1,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_1970_s_music_collection_d5bb77fd",
       "title": "1970's music collection",
       "subtitle": "Radio",
@@ -16895,15 +16882,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "dnb_fm_ru_6632bb",
-      "title": "DNB FM",
-      "subtitle": "Breaks",
-      "location": "The Russian Federation",
-      "genre": "Breaks",
-      "streamUrl": "https://air.dnbfm.ru/listen/player/qplay",
-      "countryCode": "RU"
     },
     {
       "id": "rb2_dub_a58c6028",
@@ -19050,19 +19028,6 @@
       "language": null,
       "clickCount": 2,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_power_hit_radio_5af444cf",
-      "title": "Power Hit Radio",
-      "subtitle": "Classic Hits, Dance",
-      "imageUrl": "",
-      "streamUrl": "http://radio.dline-media.com/powerhit128",
-      "location": "The Russian Federation",
-      "genre": "Classic Hits",
-      "countryCode": "RU",
-      "language": "english/russian",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_premium_d6155001",
@@ -26211,18 +26176,6 @@
       "streamUrl": "https://s.radiocmp3.eu/djset256"
     },
     {
-      "id": "andreea_vip_radio_ro_c59c3a7d",
-      "title": "Andreea VIP Radio",
-      "subtitle": "Chill House",
-      "location": "Romania",
-      "genre": "Chill House",
-      "countryCode": "RO",
-      "language": "english",
-      "clickCount": 8,
-      "bitrate": 256,
-      "streamUrl": "https://malaimare.eu/listen/andreea/radio.mp3"
-    },
-    {
       "id": "radio_cmp3_kana_edm_pl_47ee26d7",
       "title": "Radio Cmp3 - Kanał EDM",
       "subtitle": "Central-Europe",
@@ -26653,6 +26606,18 @@
       "clickCount": 24,
       "bitrate": 128,
       "streamUrl": "http://manele.capitalfm.ro:8020/;"
+    },
+    {
+      "id": "radio_021_100_doma_e_rs_3f82ce46",
+      "title": "Radio 021 100% domaće",
+      "subtitle": "Radio",
+      "location": "Serbia",
+      "genre": "Radio",
+      "countryCode": "RS",
+      "language": "serbian",
+      "clickCount": 37,
+      "bitrate": 128,
+      "streamUrl": "https://centova.dukahosting.com/proxy/021domaca/stream"
     }
   ]
 }

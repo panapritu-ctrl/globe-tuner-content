@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-15T18:24:03Z",
+  "updated": "2026-12-16T11:08:49Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -19684,19 +19684,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_54house_fm_disco_76e73281",
-      "title": "54house.fm Disco",
-      "subtitle": "Disco, House",
-      "imageUrl": "",
-      "streamUrl": "http://62.138.2.128:8009/stream",
-      "location": "Germany",
-      "genre": "Disco",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 3,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_60ies_bar_lounge_5007aaee",
       "title": "60ies Bar-Lounge",
       "subtitle": "Classic Jazz, Lounge",
@@ -32420,18 +32407,6 @@
       "streamUrl": "https://dispatcher.rndfnk.com/wdr/sportschau/liga1spiel8/mp3/128/stream.mp3"
     },
     {
-      "id": "cashmere_radio_de_74628527",
-      "title": "Cashmere Radio",
-      "subtitle": "Berlin",
-      "location": "Germany",
-      "genre": "Berlin",
-      "countryCode": "DE",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 192,
-      "streamUrl": "http://cashmereradio.out.airtime.pro:8000/cashmereradio_b"
-    },
-    {
       "id": "paper_radio_al_d2116206",
       "title": "Paper Radio",
       "subtitle": "News",
@@ -35468,18 +35443,6 @@
       "streamUrl": "https://orf-live.ors-shoutcast.at/oe3-q1a"
     },
     {
-      "id": "munich_vinyl_radio_de_95ba4d46",
-      "title": "Munich Vinyl Radio",
-      "subtitle": "Jazz",
-      "location": "Germany",
-      "genre": "Jazz",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 11,
-      "bitrate": 128,
-      "streamUrl": "https://stream.munichvinylradio.de/listen/mvr/stream192k.flac"
-    },
-    {
       "id": "onlyai_fm_de_942501e1",
       "title": "OnlyAI.FM",
       "subtitle": "Ai Music",
@@ -36378,6 +36341,18 @@
       "clickCount": 10,
       "bitrate": 64,
       "streamUrl": "https://icecast6.play.cz/freeradio64.mp3"
+    },
+    {
+      "id": "cashmere_radio_de_74628527",
+      "title": "Cashmere Radio",
+      "subtitle": "Berlin",
+      "location": "Germany",
+      "genre": "Berlin",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 74,
+      "bitrate": 192,
+      "streamUrl": "http://cashmereradio.out.airtime.pro:8000/cashmereradio_b"
     }
   ]
 }
