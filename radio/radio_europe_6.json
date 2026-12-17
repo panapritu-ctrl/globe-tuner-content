@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-16T11:08:50Z",
+  "updated": "2026-12-17T04:43:41Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -7028,19 +7028,6 @@
       "language": "latvian",
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_radio_7_962cf025",
-      "title": "Radio 7",
-      "subtitle": "Radio",
-      "imageUrl": "https://radio7.lv/wp-content/uploads/2021/03/cropped-radio7-symbol-180x180.png",
-      "streamUrl": "http://stream.radio7.lv:8024/Radio7",
-      "location": "Latvia",
-      "genre": "Radio",
-      "countryCode": "LV",
-      "language": "latvian",
-      "clickCount": 1,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_liep_ja_636c6d2d",
@@ -28197,18 +28184,6 @@
       "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmlatvia?mp=/stream"
     },
     {
-      "id": "rai_news_24_it_8831f2b9",
-      "title": "Rai News 24",
-      "subtitle": "News",
-      "location": "Italy",
-      "genre": "News",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 9,
-      "bitrate": 0,
-      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8"
-    },
-    {
       "id": "samen1_nl_0a36957c",
       "title": "Samen1",
       "subtitle": "Local",
@@ -29059,6 +29034,114 @@
       "clickCount": 20,
       "bitrate": 160,
       "streamUrl": "https://nettradio.sorlandsradioen.no/sorlandsradioen_hq"
+    },
+    {
+      "id": "power_hit_lt_8936665b",
+      "title": "Power Hit",
+      "subtitle": "Eastern-Europe",
+      "location": "Lithuania",
+      "genre": "Eastern-Europe",
+      "countryCode": "LT",
+      "language": "lithuanian",
+      "clickCount": 21,
+      "bitrate": 0,
+      "streamUrl": "https://ice2.powerhitradio.lt/PHR_AAC"
+    },
+    {
+      "id": "p7_klem_no_0169c0c9",
+      "title": "P7 Klem",
+      "subtitle": "No",
+      "location": "Norway",
+      "genre": "No",
+      "countryCode": "NO",
+      "language": "norwegian",
+      "clickCount": 21,
+      "bitrate": 192,
+      "streamUrl": "https://p7.p4groupaudio.com/P07_MH"
+    },
+    {
+      "id": "radio_7_lv_d02b1ea2",
+      "title": "Radio 7",
+      "subtitle": "Latvian",
+      "location": "Latvia",
+      "genre": "Latvian",
+      "countryCode": "LV",
+      "language": "latvian",
+      "clickCount": 20,
+      "bitrate": 320,
+      "streamUrl": "https://listen.radio7.lv:2053/Radio7"
+    },
+    {
+      "id": "klassiekeruitjespeaker_nl_794e3f91",
+      "title": "Klassiekeruitjespeaker",
+      "subtitle": "Netherlands",
+      "location": "The Netherlands",
+      "genre": "Netherlands",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 20,
+      "bitrate": 320,
+      "streamUrl": "https://server6.radio-streams.net/proxy/paul24/live"
+    },
+    {
+      "id": "decibel_eurodance_nl_a2abbf36",
+      "title": "Decibel Eurodance",
+      "subtitle": "Eurodance",
+      "location": "The Netherlands",
+      "genre": "Eurodance",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 19,
+      "bitrate": 192,
+      "streamUrl": "https://22193.live.streamtheworld.com/DECIBELEURODANCE.mp3"
+    },
+    {
+      "id": "nrk_p1_oslo_og_akershus_no_9e6a5951",
+      "title": "NRK P1 Oslo og Akershus",
+      "subtitle": "No",
+      "location": "Norway",
+      "genre": "No",
+      "countryCode": "NO",
+      "language": "norwegian",
+      "clickCount": 19,
+      "bitrate": 192,
+      "streamUrl": "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_m"
+    },
+    {
+      "id": "radijo_stotis_m_1_plius_lt_9e92f678",
+      "title": "Radijo stotis M-1 Plius",
+      "subtitle": "Eastern-Europe",
+      "location": "Lithuania",
+      "genre": "Eastern-Europe",
+      "countryCode": "LT",
+      "language": "lithuanian",
+      "clickCount": 18,
+      "bitrate": 192,
+      "streamUrl": "https://radio.m-1.fm/m1plius/mp3"
+    },
+    {
+      "id": "internet_radio_piraat_nl_466a259c",
+      "title": "Internet Radio Piraat",
+      "subtitle": "Dutch",
+      "location": "The Netherlands",
+      "genre": "Dutch",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 18,
+      "bitrate": 320,
+      "streamUrl": "https://internetradiopiraat.net/shoutcast"
+    },
+    {
+      "id": "radio_melodieus_nl_1bb8f03f",
+      "title": "radio Melodieus",
+      "subtitle": "Pop",
+      "location": "The Netherlands",
+      "genre": "Pop",
+      "countryCode": "NL",
+      "language": null,
+      "clickCount": 17,
+      "bitrate": 192,
+      "streamUrl": "https://server-28.stream-server.nl:8862/stream"
     }
   ]
 }

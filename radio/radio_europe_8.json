@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-16T11:08:50Z",
+  "updated": "2026-12-17T04:43:41Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -3565,19 +3565,6 @@
       "countryCode": "RU",
       "language": "english",
       "clickCount": 3,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_grand_fm_8f58cb1d",
-      "title": "Radio Grand FM",
-      "subtitle": "Hits, Pop",
-      "imageUrl": "",
-      "streamUrl": "http://grandfm.ru:8000/radio",
-      "location": "The Russian Federation",
-      "genre": "Hits",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 0,
       "bitrate": 128
     },
     {
@@ -10673,19 +10660,6 @@
       "countryCode": "RU",
       "language": "язык: русский",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_station_d174fe61",
-      "title": "Радио Мята",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://radio.dline-media.com/myata",
-      "location": "The Russian Federation",
-      "genre": "Radio",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -26569,6 +26543,90 @@
       "clickCount": 20,
       "bitrate": 128,
       "streamUrl": "https://radio.homer.in.ua/listen/rh/radio128.aac"
+    },
+    {
+      "id": "fm_ua_32531a15",
+      "title": "Жидачів FM",
+      "subtitle": "Local Radio",
+      "location": "Ukraine",
+      "genre": "Local Radio",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 21,
+      "bitrate": 64,
+      "streamUrl": "https://complex.in.ua/zhudachiv"
+    },
+    {
+      "id": "tik_tok_hits_ua_f570da50",
+      "title": "Tik Tok Hits",
+      "subtitle": "Dance",
+      "location": "Ukraine",
+      "genre": "Dance",
+      "countryCode": "UA",
+      "language": "english",
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "http://stream.europeanhitradio.com:8000/Stream_38.mp3"
+    },
+    {
+      "id": "aw_kiev_ua_68fc729f",
+      "title": "AW Kiev",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 20,
+      "bitrate": 320,
+      "streamUrl": "https://ukraine.radioantennaweb.com/Kyiv"
+    },
+    {
+      "id": "hits_70s_ua_b14e4cbd",
+      "title": "HITS 70s",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "http://c4.auracast.net:8040/stream"
+    },
+    {
+      "id": "classic_rock_radio_sk_9ba76c74",
+      "title": "Classic Rock Radio",
+      "subtitle": "Central-Europe",
+      "location": "Slovakia",
+      "genre": "Central-Europe",
+      "countryCode": "SK",
+      "language": "slovak",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/gvz5q869n98uv"
+    },
+    {
+      "id": "1000_hits_sweet_ua_9dd87a52",
+      "title": "1000 HITS Sweet",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 17,
+      "bitrate": 128,
+      "streamUrl": "http://c3.auracast.net:8010/stream"
+    },
+    {
+      "id": "radio_metal_ua_1eaf178c",
+      "title": "Radio Metal",
+      "subtitle": "Eastern-Europe",
+      "location": "Ukraine",
+      "genre": "Eastern-Europe",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 17,
+      "bitrate": 128,
+      "streamUrl": "https://myradio24.org/radiometal"
     }
   ]
 }

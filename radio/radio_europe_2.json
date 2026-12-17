@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-16T11:08:50Z",
+  "updated": "2026-12-17T04:43:41Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -36662,16 +36662,52 @@
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8"
     },
     {
-      "id": "munich_vinyl_radio_de_18b406f1",
-      "title": "Munich Vinyl Radio",
-      "subtitle": "Jazz",
-      "location": "Germany",
-      "genre": "Jazz",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 25,
-      "bitrate": 320,
-      "streamUrl": "https://stream.munichvinylradio.de/listen/mvr/stream.aac"
+      "id": "90_s_hits_dk_c621fd60",
+      "title": "90's Hits",
+      "subtitle": "Denmark",
+      "location": "Denmark",
+      "genre": "Denmark",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 22,
+      "bitrate": 96,
+      "streamUrl": "https://live-bauerdk.sharp-stream.com/DK_HQ_RP06.aac"
+    },
+    {
+      "id": "pop_fm_dk_9fe5cab1",
+      "title": "Pop FM",
+      "subtitle": "Denmark",
+      "location": "Denmark",
+      "genre": "Denmark",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://live-bauerdk.sharp-stream.com/popfm_dk_mp3"
+    },
+    {
+      "id": "dr_p5_syd_dk_706dd702",
+      "title": "DR P5 Syd",
+      "subtitle": "Radio",
+      "location": "Denmark",
+      "genre": "Radio",
+      "countryCode": "DK",
+      "language": null,
+      "clickCount": 19,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio.akamaized.net/hls/live/2022411/p5syd/masterab.m3u8"
+    },
+    {
+      "id": "super_ee_868e6c7d",
+      "title": "Super Ретро",
+      "subtitle": "Pop",
+      "location": "Estonia",
+      "genre": "Pop",
+      "countryCode": "EE",
+      "language": "russian",
+      "clickCount": 17,
+      "bitrate": 256,
+      "streamUrl": "https://stream.skymedia.ee/live/rrretro"
     }
   ]
 }

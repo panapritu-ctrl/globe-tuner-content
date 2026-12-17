@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-16T11:08:50Z",
+  "updated": "2026-12-17T04:43:41Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -9408,19 +9408,6 @@
       "language": "greek",
       "clickCount": 1,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_station_fa890617",
-      "title": "Ράδιο Ελληνικά Ακούσματα",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://s2.e-resellers.gr/proxy/kviwebradio/stream",
-      "location": "Αττικής (Νησιά), Greece",
-      "genre": "Radio",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_station_7e30ed28",
@@ -26367,18 +26354,6 @@
       "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025-best_48.aac"
     },
     {
-      "id": "radio_centrale_montorio_al_vomano_it_01d1adc6",
-      "title": "Radio Centrale - Montorio al Vomano",
-      "subtitle": "Classic Italian Pop",
-      "location": "Italy",
-      "genre": "Classic Italian Pop",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://s1.forstream.it:8070/radiocentrale.mp3"
-    },
-    {
       "id": "radiocafe_98_zene_hu_a21d6668",
       "title": "Radiocafe 98 zene",
       "subtitle": "Alternative / Indie",
@@ -29377,6 +29352,90 @@
       "clickCount": 20,
       "bitrate": 0,
       "streamUrl": "http://onair7.xdevel.com:8700/;stream.nsv"
+    },
+    {
+      "id": "rai_news_24_it_8831f2b9",
+      "title": "Rai News 24",
+      "subtitle": "News",
+      "location": "Italy",
+      "genre": "News",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 85,
+      "bitrate": 0,
+      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8"
+    },
+    {
+      "id": "super_radio_hr_a6f4a26b",
+      "title": "Super Radio",
+      "subtitle": "Folk Music",
+      "location": "Croatia",
+      "genre": "Folk Music",
+      "countryCode": "HR",
+      "language": "croatian",
+      "clickCount": 23,
+      "bitrate": 256,
+      "streamUrl": "http://mcp1.mydataknox.com:8010/stream"
+    },
+    {
+      "id": "alfa_bbr_hr_232ef704",
+      "title": "Alfa BBR",
+      "subtitle": "Central-Europe",
+      "location": "Croatia",
+      "genre": "Central-Europe",
+      "countryCode": "HR",
+      "language": "croatian",
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "https://ec2s.crolive.com.hr:2535/stream"
+    },
+    {
+      "id": "meli_106_6_gr_5d8e4ea8",
+      "title": "Meli 106.6",
+      "subtitle": "Greek Pop",
+      "location": "Greece",
+      "genre": "Greek Pop",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 19,
+      "bitrate": 320,
+      "streamUrl": "https://i3.streams.ovh:12064/live"
+    },
+    {
+      "id": "f_radio_gr_deep_lounge_gr_28490c47",
+      "title": "F-Radio GR Deep Lounge",
+      "subtitle": "Radio",
+      "location": "Greece",
+      "genre": "Radio",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 18,
+      "bitrate": 128,
+      "streamUrl": "https://stream-57.zeno.fm/edgfmrfvvk8uv?zs=P42sv4XDTRG_KVdLM3V96w&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb"
+    },
+    {
+      "id": "vari_fm_gr_e7869907",
+      "title": "Vari FM",
+      "subtitle": "Greek Folk",
+      "location": "Greece",
+      "genre": "Greek Folk",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 17,
+      "bitrate": 96,
+      "streamUrl": "https://eu8.fastcast4u.com/proxy/varifm?mp=/1"
+    },
+    {
+      "id": "eroticos_fm_gr_33665ccf",
+      "title": "Eroticos FM",
+      "subtitle": "Gr",
+      "location": "Greece",
+      "genre": "Gr",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 17,
+      "bitrate": 128,
+      "streamUrl": "https://eu9.fastcast4u.com/proxy/nmarog01?mp=/1"
     }
   ]
 }

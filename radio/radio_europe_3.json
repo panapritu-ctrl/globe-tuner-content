@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-16T11:08:49Z",
+  "updated": "2026-12-17T04:43:41Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -8196,19 +8196,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_carocelt_23e305df",
-      "title": "Carocelt",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.radiocaroline.bzh/upload/players/604f3f559d2c19.03659817.png",
-      "streamUrl": "http://carocelt.ice.infomaniak.ch/carocelt-128.mp3",
-      "location": "Bretagne, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 160
-    },
-    {
       "id": "cause_commune_libre_toi_fr_961a39",
       "title": "Cause Commune (Libre @ Toi)",
       "subtitle": "Alternative",
@@ -8228,19 +8215,6 @@
       "countryCode": "FR",
       "language": null,
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_champagne_fm_70f597a4",
-      "title": "Champagne FM",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://reims.ice.infomaniak.ch/reims-64.aac",
-      "location": "Grand Est, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -17140,19 +17114,6 @@
       "bitrate": 192
     },
     {
-      "id": "rb2_rca_nantes_380f95bf",
-      "title": "RCA Nantes",
-      "subtitle": "Radio",
-      "imageUrl": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/rca/images/favicon.ico",
-      "streamUrl": "https://rcanantes.ice.infomaniak.ch/rcanantes-192.mp3",
-      "location": "Loire Atlantique, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_rcb_b8c22c94",
       "title": "RCB",
       "subtitle": "Radio",
@@ -18964,19 +18925,6 @@
       "language": "french",
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_radio_emotion_9608d025",
-      "title": "Radio Emotion",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://radioemotion.ice.infomaniak.ch/radioemotion-128.mp3",
-      "location": "Provence-Alpes-Côte d'Azur, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_en_construction_961a9d73",
@@ -25612,18 +25560,6 @@
       "streamUrl": "https://radio.musicradio.ai/listen/music_radio_reggae/radio.mp3"
     },
     {
-      "id": "nebulah_radio_fr_3673c8c8",
-      "title": "Nebulah Radio",
-      "subtitle": "Dub",
-      "location": "France",
-      "genre": "Dub",
-      "countryCode": "FR",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://listen.radioking.com/radio/314507/stream/361754"
-    },
-    {
       "id": "nostalgie_nantes_fr_fbe25fe4",
       "title": "Nostalgie Nantes",
       "subtitle": "Nostalgie",
@@ -28744,18 +28680,6 @@
       "streamUrl": "https://s2.we4stream.com/listen/loca_drum__bass/live"
     },
     {
-      "id": "copesal_es_49c41aae",
-      "title": "copesal",
-      "subtitle": "News",
-      "location": "Spain",
-      "genre": "News",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 56,
-      "streamUrl": "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
-    },
-    {
       "id": "france24_arabic_fr_a2a63f6f",
       "title": "France24 arabic",
       "subtitle": "News",
@@ -29702,6 +29626,114 @@
       "clickCount": 20,
       "bitrate": 105,
       "streamUrl": "http://static.france24.com/live/F24_FR_LO_HLS/live_audio.m3u8"
+    },
+    {
+      "id": "loca_fm_hard_techno_es_4119fe2c",
+      "title": "Loca FM Hard Techno",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 21,
+      "bitrate": 128,
+      "streamUrl": "https://s2.we4stream.com/listen/loca_hard_techno/live"
+    },
+    {
+      "id": "copesal_es_49c41aae",
+      "title": "copesal",
+      "subtitle": "News",
+      "location": "Spain",
+      "genre": "News",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 21,
+      "bitrate": 56,
+      "streamUrl": "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
+    },
+    {
+      "id": "onda_cero_madrid_sur_es_47ccea55",
+      "title": "Onda Cero Madrid Sur",
+      "subtitle": "C De Madrid",
+      "location": "Spain",
+      "genre": "C De Madrid",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 21,
+      "bitrate": 128,
+      "streamUrl": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MADRID_SURAAC.m3u8"
+    },
+    {
+      "id": "loca_fm_electronic_radio_es_b643ff07",
+      "title": "Loca FM, Electronic Radio",
+      "subtitle": "Illes Balears",
+      "location": "Spain",
+      "genre": "Illes Balears",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 20,
+      "bitrate": 0,
+      "streamUrl": "https://radio.thebest.fm:8443/locafm-mal-web"
+    },
+    {
+      "id": "onda_madrid_deportes_es_cdd5851f",
+      "title": "Onda Madrid Deportes",
+      "subtitle": "Spain",
+      "location": "Spain",
+      "genre": "Spain",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 20,
+      "bitrate": 647,
+      "streamUrl": "https://live.telemadrid.cross-media.es/6389770485112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNDg1MTEyIn0.MZsybG7gZngXIa5TKgjC4kKqA5hzM_oyShyMLKKaohQ/playlist-hls-dvr.m3u8"
+    },
+    {
+      "id": "radio_marca_coru_a_es_cebde842",
+      "title": "Radio Marca Coruña",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": "castellano. español",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3?dist=radiomarcaweb"
+    },
+    {
+      "id": "loca_fm_tech_house_es_d3c88cf5",
+      "title": "Loca FM Tech House",
+      "subtitle": "Music",
+      "location": "Spain",
+      "genre": "Music",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://s2.we4stream.com/listen/loca_tech_house/live"
+    },
+    {
+      "id": "eixample_barcelona_radio_es_a4fa520d",
+      "title": "Eixample Barcelona Radio",
+      "subtitle": "Culture",
+      "location": "Spain",
+      "genre": "Culture",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 18,
+      "bitrate": 128,
+      "streamUrl": "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
+    },
+    {
+      "id": "la_fresca_fm_es_36320fce",
+      "title": "La Fresca FM",
+      "subtitle": "Andalucía",
+      "location": "Spain",
+      "genre": "Andalucía",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 17,
+      "bitrate": 192,
+      "streamUrl": "https://stream.produccionesdale.com/listen/lafresca/altacalidad"
     }
   ]
 }
