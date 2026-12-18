@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-17T04:43:41Z",
+  "updated": "2026-12-18T04:01:18Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -6671,19 +6671,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb_fm_e3d8f94f",
-      "title": "Вести FM",
-      "subtitle": "News, Talk",
-      "imageUrl": "",
-      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/vestifm",
-      "location": "Moscow, The Russian Federation",
-      "genre": "News",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 45,
-      "bitrate": 320
     },
     {
       "id": "rb2_fm_aac_29a68b7f",
@@ -21529,18 +21516,6 @@
       "streamUrl": "https://hls-01-gpm.hostingradio.ru/avtoradio8452/64/playlist.m3u8"
     },
     {
-      "id": "dewoq_radio_ru_643f8b2a",
-      "title": "dewoq Radio",
-      "subtitle": "Chillout",
-      "location": "The Russian Federation",
-      "genre": "Chillout",
-      "countryCode": "RU",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "https://radio.dewoq.ru/listen/dewoq_radio/radio.mp3"
-    },
-    {
       "id": "glam_rock_metal_caprice_radio_ru_63ace717",
       "title": "Glam Rock / Metal - Caprice Radio",
       "subtitle": "Glam Metal",
@@ -21959,18 +21934,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "https://listen9.myradio24.com/76923"
-    },
-    {
-      "id": "station_ua_f03e6db0",
-      "title": "Авторадіо",
-      "subtitle": "Information",
-      "location": "Ukraine",
-      "genre": "Information",
-      "countryCode": "UA",
-      "language": "ukrainian",
-      "clickCount": 3,
-      "bitrate": 320,
-      "streamUrl": "https://cast.mediaonline.net.ua/avtoradio320"
     },
     {
       "id": "popfm_ru_c1b4aa0f",
@@ -23581,18 +23544,6 @@
       "streamUrl": "https://stream.zeno.fm/nkeaps48xg0uv"
     },
     {
-      "id": "station_ua_5c1060c8",
-      "title": "На своїй хвилі Новодністровськ",
-      "subtitle": "Radio",
-      "location": "Ukraine",
-      "genre": "Radio",
-      "countryCode": "UA",
-      "language": "ukrainian",
-      "clickCount": 4,
-      "bitrate": 320,
-      "streamUrl": "https://online-novodnistrovsk.pp.ua:8443/playHD"
-    },
-    {
       "id": "best_fm_95_6_ua_3db36710",
       "title": "Best fm 95,6",
       "subtitle": "Radio",
@@ -23771,18 +23722,6 @@
       "clickCount": 8,
       "bitrate": 320,
       "streamUrl": "https://cast.mediaonline.net.ua/acoustic320"
-    },
-    {
-      "id": "usmaradio_sm_61a87fc5",
-      "title": "USMARADIO",
-      "subtitle": "Città Di San Marino",
-      "location": "San Marino",
-      "genre": "Città Di San Marino",
-      "countryCode": "SM",
-      "language": "italian",
-      "clickCount": 7,
-      "bitrate": 192,
-      "streamUrl": "http://usmaradio.out.airtime.pro:8000/usmaradio_a"
     },
     {
       "id": "hackerspace_radio_se_c36f0735",
@@ -25777,18 +25716,6 @@
       "streamUrl": "https://myradio24.org/8226"
     },
     {
-      "id": "anima_amoris_dub_techno_mix_ru_0e2c3d6c",
-      "title": "Anima Amoris Dub Techno Mix",
-      "subtitle": "Dub",
-      "location": "The Russian Federation",
-      "genre": "Dub",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 10,
-      "bitrate": 0,
-      "streamUrl": "http://amoris.sknt.ru/dubtechnomix.mp3"
-    },
-    {
       "id": "made_in_russia_dance_radio_ru_aa67dd01",
       "title": "Made In Russia Dance Radio",
       "subtitle": "Club Dance",
@@ -26627,6 +26554,78 @@
       "clickCount": 17,
       "bitrate": 128,
       "streamUrl": "https://myradio24.org/radiometal"
+    },
+    {
+      "id": "101_ru_abba_ru_8f0f230e",
+      "title": "101.ru ABBA",
+      "subtitle": "Discography",
+      "location": "The Russian Federation",
+      "genre": "Discography",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 64,
+      "bitrate": 64,
+      "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
+    },
+    {
+      "id": "station_ua_f03e6db0",
+      "title": "Авторадіо",
+      "subtitle": "Information",
+      "location": "Ukraine",
+      "genre": "Information",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 44,
+      "bitrate": 320,
+      "streamUrl": "https://cast.mediaonline.net.ua/avtoradio320"
+    },
+    {
+      "id": "101_ru_abba_ru_02460a23",
+      "title": "101.ru ABBA",
+      "subtitle": "Pop",
+      "location": "The Russian Federation",
+      "genre": "Pop",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 43,
+      "bitrate": 64,
+      "streamUrl": "http://pub0101.101.ru:8000/stream/pro/aac/64/104?"
+    },
+    {
+      "id": "anima_amoris_dub_techno_mix_ru_0e2c3d6c",
+      "title": "Anima Amoris Dub Techno Mix",
+      "subtitle": "Dub",
+      "location": "The Russian Federation",
+      "genre": "Dub",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 34,
+      "bitrate": 0,
+      "streamUrl": "http://amoris.sknt.ru/dubtechnomix.mp3"
+    },
+    {
+      "id": "avtoradio_105_5_fm_serpukhov_ru_44b525d5",
+      "title": "Avtoradio 105.5 FM Serpukhov",
+      "subtitle": "Local News",
+      "location": "The Russian Federation",
+      "genre": "Local News",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 24,
+      "bitrate": 128,
+      "streamUrl": "http://77.73.90.46:1055/avtoradio"
+    },
+    {
+      "id": "station_ru_60c6947e",
+      "title": "Радио ИхНовости",
+      "subtitle": "Ambient",
+      "location": "The Russian Federation",
+      "genre": "Ambient",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 23,
+      "bitrate": 160,
+      "streamUrl": "https://radio.themm.ru/live.mp3"
     }
   ]
 }

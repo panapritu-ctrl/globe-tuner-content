@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-17T04:42:57Z",
+  "updated": "2026-12-18T04:01:18Z",
   "region": "europe",
   "part": 4,
   "of": 8,
@@ -12201,19 +12201,6 @@
       "subtitle": "Radio",
       "imageUrl": "https://www.radiofrimleypark.co.uk/icons/favicon-256.png",
       "streamUrl": "https://frimleypark.radioca.st/stream?icy=http",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Radio",
-      "countryCode": "GB",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_general_warrington_hospital_radio_cd107d43",
-      "title": "Radio General (Warrington Hospital Radio)",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://148.251.43.149:8462/stream",
       "location": "The United Kingdom Of Great Britain And Northern Ireland",
       "genre": "Radio",
       "countryCode": "GB",
@@ -28331,18 +28318,6 @@
       "streamUrl": "https://stream.zeno.fm/8kqd6dp18vzuv"
     },
     {
-      "id": "radio_terna_90_4_fm_in_b31fa58f",
-      "title": "Radio Terna 90.4 FM",
-      "subtitle": "Radio",
-      "location": "India",
-      "genre": "Radio",
-      "countryCode": "IN",
-      "language": "hindi",
-      "clickCount": 10,
-      "bitrate": 64,
-      "streamUrl": "https://radio.garden/api/ara/content/listen/MzpZd2nQ/channel.mp3"
-    },
-    {
       "id": "kashmir_online_radio_in_e5899c94",
       "title": "Kashmir Online Radio",
       "subtitle": "In",
@@ -28487,18 +28462,6 @@
       "streamUrl": "https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac"
     },
     {
-      "id": "bbc_somali_radio_gb_c328b53d",
-      "title": "BBC Somali Radio",
-      "subtitle": "News",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "News",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 101,
-      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_somali_radio.m3u8"
-    },
-    {
       "id": "diverse_fm_in_7ef41197",
       "title": "Diverse FM",
       "subtitle": "Radio",
@@ -28617,18 +28580,6 @@
       "clickCount": 9,
       "bitrate": 64,
       "streamUrl": "https://radio.garden/api/ara/content/listen/wnpDPXNr/channel.mp3"
-    },
-    {
-      "id": "air_urdu_in_ede8f82f",
-      "title": "AIR Urdu",
-      "subtitle": "Radio",
-      "location": "India",
-      "genre": "Radio",
-      "countryCode": "IN",
-      "language": null,
-      "clickCount": 8,
-      "bitrate": 0,
-      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio006/hlspbaudio00632kbps.m3u8"
     },
     {
       "id": "tamil_comedy_in_d8d81960",
@@ -28773,18 +28724,6 @@
       "clickCount": 9,
       "bitrate": 0,
       "streamUrl": "https://radio.wavespb.com/live/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8"
-    },
-    {
-      "id": "bubais_in_f9c39239",
-      "title": "Bubais",
-      "subtitle": "Radio",
-      "location": "India",
-      "genre": "Radio",
-      "countryCode": "IN",
-      "language": "hindi",
-      "clickCount": 8,
-      "bitrate": 0,
-      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00464kbps.m3u8"
     },
     {
       "id": "peace_radio_in_275b3fed",
@@ -28941,18 +28880,6 @@
       "clickCount": 9,
       "bitrate": 256,
       "streamUrl": "https://streamer.radio.co/sf662f27c0/listen"
-    },
-    {
-      "id": "bhaktiworld_media_shiva_in_0254b107",
-      "title": "Bhaktiworld Media Shiva",
-      "subtitle": "Radio",
-      "location": "India",
-      "genre": "Radio",
-      "countryCode": "IN",
-      "language": null,
-      "clickCount": 9,
-      "bitrate": 48,
-      "streamUrl": "http://hot.out.airtime.pro:8000/hot_a?_ga=2.158331450.1016847427.1656651399-%20396439986.1656651399"
     },
     {
       "id": "feba_online_in_ec353de7",
@@ -29505,6 +29432,114 @@
       "clickCount": 20,
       "bitrate": 128,
       "streamUrl": "https://lunar.citrus3.com:8162/stream"
+    },
+    {
+      "id": "radio_terna_90_4_fm_in_b31fa58f",
+      "title": "Radio Terna 90.4 FM",
+      "subtitle": "Radio",
+      "location": "India",
+      "genre": "Radio",
+      "countryCode": "IN",
+      "language": "hindi",
+      "clickCount": 128,
+      "bitrate": 64,
+      "streamUrl": "https://radio.garden/api/ara/content/listen/MzpZd2nQ/channel.mp3"
+    },
+    {
+      "id": "air_urdu_in_ede8f82f",
+      "title": "AIR Urdu",
+      "subtitle": "Radio",
+      "location": "India",
+      "genre": "Radio",
+      "countryCode": "IN",
+      "language": null,
+      "clickCount": 60,
+      "bitrate": 0,
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio006/hlspbaudio00632kbps.m3u8"
+    },
+    {
+      "id": "bbc_somali_radio_gb_c328b53d",
+      "title": "BBC Somali Radio",
+      "subtitle": "News",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "News",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 48,
+      "bitrate": 101,
+      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_somali_radio.m3u8"
+    },
+    {
+      "id": "bbc_radio_northampton_uk_only_gb_3b8e7de2",
+      "title": "BBC Radio Northampton (UK Only)",
+      "subtitle": "Information",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Information",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 40,
+      "bitrate": 339,
+      "streamUrl": "http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/pc_hd_abr_v2/cfs/bbc_radio_northampton.m3u8"
+    },
+    {
+      "id": "bubais_in_f9c39239",
+      "title": "Bubais",
+      "subtitle": "Radio",
+      "location": "India",
+      "genre": "Radio",
+      "countryCode": "IN",
+      "language": "hindi",
+      "clickCount": 28,
+      "bitrate": 0,
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00464kbps.m3u8"
+    },
+    {
+      "id": "now_90s00s_gb_f25f645f",
+      "title": "NOW 90s00s",
+      "subtitle": "00S",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "00S",
+      "countryCode": "GB",
+      "language": null,
+      "clickCount": 27,
+      "bitrate": 4716,
+      "streamUrl": "https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8"
+    },
+    {
+      "id": "ss_radio_natham_in_58e1e2db",
+      "title": "SS Radio Natham",
+      "subtitle": "Tamil Songs",
+      "location": "India",
+      "genre": "Tamil Songs",
+      "countryCode": "IN",
+      "language": "tamil",
+      "clickCount": 27,
+      "bitrate": 64,
+      "streamUrl": "https://cast6.asurahosting.com/proxy/ssradio/stream"
+    },
+    {
+      "id": "bbc_world_service_320k_gb_20b1a134",
+      "title": "BBC World Service (320k)",
+      "subtitle": "Bbc",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Bbc",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 25,
+      "bitrate": 0,
+      "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_87948813/live/ww/bbc_world_service/bbc_world_service.isml/bbc_world_service-audio%3d320000.norewind.m3u8"
+    },
+    {
+      "id": "bhaktiworld_media_shiva_in_0254b107",
+      "title": "Bhaktiworld Media Shiva",
+      "subtitle": "Radio",
+      "location": "India",
+      "genre": "Radio",
+      "countryCode": "IN",
+      "language": null,
+      "clickCount": 23,
+      "bitrate": 48,
+      "streamUrl": "http://hot.out.airtime.pro:8000/hot_a?_ga=2.158331450.1016847427.1656651399-%20396439986.1656651399"
     }
   ]
 }

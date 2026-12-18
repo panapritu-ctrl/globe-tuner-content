@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-17T04:43:41Z",
+  "updated": "2026-12-18T04:01:18Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -2808,19 +2808,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_red_bull_tv_ce5e3664",
-      "title": "Red Bull TV",
-      "subtitle": "Radio",
-      "imageUrl": "https://img.redbull.com/images/c_scale,w_120/favicons/www.redbull.com/favicon/apple-touch-icon-120.png",
-      "streamUrl": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8",
-      "location": "Salzburg, Austria",
-      "genre": "Radio",
-      "countryCode": "AT",
-      "language": "english",
-      "clickCount": 1,
-      "bitrate": 128
     },
     {
       "id": "rb2_revisited_61fd5d72",
@@ -36401,6 +36388,30 @@
       "clickCount": 17,
       "bitrate": 128,
       "streamUrl": "https://streamer.atlantis.bg:8443/fresh"
+    },
+    {
+      "id": "radio_srebrenik_ba_62d3bae2",
+      "title": "Radio Srebrenik",
+      "subtitle": "Folk",
+      "location": "Bosnia And Herzegovina",
+      "genre": "Folk",
+      "countryCode": "BA",
+      "language": null,
+      "clickCount": 42,
+      "bitrate": 256,
+      "streamUrl": "http://live.radiosrebrenik.ba:7600/"
+    },
+    {
+      "id": "zun_radio_cz_7850124e",
+      "title": "ZUN radio",
+      "subtitle": "Funk",
+      "location": "Czechia",
+      "genre": "Funk",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 29,
+      "bitrate": 192,
+      "streamUrl": "https://stream.wehouseradio.com/stream/1/"
     }
   ]
 }

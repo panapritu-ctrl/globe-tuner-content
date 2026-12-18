@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-17T04:43:41Z",
+  "updated": "2026-12-18T04:01:18Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -7968,19 +7968,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_lounge_avenue_c8cc96b1",
-      "title": "Lounge Avenue",
-      "subtitle": "Ambient, Chill",
-      "imageUrl": "",
-      "streamUrl": "http://arlandria.go.ro:8000/lounge",
-      "location": "Romania",
-      "genre": "Ambient",
-      "countryCode": "RO",
-      "language": "romanian",
-      "clickCount": 2,
-      "bitrate": 128
-    },
-    {
       "id": "love_marilena_gala_i_ro_66cd57",
       "title": "Love Marilena Galați",
       "subtitle": "Dance",
@@ -14856,19 +14843,6 @@
       "language": "sing along",
       "clickCount": 3,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_101_ru_abba_8413b8e0",
-      "title": "101.ru ABBA",
-      "subtitle": "Pop, Pop Music",
-      "imageUrl": "",
-      "streamUrl": "http://pub0101.101.ru:8000/stream/pro/aac/64/104?",
-      "location": "The Russian Federation",
-      "genre": "Pop",
-      "countryCode": "RU",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 64
     },
     {
       "id": "101_ru_madonna_ru",
@@ -23172,18 +23146,6 @@
       "streamUrl": "https://live.lofiradio.ru/asmr_mp3_320"
     },
     {
-      "id": "rua_fm_pt_f7043f7a",
-      "title": "RUA FM",
-      "subtitle": "Electric",
-      "location": "Portugal",
-      "genre": "Electric",
-      "countryCode": "PT",
-      "language": "portuguese",
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "https://centova.radio.com.pt/proxy/037?mp=/stream"
-    },
-    {
       "id": "r_dio_elvas_pt_082889b3",
       "title": "Rádio Elvas",
       "subtitle": "Radio",
@@ -25860,18 +25822,6 @@
       "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/mayakfm"
     },
     {
-      "id": "fm_radio_manele_ro_ea4cab3d",
-      "title": "FM Radio Manele",
-      "subtitle": "Manele",
-      "location": "Romania",
-      "genre": "Manele",
-      "countryCode": "RO",
-      "language": "romanian",
-      "clickCount": 10,
-      "bitrate": 128,
-      "streamUrl": "http://a.fmradiomanele.ro:8054/stream"
-    },
-    {
       "id": "radio_zu_ro_878c49bd",
       "title": "Radio ZU",
       "subtitle": "Adult Contemporary",
@@ -25918,18 +25868,6 @@
       "clickCount": 6,
       "bitrate": 192,
       "streamUrl": "https://server.vendaslotus.pt/8024/stream"
-    },
-    {
-      "id": "radio_folclor_ro_6a108776",
-      "title": "Radio Folclor",
-      "subtitle": "Folclor",
-      "location": "Romania",
-      "genre": "Folclor",
-      "countryCode": "RO",
-      "language": "romanian",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://ssl.omegahost.ro/8092/stream"
     },
     {
       "id": "radioplay_colinde_ro_a91692a1",
@@ -26484,18 +26422,6 @@
       "streamUrl": "https://radio.s366.online/api/radio/stream.mp3"
     },
     {
-      "id": "valoare_radio_manele_vechi_ro_f8ae0ed3",
-      "title": "Valoare Radio -Manele Vechi",
-      "subtitle": "Manele",
-      "location": "Romania",
-      "genre": "Manele",
-      "countryCode": "RO",
-      "language": "romania",
-      "clickCount": 31,
-      "bitrate": 128,
-      "streamUrl": "https://ssl.omegahost.ro/8000/stream"
-    },
-    {
       "id": "capital_fm_manele_ro_655cd11f",
       "title": "Capital FM - Manele",
       "subtitle": "Manele",
@@ -26590,6 +26516,30 @@
       "clickCount": 17,
       "bitrate": 192,
       "streamUrl": "https://live.superfm.ro/stream.mp3"
+    },
+    {
+      "id": "101_ru_deep_house_ru_6188ee6b",
+      "title": "101.ru - Deep House",
+      "subtitle": "Deep House",
+      "location": "The Russian Federation",
+      "genre": "Deep House",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 26,
+      "bitrate": 0,
+      "streamUrl": "https://pub0101.101.ru/stream/trust/mp3/128/173"
+    },
+    {
+      "id": "smooth_fm_pt_feff418a",
+      "title": "Smooth FM",
+      "subtitle": "Blues",
+      "location": "Portugal",
+      "genre": "Blues",
+      "countryCode": "PT",
+      "language": "english",
+      "clickCount": 25,
+      "bitrate": 128,
+      "streamUrl": "https://stream-icy.bauermedia.pt/smooth.mp3"
     }
   ]
 }

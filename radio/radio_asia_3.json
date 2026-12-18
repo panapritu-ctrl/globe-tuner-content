@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-17T04:43:41Z",
+  "updated": "2026-12-18T04:01:18Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -10127,19 +10127,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_station_4a3ee109",
-      "title": "台北流行音樂廣播",
-      "subtitle": "Music",
-      "imageUrl": "https://cooltv.top/logo/popradio.webp",
-      "streamUrl": "http://202.39.43.67:1935/live/RA000080/chunklist.m3u8",
-      "location": "Taiwan, Republic Of China",
-      "genre": "Music",
-      "countryCode": "TW",
-      "language": "chinese",
-      "clickCount": 9,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_station_72062acd",
       "title": "台南建國廣播公司",
       "subtitle": "Radio",
@@ -11968,18 +11955,6 @@
       "clickCount": 6,
       "bitrate": 0,
       "streamUrl": "https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am855/chunklist.m3u8"
-    },
-    {
-      "id": "love_radio_davao_ph_c2ef42b0",
-      "title": "Love Radio Davao",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 96,
-      "streamUrl": "http://148.251.43.149:8227/stream"
     },
     {
       "id": "fm_100_pakistan_hyderabad_pk_f3189063",
@@ -16938,18 +16913,6 @@
       "streamUrl": "https://stream.zeno.fm/8na18w2mcq8uv"
     },
     {
-      "id": "bcc_country_network_tw_c154deae",
-      "title": "BCC Country Network",
-      "subtitle": "Far-East",
-      "location": "Taiwan, Republic Of China",
-      "genre": "Far-East",
-      "countryCode": "TW",
-      "language": "chinese",
-      "clickCount": 9,
-      "bitrate": 0,
-      "streamUrl": "https://stream.rcs.revma.com/k6q5h6yy2tzuv"
-    },
-    {
       "id": "radio_pakistan_d_i_khan_mw_711_pk_a1e0c1f0",
       "title": "Radio Pakistan D.I. Khan MW 711",
       "subtitle": "Public Radio",
@@ -18388,6 +18351,66 @@
       "clickCount": 17,
       "bitrate": 3128,
       "streamUrl": "https://cdn-edge.iiptvcdn.com/live_event/smil:a834-75a7-a662-db55-5fa3.smil/playlist.m3u8?null"
+    },
+    {
+      "id": "metro_fm_tr_afa735eb",
+      "title": "Metro FM",
+      "subtitle": "Radio",
+      "location": "Türkiye",
+      "genre": "Radio",
+      "countryCode": "TR",
+      "language": null,
+      "clickCount": 1628,
+      "bitrate": 64,
+      "streamUrl": "http://25503.live.streamtheworld.com/METRO_FMAAC_SC"
+    },
+    {
+      "id": "bcc_country_network_tw_c154deae",
+      "title": "BCC Country Network",
+      "subtitle": "Far-East",
+      "location": "Taiwan, Republic Of China",
+      "genre": "Far-East",
+      "countryCode": "TW",
+      "language": "chinese",
+      "clickCount": 77,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/k6q5h6yy2tzuv"
+    },
+    {
+      "id": "love_radio_davao_ph_92ef4062",
+      "title": "Love Radio Davao",
+      "subtitle": "Radio",
+      "location": "The Philippines",
+      "genre": "Radio",
+      "countryCode": "PH",
+      "language": null,
+      "clickCount": 58,
+      "bitrate": 96,
+      "streamUrl": "http://46.4.40.213:8227/stream"
+    },
+    {
+      "id": "station_ps_031b78f5",
+      "title": "إذاعة القرآن الكريم",
+      "subtitle": "القرآن الكريم والبرامج الإيمانية",
+      "location": "State Of Palestine",
+      "genre": "القرآن الكريم والبرامج الإيمانية",
+      "countryCode": "PS",
+      "language": "arabic",
+      "clickCount": 42,
+      "bitrate": 128,
+      "streamUrl": "https://live.atyaf.co/listen/shabab/stream"
+    },
+    {
+      "id": "radyo_7_ferdi_m_sl_m_orhan_tr_7103ba55",
+      "title": "Radyo 7 Ferdi Müslüm Orhan",
+      "subtitle": "Arabesk",
+      "location": "Türkiye",
+      "genre": "Arabesk",
+      "countryCode": "TR",
+      "language": "türkisch",
+      "clickCount": 23,
+      "bitrate": 64,
+      "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8"
     }
   ]
 }
