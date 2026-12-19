@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-18T04:01:18Z",
+  "updated": "2026-12-19T03:55:44Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -16993,15 +16993,6 @@
       "bitrate": 320
     },
     {
-      "id": "discovertranceradio_mp3_hq_stereo_192kbi_ru_9618a7",
-      "title": "DiscoverTranceRadio (MP3 HQ stereo 192kBit/s)",
-      "subtitle": "Dance",
-      "location": "The Russian Federation",
-      "genre": "Dance",
-      "countryCode": "RU",
-      "streamUrl": "http://finland.discovertrance.com:8113//"
-    },
-    {
       "id": "rb2_django_manouche_b2dafa6d",
       "title": "Django Manouche",
       "subtitle": "Radio",
@@ -20648,18 +20639,6 @@
       "clickCount": 3,
       "bitrate": 192,
       "streamUrl": "https://play.nicecream.fm/blue.aac"
-    },
-    {
-      "id": "radio_re_ntregirea_ro_c50257c9",
-      "title": "Radio Reîntregirea",
-      "subtitle": "Religious",
-      "location": "Romania",
-      "genre": "Religious",
-      "countryCode": "RO",
-      "language": "romanian",
-      "clickCount": 3,
-      "bitrate": 0,
-      "streamUrl": "https://live.reintregirea.ro/"
     },
     {
       "id": "radio_vladimirci_rs_e53d30d0",
@@ -24658,18 +24637,6 @@
       "streamUrl": "https://live.radioclasic.com/listen/radio_clasic_popular/live.mp3"
     },
     {
-      "id": "radio_romanian_dance_ro_0f06e4ce",
-      "title": "Radio Romanian Dance",
-      "subtitle": "Radio",
-      "location": "Romania",
-      "genre": "Radio",
-      "countryCode": "RO",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 64,
-      "streamUrl": "https://asculta.radioromanian.net:8100/;?type=http&nocache=1741201580?x=1741201587896"
-    },
-    {
       "id": "r_dio_flux_pt_a33b427b",
       "title": "Rádio FLUX",
       "subtitle": "Pop",
@@ -25714,18 +25681,6 @@
       "streamUrl": "https://get-radio.sipout.ai/stream/house.mp3"
     },
     {
-      "id": "station_ru_cbe3c545",
-      "title": "Маруся ФМ",
-      "subtitle": "Танцевальная Музыка",
-      "location": "The Russian Federation",
-      "genre": "Танцевальная Музыка",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 55,
-      "bitrate": 128,
-      "streamUrl": "https://listen.vdfm.ru:8000/marusya"
-    },
-    {
       "id": "r_dio_regional_vila_real_pt_4e17d6bb",
       "title": "Rádio Regional - Vila Real",
       "subtitle": "Hits",
@@ -25808,18 +25763,6 @@
       "clickCount": 8,
       "bitrate": 0,
       "streamUrl": "https://get-radio.sipout.ai/stream/synth.mp3"
-    },
-    {
-      "id": "station_ru_8fac4c8f",
-      "title": "Радио \"Маяк\"",
-      "subtitle": "Radio",
-      "location": "The Russian Federation",
-      "genre": "Radio",
-      "countryCode": "RU",
-      "language": "язык: русский",
-      "clickCount": 23,
-      "bitrate": 320,
-      "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/mayakfm"
     },
     {
       "id": "radio_zu_ro_878c49bd",
@@ -26540,6 +26483,78 @@
       "clickCount": 25,
       "bitrate": 128,
       "streamUrl": "https://stream-icy.bauermedia.pt/smooth.mp3"
+    },
+    {
+      "id": "station_ru_cbe3c545",
+      "title": "Маруся ФМ",
+      "subtitle": "Танцевальная Музыка",
+      "location": "The Russian Federation",
+      "genre": "Танцевальная Музыка",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 107,
+      "bitrate": 128,
+      "streamUrl": "https://listen.vdfm.ru:8000/marusya"
+    },
+    {
+      "id": "radio_folclor_ro_6a108776",
+      "title": "Radio Folclor",
+      "subtitle": "Folclor",
+      "location": "Romania",
+      "genre": "Folclor",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 27,
+      "bitrate": 128,
+      "streamUrl": "https://ssl.omegahost.ro/8092/stream"
+    },
+    {
+      "id": "adn_fm_ro_d77270fb",
+      "title": "ADN FM",
+      "subtitle": "Balkan",
+      "location": "Romania",
+      "genre": "Balkan",
+      "countryCode": "RO",
+      "language": "english",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://s5.citrus3.com:8828/stream"
+    },
+    {
+      "id": "fm_radio_manele_ro_ea4cab3d",
+      "title": "FM Radio Manele",
+      "subtitle": "Manele",
+      "location": "Romania",
+      "genre": "Manele",
+      "countryCode": "RO",
+      "language": "romanian",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "http://a.fmradiomanele.ro:8054/stream"
+    },
+    {
+      "id": "valoare_radio_manele_vechi_ro_f8ae0ed3",
+      "title": "Valoare Radio -Manele Vechi",
+      "subtitle": "Manele",
+      "location": "Romania",
+      "genre": "Manele",
+      "countryCode": "RO",
+      "language": "romania",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://ssl.omegahost.ro/8000/stream"
+    },
+    {
+      "id": "station_ru_ec57d9a7",
+      "title": "Радио Благовещение",
+      "subtitle": "Christian",
+      "location": "The Russian Federation",
+      "genre": "Christian",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://radio-blagoveshchenie.ru:10005/stream"
     }
   ]
 }

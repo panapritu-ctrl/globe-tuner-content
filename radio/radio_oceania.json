@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-18T04:01:18Z",
+  "updated": "2026-12-19T03:55:44Z",
   "region": "oceania",
   "stations": [
     {
@@ -14747,18 +14747,6 @@
       "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localnewcastle.m3u8?source=web"
     },
     {
-      "id": "only_mozart_au_5be42bce",
-      "title": "Only Mozart",
-      "subtitle": "Classical",
-      "location": "Australia",
-      "genre": "Classical",
-      "countryCode": "AU",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER10"
-    },
-    {
       "id": "australian_digital_radio_network_the_spice_girls_mp3_au_78584bb3",
       "title": "Australian Digital Radio Network - The Spice Girls (MP3)",
       "subtitle": "The Spice Girls",
@@ -15069,18 +15057,6 @@
       "clickCount": 4,
       "bitrate": 115,
       "streamUrl": "https://streaming.abc-cdn.net.au/audio/hls/localeyre.m3u8?source=web"
-    },
-    {
-      "id": "australian_digital_radio_network_iron_maiden_mp3_au_d2f85d57",
-      "title": "Australian Digital Radio Network - Iron Maiden (MP3)",
-      "subtitle": "Iron Maiden",
-      "location": "Australia",
-      "genre": "Iron Maiden",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER174"
     },
     {
       "id": "v1_radio_au_425f5c2a",
@@ -16221,6 +16197,18 @@
       "clickCount": 25,
       "bitrate": 320,
       "streamUrl": "https://www.miblradio.com.au/mibl3"
+    },
+    {
+      "id": "station_au_35a2664f",
+      "title": "新西兰中文广播电台",
+      "subtitle": "Full Service",
+      "location": "Australia",
+      "genre": "Full Service",
+      "countryCode": "AU",
+      "language": "chinese",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://proxy.breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fs26.myradiostream.com%3A20274%2Flisten.mp3"
     }
   ]
 }
