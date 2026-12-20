@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-19T03:55:43Z",
+  "updated": "2026-12-20T03:43:49Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -886,19 +886,6 @@
       "language": "english",
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_play_radio_valencia_f2983c4c",
-      "title": "Play Radio Valencia",
-      "subtitle": "Radio",
-      "imageUrl": "https://playradiovalencia.es/wp-content/uploads/2023/07/cropped-PLAY-RADIO_Logo-02-192x192.png",
-      "streamUrl": "https://radio1.serviciosderadio.com/listen/playradio/web.mp3",
-      "location": "País Valencià, Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 1,
-      "bitrate": 192
     },
     {
       "id": "rb2_play_trance_radio_main_channel_high_qual_44cbb7f5",
@@ -28630,18 +28617,6 @@
       "streamUrl": "https://s2.we4stream.com/listen/loca_drum__bass/live"
     },
     {
-      "id": "france24_arabic_fr_a2a63f6f",
-      "title": "France24 arabic",
-      "subtitle": "News",
-      "location": "France",
-      "genre": "News",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 1095,
-      "streamUrl": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
-    },
-    {
       "id": "catalunya_r_dio_exclusiu_es_13ca65c8",
       "title": "Catalunya Ràdio Exclusiu",
       "subtitle": "Cataluña",
@@ -29744,6 +29719,42 @@
       "clickCount": 8,
       "bitrate": 320,
       "streamUrl": "https://radio.radio-sofa.com/listen/radio_sofa/radio.mp3"
+    },
+    {
+      "id": "popjoulu_jouluradio_fi_35030d47",
+      "title": "PopJoulu (Jouluradio)",
+      "subtitle": "Christmas",
+      "location": "Finland",
+      "genre": "Christmas",
+      "countryCode": "FI",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 137,
+      "streamUrl": "https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8"
+    },
+    {
+      "id": "france24_arabic_fr_a2a63f6f",
+      "title": "France24 arabic",
+      "subtitle": "News",
+      "location": "France",
+      "genre": "News",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 1095,
+      "streamUrl": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
+    },
+    {
+      "id": "vertige_radio_no_l_fr_fce79ddc",
+      "title": "Vertige Radio Noël",
+      "subtitle": "Pop",
+      "location": "France",
+      "genre": "Pop",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 10,
+      "bitrate": 320,
+      "streamUrl": "https://stream10.vestaradio.com/Vertige-Noel?_r=b7ls0gdm&_t=1797669489183"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-19T03:55:44Z",
+  "updated": "2026-12-20T03:43:49Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -7466,15 +7466,6 @@
       "language": "english",
       "clickCount": 0,
       "bitrate": 277
-    },
-    {
-      "id": "power_pop_tr_fb1fd3",
-      "title": "Power POP",
-      "subtitle": "00S",
-      "location": "Türkiye",
-      "genre": "Pop",
-      "countryCode": "TR",
-      "streamUrl": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8"
     },
     {
       "id": "rb2_power_r_b_hip_hop_25cf80e1",
@@ -17189,18 +17180,6 @@
       "streamUrl": "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
     },
     {
-      "id": "heart_fm_92_7mhz_cdo_city_ph_403fa093",
-      "title": "Heart FM 92.7Mhz CDO City",
-      "subtitle": "Radio",
-      "location": "The Philippines",
-      "genre": "Radio",
-      "countryCode": "PH",
-      "language": null,
-      "clickCount": 11,
-      "bitrate": 64,
-      "streamUrl": "https://us1.amfmph.com/ssl/heartfmcdo?mp=/stream&1679730513324"
-    },
-    {
       "id": "radyo_tatl_ses_tr_17e4537e",
       "title": "Radyo Tatlıses",
       "subtitle": "Rest-Europe",
@@ -18399,6 +18378,42 @@
       "clickCount": 9,
       "bitrate": 64,
       "streamUrl": "https://27783.live.streamtheworld.com/JOY_TURK_SC"
+    },
+    {
+      "id": "station_tw_32315e6d",
+      "title": "台北流行音樂廣播",
+      "subtitle": "Music",
+      "location": "Taiwan, Republic Of China",
+      "genre": "Music",
+      "countryCode": "TW",
+      "language": "chinese",
+      "clickCount": 168,
+      "bitrate": 0,
+      "streamUrl": "http://202.39.43.67:1935/live/RA000080/chunklist.m3u8"
+    },
+    {
+      "id": "aan_fm_radio_91_60_khanewal_pk_1d717ec2",
+      "title": "AAN FM Radio 91.60 Khanewal",
+      "subtitle": "1. Pakistan 2. Khanewal 3. Aan Fm 4. Urdu 5. Saraiki 6. Punjabi 7. Music 8. Entertainment 9. News 10. Talk 11. Fm Radio 12. Pakistani Radio 13. Internet Radio",
+      "location": "Pakistan",
+      "genre": "1. Pakistan 2. Khanewal 3. Aan Fm 4. Urdu 5. Saraiki 6. Punjabi 7. Music 8. Entertainment 9. News 10. Talk 11. Fm Radio 12. Pakistani Radio 13. Internet Radio",
+      "countryCode": "PK",
+      "language": "urdu/punjabi/seraiki",
+      "clickCount": 27,
+      "bitrate": 64,
+      "streamUrl": "http://fusion.shoutca.st:8266/stream"
+    },
+    {
+      "id": "sachal_sport_live_pk_eb45c79d",
+      "title": "SACHAL sport live",
+      "subtitle": "Sport New",
+      "location": "Pakistan",
+      "genre": "Sport New",
+      "countryCode": "PK",
+      "language": null,
+      "clickCount": 16,
+      "bitrate": 32,
+      "streamUrl": "http://167.114.131.90:2758/stream"
     }
   ]
 }

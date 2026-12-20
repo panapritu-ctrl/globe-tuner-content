@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-19T03:55:44Z",
+  "updated": "2026-12-20T03:43:49Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -35342,18 +35342,6 @@
       "streamUrl": "https://maxdance.stream.laut.fm/maxdance"
     },
     {
-      "id": "radio_grammo_de_95190489",
-      "title": "Radio Grammo",
-      "subtitle": "Community",
-      "location": "Germany",
-      "genre": "Community",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 13,
-      "bitrate": 192,
-      "streamUrl": "https://icecast.multhielemedia.de/radio/8060/grammo"
-    },
-    {
       "id": "radio_mixtape_90er_de_19121808",
       "title": "Radio Mixtape - 90er",
       "subtitle": "1990S",
@@ -36756,6 +36744,30 @@
       "clickCount": 9,
       "bitrate": 128,
       "streamUrl": "http://segenswelle.de:8000/deutsch"
+    },
+    {
+      "id": "radio_kolding_dk_7b2f42fe",
+      "title": "Radio Kolding",
+      "subtitle": "Denmark",
+      "location": "Denmark",
+      "genre": "Denmark",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 14,
+      "bitrate": 192,
+      "streamUrl": "https://s4.radio.co/sf3f766dec/listen"
+    },
+    {
+      "id": "schooltools_flute_de_90664428",
+      "title": "Schooltools Flute",
+      "subtitle": "Flute",
+      "location": "Germany",
+      "genre": "Flute",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://schooltools.stream.laut.fm/schooltools"
     }
   ]
 }
