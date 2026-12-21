@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-20T03:43:21Z",
+  "updated": "2026-12-21T04:03:22Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -3535,19 +3535,6 @@
       "language": "bosnian",
       "clickCount": 1,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_moj_radio_e62438ca",
-      "title": "Moj Radio",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://webtvstream.bhtelecom.ba/moj_radio.m3u8",
-      "location": "Bosnia And Herzegovina",
-      "genre": "Radio",
-      "countryCode": "BA",
-      "language": "bosnian",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb_nes_radio_961d8f65",
@@ -17362,15 +17349,6 @@
       "countryCode": "DE"
     },
     {
-      "id": "0_n_indie_on_radio_de_51895b",
-      "title": "- 0 N - Indie on Radio",
-      "subtitle": "Alternative",
-      "location": "Bayern, Germany",
-      "genre": "Hip Hop",
-      "countryCode": "DE",
-      "streamUrl": "https://0n-indie.radionetz.de/0n-indie.mp3"
-    },
-    {
       "id": "0_n_jazz_on_radio_de_0fa1bf",
       "title": "- 0 N - Jazz on Radio",
       "subtitle": "Jazz",
@@ -17502,19 +17480,6 @@
       "countryCode": "DE"
     },
     {
-      "id": "rb2_0_n_rock_on_radio_1bf09691",
-      "title": "- 0 N - Rock on Radio",
-      "subtitle": "Alternative, Classic Rock",
-      "imageUrl": "https://www.0nradio.com/logos/0n-rock_600x600.jpg",
-      "streamUrl": "https://0n-rock.radionetz.de/0n-rock.mp3",
-      "location": "Bayern, Germany",
-      "genre": "Alternative",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 2,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_0_n_schlager_gold_on_radio_d218a93a",
       "title": "- 0 N - Schlager Gold on Radio",
       "subtitle": "50Er, 50S",
@@ -17526,19 +17491,6 @@
       "language": "german",
       "clickCount": 2,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_0_n_schlager_kult_on_radio_23495167",
-      "title": "- 0 N - Schlager Kult on Radio",
-      "subtitle": "Oldies, Schlager",
-      "imageUrl": "https://www.0nradio.com/logos/0n-schlager-kult_600x600.jpg",
-      "streamUrl": "https://0n-schlagerkult.radionetz.de/0n-schlagerkult.mp3",
-      "location": "Bayern, Germany",
-      "genre": "Oldies",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 2,
-      "bitrate": 128
     },
     {
       "id": "rb2_0_n_schlager_on_radio_b09bd12d",
@@ -29764,18 +29716,6 @@
       "streamUrl": "https://s35.derstream.net/reeperbahn-ch2.mp3"
     },
     {
-      "id": "radio_kesarevo_bg_aefafda0",
-      "title": "radio kesarevo",
-      "subtitle": "Radio",
-      "location": "Bulgaria",
-      "genre": "Radio",
-      "countryCode": "BG",
-      "language": "bulgaria",
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "https://ssl22.radyotelekom.com/8136/stream"
-    },
-    {
       "id": "radio_bella_bg_29939262",
       "title": "Radio Bella",
       "subtitle": "Local Radio",
@@ -36458,6 +36398,66 @@
       "clickCount": 8,
       "bitrate": 128,
       "streamUrl": "https://rt.radioslovo.net:4135/stream"
+    },
+    {
+      "id": "r1_melodic_dubstep_bg_b768f504",
+      "title": "R1 Melodic Dubstep",
+      "subtitle": "Bg",
+      "location": "Bulgaria",
+      "genre": "Bg",
+      "countryCode": "BG",
+      "language": "bulgarian",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/xcaubmtj5dquv"
+    },
+    {
+      "id": "0_n_rock_on_radio_de_0992e282",
+      "title": "- 0 N - Rock on Radio",
+      "subtitle": "Alternative",
+      "location": "Germany",
+      "genre": "Alternative",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://0n-rock.radionetz.de/0n-rock.mp3"
+    },
+    {
+      "id": "stanice_hv_zda_cz_acc5fcc7",
+      "title": "Stanice Hvězda",
+      "subtitle": "Oldies",
+      "location": "Czechia",
+      "genre": "Oldies",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://live.hvezda.info/"
+    },
+    {
+      "id": "bg_metal_radio_bg_42a2a7f1",
+      "title": "BG Metal Radio",
+      "subtitle": "Bg",
+      "location": "Bulgaria",
+      "genre": "Bg",
+      "countryCode": "BG",
+      "language": "bulgarian",
+      "clickCount": 10,
+      "bitrate": 96,
+      "streamUrl": "https://stream.zeno.fm/f9hky6qs6s8uv"
+    },
+    {
+      "id": "hitradiortl_vogtland_de_b8fa20c1",
+      "title": "HitradioRTL Vogtland",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://edge11.radio.hitradio-rtl.de/hrrtl-vogtland?aggregator=redirect"
     }
   ]
 }

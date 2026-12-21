@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-20T03:43:49Z",
+  "updated": "2026-12-21T04:03:22Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -4094,19 +4094,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_red_80s_0c6cf1ba",
-      "title": "Red 80s",
-      "subtitle": "80S, Adult Hits",
-      "imageUrl": "https://mmo.aiircdn.com/342/5e57ce157389c.png",
-      "streamUrl": "https://n05a-eu.rcs.revma.com/40uryq80ubuvv?rj-ttl=5&rj-tok=AAABnOjqRgEAESnKWr05BOFxAg&_=477903",
-      "location": "Athens, Greece",
-      "genre": "80S",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128
     },
     {
       "id": "red_96_3_gr_2082b7",
@@ -19668,19 +19655,6 @@
       "bitrate": 96
     },
     {
-      "id": "rb2_monkey_s_radio_450bbb65",
-      "title": "Monkey's Radio",
-      "subtitle": "Club Dance, Edm",
-      "imageUrl": "",
-      "streamUrl": "https://nr12.newradio.it:8718/stream",
-      "location": "Liguria, Italy",
-      "genre": "Club Dance",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_motostorie_07ad1db1",
       "title": "MotoStorie",
       "subtitle": "Latino, Pop",
@@ -25729,18 +25703,6 @@
       "streamUrl": "https://stream.laut.fm/soloanni80"
     },
     {
-      "id": "clubflashh_radio_hu_76d6934a",
-      "title": "CLUBFLASHH RADIO",
-      "subtitle": "Dance",
-      "location": "Hungary",
-      "genre": "Dance",
-      "countryCode": "HU",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 320,
-      "streamUrl": "https://clubflashh.streammachine.co.uk/stream/clubflashh"
-    },
-    {
       "id": "radio_futura_station_it_82f0b68b",
       "title": "Radio Futura Station",
       "subtitle": "Radio",
@@ -28249,18 +28211,6 @@
       "streamUrl": "https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8"
     },
     {
-      "id": "radio_yes_it_58f8b6a4",
-      "title": "Radio YES",
-      "subtitle": "Music",
-      "location": "Italy",
-      "genre": "Music",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 12,
-      "bitrate": 0,
-      "streamUrl": "https://stream1.aswifi.it/radioyes/live/index.m3u8"
-    },
-    {
       "id": "love_fm_gr_gr_889bb3a9",
       "title": "Love FM GR",
       "subtitle": "Greek Music",
@@ -29303,6 +29253,102 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "https://icast.connectmedia.hu/5241/live.mp3"
+    },
+    {
+      "id": "italo_sound_radio_it_4f3b3038",
+      "title": "Italo Sound Radio",
+      "subtitle": "Dance",
+      "location": "Italy",
+      "genre": "Dance",
+      "countryCode": "IT",
+      "language": "english",
+      "clickCount": 24,
+      "bitrate": 192,
+      "streamUrl": "http://stream.italosound.com:8000/italosound"
+    },
+    {
+      "id": "this_is_dungeon_ie_33de3ec7",
+      "title": "This-is-Dungeon",
+      "subtitle": "Ambient",
+      "location": "Ireland",
+      "genre": "Ambient",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://radio.this-is-dungeon.com/dungeon.mp3"
+    },
+    {
+      "id": "laza_r_di_live_hu_9794431d",
+      "title": "Laza Rádió - Live",
+      "subtitle": "Central-Europe",
+      "location": "Hungary",
+      "genre": "Central-Europe",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://stream.lazaradio.com/live.mp3"
+    },
+    {
+      "id": "redrock_ie_f7b47d91",
+      "title": "Redrock",
+      "subtitle": "Ie",
+      "location": "Ireland",
+      "genre": "Ie",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 48,
+      "streamUrl": "https://stream.zeno.fm/6wkae5vugtzuv"
+    },
+    {
+      "id": "makedonia_1386_gr_31c36dcb",
+      "title": "Makedonia 1386",
+      "subtitle": "Greek Folk",
+      "location": "Greece",
+      "genre": "Greek Folk",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 11,
+      "bitrate": 256,
+      "streamUrl": "https://webinternetradio.eu:48238/"
+    },
+    {
+      "id": "radiolina_it_9221d819",
+      "title": "Radiolina",
+      "subtitle": "Radio",
+      "location": "Italy",
+      "genre": "Radio",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://streaming.shoutcast.com/radiolina"
+    },
+    {
+      "id": "studio_15_stradbally_ie_2aa12440",
+      "title": "Studio 15 - Stradbally",
+      "subtitle": "Ie",
+      "location": "Ireland",
+      "genre": "Ie",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://stream.zeno.fm/ny52cgqpdg8uv"
+    },
+    {
+      "id": "rtl_102_5_mobile_48kbps_it_b718dd99",
+      "title": "RTL 102.5 [Mobile 48kbps]",
+      "subtitle": "Radio",
+      "location": "Italy",
+      "genre": "Radio",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 10,
+      "bitrate": 96,
+      "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025_48.aac"
     }
   ]
 }

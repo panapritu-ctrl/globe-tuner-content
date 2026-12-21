@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-20T03:43:49Z",
+  "updated": "2026-12-21T04:03:22Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -14341,19 +14341,6 @@
       "bitrate": 96
     },
     {
-      "id": "rb2_radio_umadinac_acf5ee7c",
-      "title": "Radio Šumadinac",
-      "subtitle": "Zabavna - Narodna",
-      "imageUrl": "",
-      "streamUrl": "https://media.srb-streaming.com/stream/radio-sumadinac-uzivo",
-      "location": "Serbia",
-      "genre": "Zabavna - Narodna",
-      "countryCode": "RS",
-      "language": "serbian",
-      "clickCount": 1,
-      "bitrate": 64
-    },
-    {
       "id": "rb2_radio_umadinac_ju_ni_vetar_824327cd",
       "title": "Radio Šumadinac Južni Vetar",
       "subtitle": "Narodna - Folk",
@@ -25618,18 +25605,6 @@
       "streamUrl": "https://nl.digitalrm.pt:8206/stream"
     },
     {
-      "id": "radio_istocnik_rs_0800a1e2",
-      "title": "Radio Istocnik",
-      "subtitle": "Orthodox Church",
-      "location": "Serbia",
-      "genre": "Orthodox Church",
-      "countryCode": "RS",
-      "language": "serbian",
-      "clickCount": 9,
-      "bitrate": 0,
-      "streamUrl": "https://streaming.shoutcast.com/radioistocnik-"
-    },
-    {
       "id": "get_radio_ru_18f329b8",
       "title": "get.radio — Хаус",
       "subtitle": "House",
@@ -26624,6 +26599,78 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "https://radio.sonicpanel.ro:9958/stream"
+    },
+    {
+      "id": "rock_fm_heavy_ru_9b79c308",
+      "title": "ROCK FM,HEAVY",
+      "subtitle": "Rock",
+      "location": "The Russian Federation",
+      "genre": "Rock",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "http://jfm1.hostingradio.ru:14536/metal.mp3"
+    },
+    {
+      "id": "turowsky_radio_pl_f43a61bb",
+      "title": "TUROWSKY RADIO",
+      "subtitle": "Afro House",
+      "location": "Poland",
+      "genre": "Afro House",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://stream.turowsky.com/studio.mp3"
+    },
+    {
+      "id": "gta_iv_radio_broker_gtaradio_net_ru_53c2a5da",
+      "title": "[GTA IV] Radio Broker [GTARadio.net]",
+      "subtitle": "Rock",
+      "location": "The Russian Federation",
+      "genre": "Rock",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://audio.gtaradio.net/4/dance_rock"
+    },
+    {
+      "id": "radyoga_pl_a71e2ea2",
+      "title": "Radyoga",
+      "subtitle": "Central-Europe",
+      "location": "Poland",
+      "genre": "Central-Europe",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://listen.radioking.com/radio/32726/stream/68873"
+    },
+    {
+      "id": "rocksteady_lovers_rock_caprice_radio_ru_eb285f17",
+      "title": "Rocksteady / Lovers Rock - Caprice Radio",
+      "subtitle": "Lovers Rock",
+      "location": "The Russian Federation",
+      "genre": "Lovers Rock",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 320,
+      "streamUrl": "http://79.120.39.202:8000/rocksteady"
+    },
+    {
+      "id": "radio_caprice_folk_black_metal_ru_45eafdfd",
+      "title": "Radio Caprice - Folk Black Metal",
+      "subtitle": "Black Metal",
+      "location": "The Russian Federation",
+      "genre": "Black Metal",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 48,
+      "streamUrl": "http://79.120.12.130:8002/folkblackmet"
     }
   ]
 }
