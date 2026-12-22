@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-21T04:03:22Z",
+  "updated": "2026-12-22T05:37:49Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -5823,19 +5823,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_true_story_102_8_68c84746",
-      "title": "True Story 102.8",
-      "subtitle": "News Talk, Pop",
-      "imageUrl": "https://resources.live24.gr/resources/images/stations/f16907df-9d0a-4752-a640-5e696175aa15.jpeg",
-      "streamUrl": "https://sp1.19cloudsnetwork.gr/8040/stream",
-      "location": "Ptolemaida, Greece",
-      "genre": "News Talk",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 0,
-      "bitrate": 320
-    },
-    {
       "id": "rb2_tyflos_gr_0349d5c7",
       "title": "Tyflos GR",
       "subtitle": "Greek Music",
@@ -7624,19 +7611,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_station_063b9993",
-      "title": "Ενημέρωση Κατερίνη",
-      "subtitle": "Folk, Greek",
-      "imageUrl": "https://www.facebook.com/favicon.ico",
-      "streamUrl": "http://eco.onestreaming.com:8075/stream?type=http&nocache=23463",
-      "location": "Katerini, Greece",
-      "genre": "Folk",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_94_11455d09",
       "title": "Επικοινωνία 94",
       "subtitle": "Greek Music, News",
@@ -7856,19 +7830,6 @@
       "language": "greek",
       "clickCount": 0,
       "bitrate": 80
-    },
-    {
-      "id": "rb2_102_1_daceff3e",
-      "title": "Θαλασσόλυκος 102.1",
-      "subtitle": "Folk, Greek",
-      "imageUrl": "https://www.facebook.com/favicon.ico",
-      "streamUrl": "http://sc2.streamwithq.com:8130/;",
-      "location": "Evros, Greece",
-      "genre": "Folk",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 192
     },
     {
       "id": "rb2_96_91fb5d11",
@@ -8474,19 +8435,6 @@
       "genre": "Greek",
       "countryCode": "GR",
       "language": "greek",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_88_7f621813",
-      "title": "Μελωδία 88",
-      "subtitle": "Greek Music",
-      "imageUrl": "https://resources.live24.gr/resources/images/stations/28753a17-28e8-45ac-a222-7f4436b30a8a.jpg",
-      "streamUrl": "https://sp1.19cloudsnetwork.gr/8002/stream",
-      "location": "Lamia, Greece",
-      "genre": "Greek Music",
-      "countryCode": "GR",
-      "language": null,
       "clickCount": 0,
       "bitrate": 128
     },
@@ -16562,19 +16510,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_todayfm_80s_915bd41e",
-      "title": "TodayFM 80s",
-      "subtitle": "Decades",
-      "imageUrl": "",
-      "streamUrl": "http://stream.audioxi.com/T80",
-      "location": "Ireland",
-      "genre": "Decades",
-      "countryCode": "IE",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 64
-    },
-    {
       "id": "rb2_todayfm_57d37976",
       "title": "TodayFm",
       "subtitle": "Radio",
@@ -17530,15 +17465,6 @@
       "language": "italian",
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "centro_suono_sport_it_961e13",
-      "title": "Centro Suono Sport",
-      "subtitle": "Roma",
-      "location": "Lazio, Italy",
-      "genre": "Sports",
-      "streamUrl": "http://streaming.centrosuono.com:8000/cssport.mp3",
-      "countryCode": "IT"
     },
     {
       "id": "rb2_ciaocomo_radio_b6ffaf5e",
@@ -27059,18 +26985,6 @@
       "streamUrl": "http://str01.fluidstream.net/rtt.mp3"
     },
     {
-      "id": "radio_fiorenza_it_a2021f7b",
-      "title": "Radio Fiorenza",
-      "subtitle": "Bossa Nova",
-      "location": "Italy",
-      "genre": "Bossa Nova",
-      "countryCode": "IT",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 320,
-      "streamUrl": "https://artemis.streamerr.co/listen/radiofiorenza/radio.mp3"
-    },
-    {
       "id": "studio_1_web_radio_gr_37143cae",
       "title": "Studio 1 Web Radio",
       "subtitle": "Greek Folk",
@@ -29349,6 +29263,42 @@
       "clickCount": 10,
       "bitrate": 96,
       "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025_48.aac"
+    },
+    {
+      "id": "radio_conero_it_7e8fd2c2",
+      "title": "Radio Conero",
+      "subtitle": "It",
+      "location": "Italy",
+      "genre": "It",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 15,
+      "bitrate": 96,
+      "streamUrl": "https://ice15.fluidstream.net/conero.aac"
+    },
+    {
+      "id": "ellinikos_radioportal_gr_gr_1662ff01",
+      "title": "ELLINIKOS - radioportal.gr",
+      "subtitle": "Greece",
+      "location": "Greece",
+      "genre": "Greece",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stream.radioportal.gr/radioportal"
+    },
+    {
+      "id": "centro_italia_radio_it_4612a396",
+      "title": "Centro Italia Radio",
+      "subtitle": "90S",
+      "location": "Italy",
+      "genre": "90S",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 10,
+      "bitrate": 320,
+      "streamUrl": "https://stream.radiostationsnetwork.com/listen/centro_italia_radio/radio.mp3"
     }
   ]
 }

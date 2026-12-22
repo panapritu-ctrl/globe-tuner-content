@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-21T04:03:22Z",
+  "updated": "2026-12-22T05:37:49Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -6141,15 +6141,6 @@
       "language": null,
       "clickCount": 2,
       "bitrate": 192
-    },
-    {
-      "id": "100_grosses_t_tes_fr_2a23f5",
-      "title": "100% Grosses Têtes",
-      "subtitle": "Humor",
-      "location": "France",
-      "genre": "Humor",
-      "streamUrl": "https://hls.m6radio.quortex.io/ssairadio/webradio/les-grosses-tetes/short/audio-64000/index.m3u8",
-      "countryCode": "FR"
     },
     {
       "id": "100_pop_new_wave_fr_ed2138",
@@ -28160,18 +28151,6 @@
       "streamUrl": "https://one.cloudstreaming.eu/proxy/europa/stream"
     },
     {
-      "id": "radiobojo_fr_189608b5",
-      "title": "RadioBojo",
-      "subtitle": "Beaujolais",
-      "location": "France",
-      "genre": "Beaujolais",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 14,
-      "bitrate": 128,
-      "streamUrl": "https://flux.radiobojo.fr/radiobojo.mp3"
-    },
-    {
       "id": "marbescop_es_ffeb715a",
       "title": "Marbescop",
       "subtitle": "Costa Del Sol",
@@ -29324,18 +29303,6 @@
       "streamUrl": "https://directes-radio-int.3catdirectes.cat/live-content/catalunya-radio-hls/bitrate_1.m3u8"
     },
     {
-      "id": "radio_fg_dance_fr_0febea62",
-      "title": "Radio FG Dance",
-      "subtitle": "Fr",
-      "location": "France",
-      "genre": "Fr",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 10,
-      "bitrate": 0,
-      "streamUrl": "https://stream.rcs.revma.com/zfad8vm4srhvv"
-    },
-    {
       "id": "cope_murcia_es_79ed0b68",
       "title": "COPE Murcia",
       "subtitle": "Local",
@@ -29754,6 +29721,114 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "https://live.4uradios.com/4ufunkyclassic.mp3?provider=radiobrowser"
+    },
+    {
+      "id": "4u_classic_rock_fr_64273930",
+      "title": "4U Classic Rock",
+      "subtitle": "Classic Rock",
+      "location": "France",
+      "genre": "Classic Rock",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 37,
+      "bitrate": 128,
+      "streamUrl": "https://live.4uradios.com/4uclassicrock.mp3?provider=radiobrowser"
+    },
+    {
+      "id": "hotmix_hip_hop_int_fr_4488588c",
+      "title": "Hotmix Hip Hop INT",
+      "subtitle": "Hip Hop",
+      "location": "France",
+      "genre": "Hip Hop",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 192,
+      "streamUrl": "https://streaming.hotmixradio.com/hotmix-hiphop-en-mp3"
+    },
+    {
+      "id": "europa_fm_tenerife_es_065570df",
+      "title": "Europa Fm Tenerife",
+      "subtitle": "Canarias",
+      "location": "Spain",
+      "genre": "Canarias",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://str1.mediatelekom.net/proxy/europafm1/stream/;"
+    },
+    {
+      "id": "radio_5_rne_es_6942bb65",
+      "title": "Radio 5 RNE",
+      "subtitle": "General",
+      "location": "Spain",
+      "genre": "General",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8"
+    },
+    {
+      "id": "happy_holidays_jouluradio_fi_5149e8d7",
+      "title": "Happy Holidays! (Jouluradio)",
+      "subtitle": "Christmas",
+      "location": "Finland",
+      "genre": "Christmas",
+      "countryCode": "FI",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 137,
+      "streamUrl": "https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8"
+    },
+    {
+      "id": "iroise_fm_fr_84866a15",
+      "title": "Iroise FM",
+      "subtitle": "Fr",
+      "location": "France",
+      "genre": "Fr",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://stric6.streamakaci.com/iroisefm.mp3"
+    },
+    {
+      "id": "fg_yoga_fr_a07a8156",
+      "title": "FG Yoga",
+      "subtitle": "Ambient",
+      "location": "France",
+      "genre": "Ambient",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/xryf0bck5rcwv"
+    },
+    {
+      "id": "radio_dub_s_fr_e44729dc",
+      "title": "Radio Dub's",
+      "subtitle": "Dub",
+      "location": "France",
+      "genre": "Dub",
+      "countryCode": "FR",
+      "language": "anglaise",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://a1.asurahosting.com/listen/radio_dubs/radio.mp3"
+    },
+    {
+      "id": "rfi_monde_fr_b6b188b1",
+      "title": "RFI Monde",
+      "subtitle": "Radio",
+      "location": "France",
+      "genre": "Radio",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 64,
+      "streamUrl": "http://live02.rfi.fr/rfimonde-64.mp3"
     }
   ]
 }

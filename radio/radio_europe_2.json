@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-21T04:02:51Z",
+  "updated": "2026-12-22T05:37:49Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -21569,19 +21569,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_raadio_7_cc242589",
-      "title": "Raadio 7",
-      "subtitle": "Christian",
-      "imageUrl": "",
-      "streamUrl": "https://edge05.cdn.bitflip.ee:8888/R7",
-      "location": "Estonia, Estonia",
-      "genre": "Christian",
-      "countryCode": "EE",
-      "language": "estonian",
-      "clickCount": 0,
-      "bitrate": 256
-    },
-    {
       "id": "raadio_kuku_ee_7288ee",
       "title": "Raadio KUKU",
       "subtitle": "Talk",
@@ -25065,19 +25052,6 @@
       "streamUrl": "https://stream.zenolive.com/rhf9cqkz3yzuv.aac",
       "location": "Spain",
       "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_house_radio_spain_d976826a",
-      "title": "HOUSE Radio Spain",
-      "subtitle": "Club",
-      "imageUrl": "https://www.urbanrevolution.es/wp-content/uploads/2022/10/urban-positivo-cuadrado-512x512-1.png",
-      "streamUrl": "http://house.urbanrevolution.es:8446/houseaac?ver=970478",
-      "location": "Spain",
-      "genre": "Club",
       "countryCode": "ES",
       "language": null,
       "clickCount": 0,
@@ -36314,18 +36288,6 @@
       "streamUrl": "https://listen.radioking.com/radio/404938/stream/457207"
     },
     {
-      "id": "br3_de_0929b2ae",
-      "title": "BR3",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 0,
-      "streamUrl": "https://streams.br.de/bayern3_2.m3u"
-    },
-    {
       "id": "00_s_hits_original_stream_dk_0570a85d",
       "title": "00's Hits (original stream)",
       "subtitle": "2000S",
@@ -36566,18 +36528,6 @@
       "streamUrl": "https://stream.kissfm.de/kissfm/mp3-192"
     },
     {
-      "id": "dr_p4_k_benhavn_aac_dk_b9ea5518",
-      "title": "DR P4 København (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 9,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4kobenhavn/masterab.m3u8"
-    },
-    {
       "id": "retro_radio_jul_dk_652e0815",
       "title": "Retro Radio - JUL",
       "subtitle": "Christmas",
@@ -36768,6 +36718,138 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://schooltools.stream.laut.fm/schooltools"
+    },
+    {
+      "id": "0_n_indie_on_radio_de_480ee8f9",
+      "title": "- 0 N - Indie on Radio",
+      "subtitle": "Alternative",
+      "location": "Germany",
+      "genre": "Alternative",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 107,
+      "bitrate": 128,
+      "streamUrl": "https://0n-indie.radionetz.de/0n-indie.mp3"
+    },
+    {
+      "id": "br3_de_0929b2ae",
+      "title": "BR3",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 15,
+      "bitrate": 0,
+      "streamUrl": "https://streams.br.de/bayern3_2.m3u"
+    },
+    {
+      "id": "dr_p4_k_benhavn_aac_dk_b9ea5518",
+      "title": "DR P4 København (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 14,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4kobenhavn/masterab.m3u8"
+    },
+    {
+      "id": "radio_100_premium_dk_b290dae5",
+      "title": "Radio 100 - Premium",
+      "subtitle": "Denmark",
+      "location": "Denmark",
+      "genre": "Denmark",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 11,
+      "bitrate": 95,
+      "streamUrl": "https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac"
+    },
+    {
+      "id": "music_for_dreams_radio_dk_0709179e",
+      "title": "Music for Dreams Radio",
+      "subtitle": "Belaric",
+      "location": "Denmark",
+      "genre": "Belaric",
+      "countryCode": "DK",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "http://s2.radio.co/s0f2948883/listen"
+    },
+    {
+      "id": "radioeins_192kbit_s_aac_de_e433b7da",
+      "title": "radioeins-192kbit/s-aac",
+      "subtitle": "Cultural",
+      "location": "Germany",
+      "genre": "Cultural",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://radioeins.akamaized.net/hls/live/2016930/rbb_radioeins/192/seglist.m3u8"
+    },
+    {
+      "id": "world_music_radio_wmr_dk_ca14d6c9",
+      "title": "World Music Radio (WMR)",
+      "subtitle": "African Music",
+      "location": "Denmark",
+      "genre": "African Music",
+      "countryCode": "DK",
+      "language": "arabic",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://radioserver.dk/wmr"
+    },
+    {
+      "id": "kiss_fm_sextime_de_381b7b6a",
+      "title": "KISS FM Sextime",
+      "subtitle": "Chill",
+      "location": "Germany",
+      "genre": "Chill",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://stream.kissfm.de/kissfm-sextime/mp3-192/dir-xiph-org/"
+    },
+    {
+      "id": "funky_vibes_fm_dk_0f1c5ae9",
+      "title": "Funky Vibes FM",
+      "subtitle": "Denmark",
+      "location": "Denmark",
+      "genre": "Denmark",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://s4.radio.co/s4902de73b/listen"
+    },
+    {
+      "id": "magic_lumora_radio_dk_24f8fb87",
+      "title": "Magic Lumora Radio",
+      "subtitle": "Ai Music",
+      "location": "Denmark",
+      "genre": "Ai Music",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://streaming.radio.co/sea3f7bae2/listen"
+    },
+    {
+      "id": "dr_p4_trekanten_aac_dk_0ebc0e34",
+      "title": "DR P4 Trekanten (AAC)",
+      "subtitle": "Dr",
+      "location": "Denmark",
+      "genre": "Dr",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 9,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio2.akamaized.net/hls/live/2118698/p4trekanten/masterab.m3u8"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-21T04:03:22Z",
+  "updated": "2026-12-22T05:37:49Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -7445,19 +7445,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_station_8561e5e5",
-      "title": "Дорожное радио Кемерово",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://online2.gkvr.ru:8001/doroznoe_kem_64.aac",
-      "location": "The Russian Federation",
-      "genre": "Radio",
-      "countryCode": "RU",
-      "language": "язык: русский",
-      "clickCount": 0,
-      "bitrate": 64
-    },
-    {
       "id": "rb2_104_2_fm_a0d699e8",
       "title": "Дорожное радио Кингисепп 104.2 FM",
       "subtitle": "47, Kingisepp",
@@ -10713,19 +10700,6 @@
       "language": "russian",
       "clickCount": 2,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_station_a4a7b490",
-      "title": "Радио Олимп",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://online.olimpfm.ru:8000/olimp",
-      "location": "The Russian Federation",
-      "genre": "Radio",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 0,
-      "bitrate": 64
     },
     {
       "id": "rb2_radio_orpheus_98ef07aa",
@@ -26939,18 +26913,6 @@
       "streamUrl": "https://fm02-ice.stream.khz.se/fm02_mp3"
     },
     {
-      "id": "star_fm_107_1_se_792a1e44",
-      "title": "STAR FM 107,1",
-      "subtitle": "Pop",
-      "location": "Sweden",
-      "genre": "Pop",
-      "countryCode": "SE",
-      "language": "swedish",
-      "clickCount": 18,
-      "bitrate": 128,
-      "streamUrl": "https://fm05-ice.stream.khz.se/fm05_mp3"
-    },
-    {
       "id": "sk_rg_rdsradion_se_fa53b217",
       "title": "Skärgårdsradion",
       "subtitle": "Radio",
@@ -27057,6 +27019,30 @@
       "clickCount": 12,
       "bitrate": 320,
       "streamUrl": "https://myradio24.org/beats"
+    },
+    {
+      "id": "high_beam_radio_ua_0b7a0196",
+      "title": "High Beam Radio",
+      "subtitle": "Aor",
+      "location": "Ukraine",
+      "genre": "Aor",
+      "countryCode": "UA",
+      "language": "english",
+      "clickCount": 16,
+      "bitrate": 128,
+      "streamUrl": "https://myradio24.org/highbeam"
+    },
+    {
+      "id": "station_ua_35a6bcf6",
+      "title": "Радіо Гомер (Україна)",
+      "subtitle": "Accessibility",
+      "location": "Ukraine",
+      "genre": "Accessibility",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 10,
+      "bitrate": 96,
+      "streamUrl": "https://radio.homer.in.ua/listen/rh/radio96.aac"
     }
   ]
 }
