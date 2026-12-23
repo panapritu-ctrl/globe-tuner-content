@@ -1,6 +1,6 @@
 {
-  "version": 130,
-  "updated": "2026-12-22T10:05:29Z",
+  "version": 131,
+  "updated": "2026-12-23T09:53:11Z",
   "stations": [
     {
       "id": "80s80s_radio_de_9adaa6e1",
@@ -910,15 +910,6 @@
       "genre": "60Er",
       "streamUrl": "https://edge64.streamonkey.net/fho-schwarzwaldradiolive/stream/mp3?aggregator=smk-m3u-mp3",
       "countryCode": "DE"
-    },
-    {
-      "id": "rfi_xx_c45b78b2",
-      "title": "rfi",
-      "subtitle": "MP3",
-      "location": "",
-      "genre": "Radio",
-      "streamUrl": "http://live02.rfi.fr/rfimonde-32.mp3",
-      "countryCode": ""
     },
     {
       "id": "france_inter_fr_cc4a1cfc",
@@ -12785,15 +12776,6 @@
       "countryCode": "BG"
     },
     {
-      "id": "jason_gould_un_1a2ffdeb",
-      "title": "Jason Gould",
-      "subtitle": "MP3",
-      "location": "Unknown",
-      "genre": "Dance",
-      "streamUrl": "https://smartstream.myautodj.com:8050/stream",
-      "countryCode": "UN"
-    },
-    {
       "id": "somafm_underground_80s_128k_mp3_us_2166c7c2",
       "title": "SomaFM Underground 80s (128k MP3)",
       "subtitle": "MP3",
@@ -15449,24 +15431,6 @@
       "countryCode": "ZA"
     },
     {
-      "id": "fm_rainbow_hyderabad_in_fa0a5308",
-      "title": "FM Rainbow Hyderabad",
-      "subtitle": "UNKNOWN",
-      "location": "Telangāna, India",
-      "genre": "Fm Rainbow",
-      "streamUrl": "https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8",
-      "countryCode": "IN"
-    },
-    {
-      "id": "ran_fm_lk_37fc5deb",
-      "title": "Ran FM",
-      "subtitle": "MP3",
-      "location": "Sri Lanka",
-      "genre": "Entertainment",
-      "streamUrl": "https://a3.asurahosting.com/listen/ranfm/radio.mp3",
-      "countryCode": "LK"
-    },
-    {
       "id": "radio_rom_nia_actualit_i_ro_469dce59",
       "title": "Radio România Actualități",
       "subtitle": "MP3",
@@ -15655,15 +15619,6 @@
       "countryCode": "ES"
     },
     {
-      "id": "asiafm_cn_2462c678",
-      "title": "AsiaFM亚洲经典台",
-      "subtitle": "MP3",
-      "location": "Hong Kong SAR, China",
-      "genre": "Radio",
-      "streamUrl": "https://lhttp.qingting.fm/live/5021912/64k.mp3",
-      "countryCode": "CN"
-    },
-    {
       "id": "metalchet_ru_fb755d5f",
       "title": "METALchet",
       "subtitle": "MP3",
@@ -15761,6 +15716,330 @@
       "genre": "Current Affairs",
       "streamUrl": "http://20043.live.streamtheworld.com/CAPE_TALK_SC",
       "countryCode": "ZA"
+    },
+    {
+      "id": "somafm_christmas_lounge_256k_us_ed5b9719",
+      "title": "SomaFM Christmas Lounge 256k",
+      "subtitle": "MP3",
+      "location": "California, The United States Of America",
+      "genre": "Chillout",
+      "streamUrl": "https://ice4.somafm.com/christmas-256-mp3",
+      "countryCode": "US"
+    },
+    {
+      "id": "absolut_christmas_time_de_ed4da928",
+      "title": "Absolut Christmas Time",
+      "subtitle": "AAC",
+      "location": "Bayern, Germany",
+      "genre": "Christmas",
+      "streamUrl": "https://absolut-christmastime.live-sm.absolutradio.de/absolut-christmastime/stream/aacp",
+      "countryCode": "DE"
+    },
+    {
+      "id": "pal_nostalji_tr_42a3e4fa",
+      "title": "Pal Nostalji",
+      "subtitle": "AAC+",
+      "location": "Ankara, Türkiye",
+      "genre": "Turkish Pop",
+      "streamUrl": "https://moondigitalmaster.radyotvonline.net/palnostalji/playlist.m3u8",
+      "countryCode": "TR"
+    },
+    {
+      "id": "station_ru_341dc7c9",
+      "title": "Советская эстрада",
+      "subtitle": "MP3",
+      "location": "Moskva, The Russian Federation",
+      "genre": "Oldies",
+      "streamUrl": "https://evcast.mediacp.eu:2070/stream",
+      "countryCode": "RU"
+    },
+    {
+      "id": "station_cn_641c0508",
+      "title": "晋城交通广播",
+      "subtitle": "MP3",
+      "location": "Shanxi Sheng, China",
+      "genre": "Traffic",
+      "streamUrl": "https://lhttp.qtfm.cn/live/1189/64k.mp3",
+      "countryCode": "CN"
+    },
+    {
+      "id": "nostalgie_fr_513dd7dc",
+      "title": "Nostalgie",
+      "subtitle": "MP3",
+      "location": "France",
+      "genre": "Oldies",
+      "streamUrl": "https://streaming.nrjaudio.fm/oug7girb92oc?origine=fluxradios",
+      "countryCode": "FR"
+    },
+    {
+      "id": "greatest_hits_radio_gb_07e05480",
+      "title": "Greatest Hits Radio",
+      "subtitle": "MP3",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "70S",
+      "streamUrl": "https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850",
+      "countryCode": "GB"
+    },
+    {
+      "id": "los_40_principales_m_xico_mx_37593eb2",
+      "title": "Los 40 Principales México",
+      "subtitle": "MP3",
+      "location": "Ciudad de México, Mexico",
+      "genre": "Hits",
+      "streamUrl": "http://14843.live.streamtheworld.com/LOS40_MEXICO_SC",
+      "countryCode": "MX"
+    },
+    {
+      "id": "voks_radio_bandung_id_68515141",
+      "title": "Voks Radio Bandung",
+      "subtitle": "AAC",
+      "location": "Jawa Barat, Indonesia",
+      "genre": "Pop",
+      "streamUrl": "http://a7.alhastream.com:4000/radio",
+      "countryCode": "ID"
+    },
+    {
+      "id": "80_hits_barcelona_es_b6afcaac",
+      "title": "80 Hits Barcelona",
+      "subtitle": "MP3",
+      "location": "Barcelona [Barcelona], Spain",
+      "genre": "70S",
+      "streamUrl": "https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22&uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a",
+      "countryCode": "ES"
+    },
+    {
+      "id": "radio_rmf_classic_pl_a9a6aa40",
+      "title": "Radio RMF Classic",
+      "subtitle": "MP3",
+      "location": "Małopolskie, Poland",
+      "genre": "Radio",
+      "streamUrl": "http://195.150.20.5/rmf_classic",
+      "countryCode": "PL"
+    },
+    {
+      "id": "radio_veronica_nl_96f17eac",
+      "title": "Radio Veronica",
+      "subtitle": "MP3",
+      "location": "The Netherlands",
+      "genre": "Pop",
+      "streamUrl": "https://19993.live.streamtheworld.com/VERONICA_SC",
+      "countryCode": "NL"
+    },
+    {
+      "id": "hrt_hr_2_drugi_program_hr_9f95d0eb",
+      "title": "HRT HR 2 - Drugi program",
+      "subtitle": "AAC+",
+      "location": "Croatia",
+      "genre": "Radio",
+      "streamUrl": "http://27783.live.streamtheworld.com/PROGRAM2AAC_SC",
+      "countryCode": "HR"
+    },
+    {
+      "id": "mega_hits_pt_8513dd87",
+      "title": "Mega Hits",
+      "subtitle": "MP3",
+      "location": "Lisboa, Portugal",
+      "genre": "Pop",
+      "streamUrl": "http://25243.live.streamtheworld.com/MEGA_HITS_SC",
+      "countryCode": "PT"
+    },
+    {
+      "id": "vividh_bharati_in_828f3304",
+      "title": "Vividh Bharati",
+      "subtitle": "UNKNOWN",
+      "location": "Mahārāshtra, India",
+      "genre": "Radio",
+      "streamUrl": "https://d3hrxqn1tritdh.cloudfront.net/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8",
+      "countryCode": "IN"
+    },
+    {
+      "id": "chum_tsn_1050_toronto_ca_71410fbb",
+      "title": "CHUM TSN 1050 Toronto",
+      "subtitle": "AAC+",
+      "location": "Ontario, Canada",
+      "genre": "Sports",
+      "streamUrl": "http://26153.live.streamtheworld.com/CHUMAMAAC_SC",
+      "countryCode": "CA"
+    },
+    {
+      "id": "tamil_panpalai_africa_cd_fe6dde68",
+      "title": "Tamil Panpalai Africa",
+      "subtitle": "MP3",
+      "location": "The Democratic Republic Of The Congo",
+      "genre": "Africa",
+      "streamUrl": "https://tamilpanpalai.radioca.st/afr",
+      "countryCode": "CD"
+    },
+    {
+      "id": "badrock_classic_rock_bg_25cef598",
+      "title": "BadRock Classic Rock",
+      "subtitle": "MP3",
+      "location": "Bulgaria",
+      "genre": "Classic Rock",
+      "streamUrl": "https://streams.badrockradio.net/classic-rock?station=badrock-classic-rock",
+      "countryCode": "BG"
+    },
+    {
+      "id": "vibra_bogot_104_9_fm_co_2a602284",
+      "title": "Vibra Bogotá 104.9 FM",
+      "subtitle": "AAC+",
+      "location": "Distrito Capital de Bogotá, Colombia",
+      "genre": "Colombian Music",
+      "streamUrl": "http://24443.live.streamtheworld.com/VIBRAAAC_SC",
+      "countryCode": "CO"
+    },
+    {
+      "id": "rondo_classic_klasu_fi_d63350ae",
+      "title": "Rondo Classic Klasu",
+      "subtitle": "FLAC",
+      "location": "Finland",
+      "genre": "Classical",
+      "streamUrl": "https://iradio.fi/klasu.flac",
+      "countryCode": "FI"
+    },
+    {
+      "id": "mushroom_fm_nz_50a4d7c4",
+      "title": "Mushroom FM",
+      "subtitle": "MP3",
+      "location": "Greater Wellington, New Zealand",
+      "genre": "Radio",
+      "streamUrl": "http://listen.mushroomfm.com/live-plain",
+      "countryCode": "NZ"
+    },
+    {
+      "id": "somafm_christmas_rocks_us_9b647a13",
+      "title": "SomaFM Christmas Rocks!",
+      "subtitle": "MP3",
+      "location": "California, The United States Of America",
+      "genre": "Alternative",
+      "streamUrl": "http://ice2.somafm.com/xmasrocks-128-mp3",
+      "countryCode": "US"
+    },
+    {
+      "id": "radio_bollerwagen_de_ecf63ea0",
+      "title": "Radio Bollerwagen",
+      "subtitle": "MP3",
+      "location": "Bremen, Germany",
+      "genre": "Radio",
+      "streamUrl": "http://player.ffn.de/radiobollerwagen.mp3",
+      "countryCode": "DE"
+    },
+    {
+      "id": "metro_fm_tr_36a59b34",
+      "title": "Metro FM",
+      "subtitle": "AAC+",
+      "location": "Türkiye",
+      "genre": "Radio",
+      "streamUrl": "http://22193.live.streamtheworld.com/METRO_FMAAC_SC",
+      "countryCode": "TR"
+    },
+    {
+      "id": "radio_oldhit_ru_9a8ab782",
+      "title": "Radio OldHit",
+      "subtitle": "AAC",
+      "location": "Moskovskaja oblast', The Russian Federation",
+      "genre": "80S",
+      "streamUrl": "https://oldhit.org:8000/",
+      "countryCode": "RU"
+    },
+    {
+      "id": "hls_cn_2e256958",
+      "title": "北京音乐广播（HLS）",
+      "subtitle": "UNKNOWN",
+      "location": "Beijing Shi, China",
+      "genre": "97.4",
+      "streamUrl": "https://ls-hw.qtfm.cn/live/332/64k.m3u8?format=aac",
+      "countryCode": "CN"
+    },
+    {
+      "id": "rtl_fr_cbf0cdd9",
+      "title": "RTL",
+      "subtitle": "MP3",
+      "location": "France",
+      "genre": "Radio",
+      "streamUrl": "http://icecast.rtl.fr/rtl-1-44-128?listen=webCwsBCggNCQgLDQUGBAcGBg",
+      "countryCode": "FR"
+    },
+    {
+      "id": "xhexa_exa_fm_104_9_fm_mexico_city_df_mx_7af834a7",
+      "title": "XHEXA \"Exa FM\" 104.9 FM Mexico City, DF",
+      "subtitle": "MP3",
+      "location": "Ciudad de México, Mexico",
+      "genre": "Electronica",
+      "streamUrl": "http://26313.live.streamtheworld.com/XHEXA_SC",
+      "countryCode": "MX"
+    },
+    {
+      "id": "hit_fm_es_036ec4dd",
+      "title": "Hit FM",
+      "subtitle": "MP3",
+      "location": "Madrid, Spain",
+      "genre": "Pop",
+      "streamUrl": "https://hitfm.kissfmradio.cires21.com/hitfm.mp3",
+      "countryCode": "ES"
+    },
+    {
+      "id": "rmf_disco_polo_pl_f89fc11f",
+      "title": "RMF Disco polo",
+      "subtitle": "MP3",
+      "location": "Poland",
+      "genre": "Radio",
+      "streamUrl": "http://195.150.20.3/rmf_disco_polo",
+      "countryCode": "PL"
+    },
+    {
+      "id": "golden_oldies_radio_nl_4c280f3f",
+      "title": "Golden Oldies Radio",
+      "subtitle": "MP3",
+      "location": "Zuid-Holland, The Netherlands",
+      "genre": "60Er",
+      "streamUrl": "https://sonic.magicdragon.nl/8022/stream",
+      "countryCode": "NL"
+    },
+    {
+      "id": "cool_coffee_downtempo_radio_ca_674f40be",
+      "title": "Cool Coffee - Downtempo.Radio",
+      "subtitle": "MP3",
+      "location": "Ontario, Canada",
+      "genre": "Ambient",
+      "streamUrl": "https://coffee.coolmusicradio.com/",
+      "countryCode": "CA"
+    },
+    {
+      "id": "radio_bob_livestream_hessen_de_c0dca22e",
+      "title": "Radio Bob! Livestream Hessen",
+      "subtitle": "MP3",
+      "location": "Germany",
+      "genre": "Radio",
+      "streamUrl": "http://regiocast.streamabc.net/regc-boblivehessen-mp3-192-4115873?sABC=6o29s3r8%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797911528",
+      "countryCode": "DE"
+    },
+    {
+      "id": "tgrt_fm_tr_7463ee25",
+      "title": "TGRT FM",
+      "subtitle": "MP3",
+      "location": "Türkiye",
+      "genre": "News Talk Music",
+      "streamUrl": "https://icecasttgrt.ihlasdigitalassets.com/tgrtfm",
+      "countryCode": "TR"
+    },
+    {
+      "id": "rock_fm_ru_1469cdf0",
+      "title": "Rock FM",
+      "subtitle": "MP3",
+      "location": "The Russian Federation",
+      "genre": "Radio",
+      "streamUrl": "https://nashe1.hostingradio.ru:80/rock-128.mp3?wcid=10ed2ab6-e2e8-4384-aca0-34a1a6cbbc6e&stationId=rock-main",
+      "countryCode": "RU"
+    },
+    {
+      "id": "fip_electro_fr_27502916",
+      "title": "FIP Electro",
+      "subtitle": "UNKNOWN",
+      "location": "France",
+      "genre": "Electronic",
+      "streamUrl": "https://stream.radiofrance.fr/fipelectro/fipelectro_hifi.m3u8?id=radiofrance",
+      "countryCode": "FR"
     }
   ]
 }
