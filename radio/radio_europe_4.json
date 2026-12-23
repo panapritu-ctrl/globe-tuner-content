@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-22T05:37:49Z",
+  "updated": "2026-12-23T04:50:55Z",
   "region": "europe",
   "part": 4,
   "of": 8,
@@ -18885,19 +18885,6 @@
       "bitrate": 256
     },
     {
-      "id": "rb2_creta_radio_1a2894ba",
-      "title": "Creta Radio",
-      "subtitle": "Radio",
-      "imageUrl": "https://cretaradio.gr/wp-content/uploads/2018/12/cropped-cretaradio-baner-1.png",
-      "streamUrl": "https://everest.streams.ovh:1145/stream?x=1741852250498",
-      "location": "Greece",
-      "genre": "Radio",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 1,
-      "bitrate": 320
-    },
-    {
       "id": "rb2_creta_tv_3bea8b83",
       "title": "Creta TV",
       "subtitle": "Radio",
@@ -28759,18 +28746,6 @@
       "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio002_Auto.m3u8"
     },
     {
-      "id": "vividh_bharti_mumbai_in_572dc045",
-      "title": "Vividh Bharti Mumbai",
-      "subtitle": "Radio",
-      "location": "India",
-      "genre": "Radio",
-      "countryCode": "IN",
-      "language": "hindi",
-      "clickCount": 94,
-      "bitrate": 32,
-      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8"
-    },
-    {
       "id": "desi_hits_2000s_in_2aba0907",
       "title": "Desi Hits 2000s",
       "subtitle": "2000S",
@@ -29681,6 +29656,54 @@
       "clickCount": 10,
       "bitrate": 135,
       "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8"
+    },
+    {
+      "id": "virgin_radio_80s_plus_gb_f5132505",
+      "title": "Virgin Radio 80s Plus",
+      "subtitle": "80S",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "80S",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://virgin.live.stream.broadcasting.news/stream-80s"
+    },
+    {
+      "id": "noeko_radio_24_7_vocaloid_hits_gb_4b3b6b17",
+      "title": "Noeko Radio 24/7 Vocaloid Hits",
+      "subtitle": "Anime",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Anime",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://radio.noeko.media/stream.mp3"
+    },
+    {
+      "id": "heart_sussex_gb_b66c1e8e",
+      "title": "Heart Sussex",
+      "subtitle": "Adult Contemporary",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Adult Contemporary",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://media-ssl.musicradio.com/HeartSussexMP3"
+    },
+    {
+      "id": "heart_plymouth_gb_34d0d161",
+      "title": "Heart Plymouth",
+      "subtitle": "Adult Contemporary",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Adult Contemporary",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://media-ssl.musicradio.com/HeartPlymouthMP3"
     }
   ]
 }

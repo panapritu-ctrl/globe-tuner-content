@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-22T05:37:49Z",
+  "updated": "2026-12-23T04:50:55Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -21695,15 +21695,6 @@
       "bitrate": 96
     },
     {
-      "id": "rock_fm_ee_208c96",
-      "title": "Rock FM",
-      "subtitle": "Rock",
-      "location": "Estonia",
-      "genre": "Rock",
-      "streamUrl": "https://edge02.cdn.bitflip.ee:8888/rck?_i=5f5ab186",
-      "countryCode": "EE"
-    },
-    {
       "id": "rb2_semeinoje_radio_08124bf3",
       "title": "Semeinoje Radio",
       "subtitle": "Christian",
@@ -36420,18 +36411,6 @@
       "streamUrl": "https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8"
     },
     {
-      "id": "dr_p5_k_benhavn_aac_dk_590a0c64",
-      "title": "DR P5 København (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 6,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
-    },
-    {
       "id": "guitargalaxy_de_17d7d89e",
       "title": "Guitargalaxy",
       "subtitle": "De",
@@ -36850,6 +36829,78 @@
       "clickCount": 9,
       "bitrate": 324,
       "streamUrl": "https://drliveradio2.akamaized.net/hls/live/2118698/p4trekanten/masterab.m3u8"
+    },
+    {
+      "id": "ncr_raw_fm_de_42193c52",
+      "title": "NCR RAW FM",
+      "subtitle": "Hiphop",
+      "location": "Germany",
+      "genre": "Hiphop",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/oldschool-hiphop"
+    },
+    {
+      "id": "arabella_70er_de_84861b26",
+      "title": "Arabella 70er",
+      "subtitle": "70S",
+      "location": "Germany",
+      "genre": "70S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "http://live.stream.radioarabella.de/radioarabella-70er/stream/mp3?aggregator=aramuc"
+    },
+    {
+      "id": "ai_slop_radio_de_d5ae1773",
+      "title": "AI Slop Radio",
+      "subtitle": "Ai",
+      "location": "Germany",
+      "genre": "Ai",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 320,
+      "streamUrl": "https://radio.node-io.dev/live.mp3"
+    },
+    {
+      "id": "star_fm_christmas_rock_de_89545e52",
+      "title": "Star FM - Christmas Rock",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://stream.starfm.de/xmas/mp3-192/iradio"
+    },
+    {
+      "id": "planet_radio_plus_xmas_de_47358b3e",
+      "title": "planet radio plus Xmas",
+      "subtitle": "Christmas",
+      "location": "Germany",
+      "genre": "Christmas",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "http://mp3.planetradio.de/plrplus/hqxmas.mp3"
+    },
+    {
+      "id": "dr_p4_stjylland_aac_dk_86d978b1",
+      "title": "DR P4 Østjylland (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 9,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4ostjylland/masterab.m3u8"
     }
   ]
 }

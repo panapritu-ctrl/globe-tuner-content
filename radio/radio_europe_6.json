@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-22T05:37:49Z",
+  "updated": "2026-12-23T04:50:55Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -2137,19 +2137,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_radio_planet_music_5418a2fc",
-      "title": "Radio Planet Music",
-      "subtitle": "Top 40",
-      "imageUrl": "https://www.radioplanetmusic.it/favicon.ico",
-      "streamUrl": "https://ns3156088.ip-51-89-96.eu:2000/stream/RadioPlanetMusic",
-      "location": "Italy",
-      "genre": "Top 40",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_radio_play_capital_964501c9",
       "title": "Radio Play Capital",
       "subtitle": "60S, 70S",
@@ -3407,19 +3394,6 @@
       "countryCode": "IT",
       "language": "italian",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_taormina_ce92bec3",
-      "title": "Radio Taormina",
-      "subtitle": "Classic Hits, Hits",
-      "imageUrl": "https://cdn.radiotaormina.it/static/2024/10/cropped-favicon-radiotaormina-180x180.png",
-      "streamUrl": "http://onair15.xdevel.com:8296/;",
-      "location": "Italy",
-      "genre": "Classic Hits",
-      "countryCode": "IT",
-      "language": "english",
-      "clickCount": 5,
       "bitrate": 128
     },
     {
@@ -13809,19 +13783,6 @@
       "language": "dutch",
       "clickCount": 0,
       "bitrate": 320
-    },
-    {
-      "id": "rb2_polder_radio_ff40fead",
-      "title": "Polder radio",
-      "subtitle": "Dutch Music",
-      "imageUrl": "https://polderradio.nl/wp-content/uploads/2023/04/cropped-Polder-Radio-logo.png",
-      "streamUrl": "https://server-67.stream-server.nl:8734/",
-      "location": "Noord-Brabant, Veen, The Netherlands",
-      "genre": "Dutch Music",
-      "countryCode": "NL",
-      "language": "dutch",
-      "clickCount": 0,
-      "bitrate": 192
     },
     {
       "id": "rb2_power_fm_breda_3f03bc3c",
@@ -26166,18 +26127,6 @@
       "streamUrl": "https://server-67.stream-server.nl:8794/"
     },
     {
-      "id": "radio_skonto_chill_lv_af691d16",
-      "title": "Radio Skonto Chill",
-      "subtitle": "Chill Out",
-      "location": "Latvia",
-      "genre": "Chill Out",
-      "countryCode": "LV",
-      "language": "latvian",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://streams.radioskonto.lv:8443/chill"
-    },
-    {
       "id": "retro_fm_90_s_lv_df04b9e0",
       "title": "Retro FM 90's",
       "subtitle": "Disco",
@@ -29188,6 +29137,66 @@
       "clickCount": 10,
       "bitrate": 288,
       "streamUrl": "https://vod-c57.interspace.com/channel_abr/48/playlist.m3u8"
+    },
+    {
+      "id": "radio_noroc_md_e435e9a1",
+      "title": "Radio Noroc",
+      "subtitle": "Eastern-Europe",
+      "location": "The Republic Of Moldova",
+      "genre": "Eastern-Europe",
+      "countryCode": "MD",
+      "language": "romanian",
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://stream.noroc.tv/radionoroc_128"
+    },
+    {
+      "id": "kerstradio_org_nl_0209c278",
+      "title": "kerstradio.org",
+      "subtitle": "Christmas Music",
+      "location": "The Netherlands",
+      "genre": "Christmas Music",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://stream.kerstradio.org/radio/2b39c43d-658d-46f5-950d-fd409b73ba4b.mp3"
+    },
+    {
+      "id": "housebeats_fm_nl_5aafb34f",
+      "title": "HouseBeats.fm",
+      "subtitle": "Club House",
+      "location": "The Netherlands",
+      "genre": "Club House",
+      "countryCode": "NL",
+      "language": "english",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://stream.rcast.net/16548"
+    },
+    {
+      "id": "nrk_p1_telemark_no_d5a9a2d7",
+      "title": "NRK P1 Telemark",
+      "subtitle": "No",
+      "location": "Norway",
+      "genre": "No",
+      "countryCode": "NO",
+      "language": "norwegian",
+      "clickCount": 9,
+      "bitrate": 192,
+      "streamUrl": "https://lyd.nrk.no/nrk_radio_p1_telemark_mp3_h"
+    },
+    {
+      "id": "radiorakel_fm_99_3_no_bacfc9c7",
+      "title": "radiOrakel FM 99.3",
+      "subtitle": "Radio",
+      "location": "Norway",
+      "genre": "Radio",
+      "countryCode": "NO",
+      "language": null,
+      "clickCount": 9,
+      "bitrate": 128,
+      "streamUrl": "https://stream.radiorakel.no/fm993.mp3"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-22T05:37:49Z",
+  "updated": "2026-12-23T04:50:55Z",
   "region": "americas",
   "part": 1,
   "of": 5,
@@ -1448,15 +1448,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "fm_90_saladillo_fm_90_7_ar_93a616",
-      "title": "FM 90 Saladillo FM 90.7",
-      "subtitle": "News Talk Music",
-      "location": "Provincia de Buenos Aires, Argentina",
-      "genre": "News Talk Music",
-      "countryCode": "AR",
-      "streamUrl": "https://chino.republicahosting.com:2316/live"
     },
     {
       "id": "rb2_fm_90_9_rosario_d95d15fb",
@@ -4891,19 +4882,6 @@
       "language": null,
       "clickCount": 0,
       "bitrate": 96
-    },
-    {
-      "id": "rb2_radio_casilda_fm_91_1_7f50c4d6",
-      "title": "Radio Casilda FM 91.1",
-      "subtitle": "Radio",
-      "imageUrl": "https://radioarg.net/storage/radios/23833/65645/conversions/u2JV9c9bhGyatKLur7DbdcxJdWL6UW-metaY2FzaWxkYS1mbS05MTEuanBn--lg.webp",
-      "streamUrl": "https://tecnica.nuevomundotv.com.ar:446/hls/radiocasilda_720p1900kbs/index.m3u8",
-      "location": "Argentina",
-      "genre": "Radio",
-      "countryCode": "AR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_cielo_fm_106_9_mhz_zarate_157ba596",
@@ -8617,19 +8595,6 @@
       "countryCode": "BR",
       "language": "portuguese",
       "clickCount": 1,
-      "bitrate": 1000
-    },
-    {
-      "id": "rb2_atl_ntida_atl_961e74e5",
-      "title": "Atlântida - ATL",
-      "subtitle": "M3U8",
-      "imageUrl": "http://graph.facebook.com/redeatlantida/picture?type=large",
-      "streamUrl": "http://42747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_poa.sdp/playlist.m3u8",
-      "location": "Rio Grande do Sul, Brazil",
-      "genre": "M3U8",
-      "countryCode": "BR",
-      "language": "portuguese",
-      "clickCount": 3,
       "bitrate": 1000
     },
     {
@@ -13175,19 +13140,6 @@
       "genre": "Radio",
       "countryCode": "BR",
       "language": null,
-      "clickCount": 0,
-      "bitrate": 32
-    },
-    {
-      "id": "rb2_radio_terra_1330_9a4e3bac",
-      "title": "Radio Terra 1330",
-      "subtitle": "Sertanejo Raiz",
-      "imageUrl": "https://pt.m.wikipedia.org/static/apple-touch/wikipedia.png",
-      "streamUrl": "https://cloud1.cdnseguro.com:16020/stream",
-      "location": "Brazil",
-      "genre": "Sertanejo Raiz",
-      "countryCode": "BR",
-      "language": "português (brasil)",
       "clickCount": 0,
       "bitrate": 32
     },
@@ -22091,18 +22043,6 @@
       "streamUrl": "https://radio.eduneu.eu:8050/radio.mp3"
     },
     {
-      "id": "pulso_104_7_ar_bc46180a",
-      "title": "PULSO 104.7",
-      "subtitle": "Alternativo",
-      "location": "Argentina",
-      "genre": "Alternativo",
-      "countryCode": "AR",
-      "language": "spanish",
-      "clickCount": 3,
-      "bitrate": 0,
-      "streamUrl": "https://pulso-fm.vercel.app/stream"
-    },
-    {
       "id": "antena_1_fm_91_3_mhz_juiz_de_fora_mg_br_6f6558cb",
       "title": "Antena 1 FM 91.3 MHz / Juiz de Fora - MG",
       "subtitle": "Soft Adult Contemporary",
@@ -24981,18 +24921,6 @@
       "clickCount": 3,
       "bitrate": 64,
       "streamUrl": "https://hts02.brascast.com:10428/live"
-    },
-    {
-      "id": "r_dio_justi_a_104_7_fm_br_b551997c",
-      "title": "Rádio Justiça 104.7 FM",
-      "subtitle": "Jornalismo",
-      "location": "Brazil",
-      "genre": "Jornalismo",
-      "countryCode": "BR",
-      "language": "brazilian portuguese",
-      "clickCount": 3,
-      "bitrate": 48,
-      "streamUrl": "https://server01.ouvir.radio.br:8036/stream"
     },
     {
       "id": "r_dio_bom_jesus_98_1_fm_br_f490b4c7",
@@ -29985,6 +29913,78 @@
       "clickCount": 9,
       "bitrate": 192,
       "streamUrl": "https://stm30.xcast.com.br:11932/stream"
+    },
+    {
+      "id": "atl_ntida_atl_br_e7e282e8",
+      "title": "Atlântida - ATL",
+      "subtitle": "M3U8",
+      "location": "Brazil",
+      "genre": "M3U8",
+      "countryCode": "BR",
+      "language": "portuguese",
+      "clickCount": 14,
+      "bitrate": 1000,
+      "streamUrl": "http://42747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_poa.sdp/playlist.m3u8"
+    },
+    {
+      "id": "master_classics_rock_pop_hits_ar_78f30e87",
+      "title": "Master Classics Rock & Pop Hits",
+      "subtitle": "Rock Pop 60 70 80 90 2000",
+      "location": "Argentina",
+      "genre": "Rock Pop 60 70 80 90 2000",
+      "countryCode": "AR",
+      "language": "spanish",
+      "clickCount": 12,
+      "bitrate": 320,
+      "streamUrl": "https://sc.host-live.com/8182/stream"
+    },
+    {
+      "id": "r_dio_alvorada_do_sert_o_br_4230e304",
+      "title": "Rádio Alvorada do Sertão",
+      "subtitle": "Forro",
+      "location": "Brazil",
+      "genre": "Forro",
+      "countryCode": "BR",
+      "language": "portuguese",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stm25.xcast.com.br:9524/stream"
+    },
+    {
+      "id": "r_dio_dance_anos_90_br_cae437be",
+      "title": "Rádio Dance Anos 90",
+      "subtitle": "Br",
+      "location": "Brazil",
+      "genre": "Br",
+      "countryCode": "BR",
+      "language": "portuguese",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/zx9h2b61u8quv"
+    },
+    {
+      "id": "r_dio_classicos_sertanejos_br_0e8b2d5b",
+      "title": "Rádio Classicos Sertanejos",
+      "subtitle": "Br",
+      "location": "Brazil",
+      "genre": "Br",
+      "countryCode": "BR",
+      "language": "portuguese",
+      "clickCount": 9,
+      "bitrate": 64,
+      "streamUrl": "https://player.streaminghd.net.br/ssl.php?p=11554&s=stm1"
+    },
+    {
+      "id": "radio_gospa_mira_br_83922569",
+      "title": "Radio Gospa Mira",
+      "subtitle": "Br",
+      "location": "Brazil",
+      "genre": "Br",
+      "countryCode": "BR",
+      "language": "portuguese",
+      "clickCount": 9,
+      "bitrate": 32,
+      "streamUrl": "https://8337.brasilstream.com.br/stream"
     }
   ]
 }
