@@ -75,7 +75,7 @@ jobs:
 
       - name: Grow devotional (add new verified devotional items)
         if: success() || failure()
-        run: python3 grow_devotional.py --max-new 30 --fetch-rows 800 --concurrency 3 --timeout 45
+        run: python3 grow_devotional.py --max-new 50 --fetch-rows 800 --concurrency 3 --timeout 45
 
       - name: Grow zeno (add new verified Zeno.fm stations)
         if: success() || failure()
