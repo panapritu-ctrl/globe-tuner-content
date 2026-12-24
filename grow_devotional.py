@@ -27,6 +27,8 @@ from pathlib import Path
 
 import aiohttp
 
+from devotional_rules import classify, is_allowed
+
 REPO_ROOT = Path(__file__).resolve().parent
 INDEX_PATH = REPO_ROOT / "devotional_index.json"
 LEGACY_PATH = REPO_ROOT / "devotional.json"
@@ -38,15 +40,16 @@ HEADERS = {
 TRIES = 3
 BACKOFF = 5.0  # seconds, longer after each try: archive.org throttles bursts
 
-# Same queries as DevotionalApiService._religionQueries in the app, mapped
-# onto the religion file names already used in devotional_index.json
-# (lowercase of the app's religion label).
+# Based on DevotionalApiService._religionQueries in the app. Two are narrower on
+# purpose: "kirtan" alone mostly returns Krishna songs, and "meditation" alone
+# mostly returns relaxation music and general talks. devotional_rules.py then
+# decides from the title and tags where (and whether) an item belongs.
 RELIGION_QUERIES = {
     "hindu":     '(subject:(hinduism OR bhajan OR mantra OR "bhagavad gita" OR hanuman OR vedic OR krishna OR ramayan OR aarti OR chalisa OR shiv)) AND mediatype:(audio)',
     "islam":     '(subject:(quran OR islamic OR "quran recitation" OR namaz)) AND mediatype:(audio)',
     "christian": '(subject:(bible OR christian OR gospel OR hymn OR prayer)) AND mediatype:(audio)',
-    "sikh":      '(subject:(gurbani OR sikhism OR "guru granth" OR kirtan)) AND mediatype:(audio)',
-    "buddhist":  '(subject:(buddhism OR meditation OR "guided meditation" OR zen OR dharma)) AND mediatype:(audio)',
+    "sikh":      '(subject:(gurbani OR sikhism OR sikh OR "guru granth" OR "gurbani kirtan" OR "shabad kirtan" OR waheguru OR japji)) AND mediatype:(audio)',
+    "buddhist":  '(subject:(buddhism OR buddhist OR dhamma OR buddha OR "zen buddhism" OR vipassana)) AND mediatype:(audio)',
 }
 AUDIO_EXTS = (".mp3", ".m4a", ".ogg", ".flac", ".wav")
 
@@ -92,7 +95,7 @@ def file_for_religion(religion, index):
 async def search_religion(session, religion, query, rows, timeout):
     params = {
         "q": query,
-        "fl[]": "identifier,title,creator,downloads",
+        "fl[]": "identifier,title,creator,downloads,subject",
         # Real space, not "downloads+desc" — see grow_audiobooks.py for why
         # a literal "+" here gets percent-encoded to %2B by aiohttp and
         # silently produces zero results instead of an error.
@@ -131,9 +134,15 @@ async def search_religion(session, religion, query, rows, timeout):
             continue
         creator = doc.get("creator")
         author = creator[0] if isinstance(creator, list) and creator else (creator or "Unknown")
+        subject = doc.get("subject") or ""
+        if not is_allowed(title, str(author), subject, identifier):
+            continue
+        place = classify(title, str(author), subject)
+        if place is None:
+            continue
         out.append(
             {
-                "religion": religion,
+                "religion": place,
                 "identifier": identifier,
                 "title": title,
                 "creator": str(author),
@@ -204,8 +213,15 @@ async def main_async(args) -> int:
     if not new_candidates:
         return 0
 
-    new_candidates.sort(key=lambda x: x["downloads"], reverse=True)
-    new_candidates = new_candidates[: args.max_new]
+    # Equal share for every religion. Sorting everything by downloads let Quran
+    # recordings (by far the most downloaded) take almost every place. A
+    # religion with too few new items just adds fewer: nobody else gets them.
+    share = max(1, args.max_new // len(RELIGION_QUERIES))
+    by_religion = {r: [] for r in RELIGION_QUERIES}
+    for it in sorted(new_candidates, key=lambda x: x["downloads"], reverse=True):
+        by_religion[it["religion"]].append(it)
+    # A few spares each, because some items turn out to have no audio.
+    new_candidates = [it for items in by_religion.values() for it in items[: share + 4]]
 
     print(f"Verifying {len(new_candidates)} archive.org items actually have playable audio...")
     verified_flags = [None] * len(new_candidates)
@@ -219,8 +235,9 @@ async def main_async(args) -> int:
 
         await asyncio.gather(*(verify(i, it) for i, it in enumerate(new_candidates)))
 
-    verified = [it for it, ok in zip(new_candidates, verified_flags) if ok]
-    print(f"{len(verified)}/{len(new_candidates)} verified with real audio.")
+    passed = [it for it, ok in zip(new_candidates, verified_flags) if ok]
+    print(f"{len(passed)}/{len(new_candidates)} verified with real audio.")
+    verified = [it for r in RELIGION_QUERIES for it in [x for x in passed if x["religion"] == r][:share]]
     if not verified:
         return 0
 
