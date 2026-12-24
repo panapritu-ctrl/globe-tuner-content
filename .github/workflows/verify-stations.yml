@@ -71,11 +71,11 @@ jobs:
         # Low hit rate is expected/normal here (archive.org content quality,
         # not a script problem) — see grow_audiobooks.py's own docstring.
         if: success() || failure()
-        run: python3 grow_audiobooks.py --max-new 50 --fetch-rows 800 --concurrency 15 --timeout 12
+        run: python3 grow_audiobooks.py --max-new 50 --fetch-rows 800 --concurrency 3 --timeout 45
 
       - name: Grow devotional (add new verified devotional items)
         if: success() || failure()
-        run: python3 grow_devotional.py --max-new 30 --fetch-rows 800 --concurrency 15 --timeout 12
+        run: python3 grow_devotional.py --max-new 30 --fetch-rows 800 --concurrency 3 --timeout 45
 
       - name: Grow zeno (add new verified Zeno.fm stations)
         if: success() || failure()
