@@ -32,7 +32,11 @@ INDEX_PATH = REPO_ROOT / "devotional_index.json"
 LEGACY_PATH = REPO_ROOT / "devotional.json"
 SEARCH_URL = "https://archive.org/advancedsearch.php"
 META_URL = "https://archive.org/metadata"
-HEADERS = {"User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36"}
+HEADERS = {
+    "User-Agent": "GlobeTunerContentCheck/1.0 (+https://github.com/panapritu-ctrl/globe-tuner-content)"
+}
+TRIES = 3
+BACKOFF = 5.0  # seconds, longer after each try: archive.org throttles bursts
 
 # Same queries as DevotionalApiService._religionQueries in the app, mapped
 # onto the religion file names already used in devotional_index.json
@@ -97,15 +101,23 @@ async def search_religion(session, religion, query, rows, timeout):
         "start": "0",
         "output": "json",
     }
-    try:
-        async with session.get(
-            SEARCH_URL, params=params, timeout=aiohttp.ClientTimeout(total=timeout), headers=HEADERS
-        ) as resp:
-            if resp.status != 200:
-                return []
-            data = await resp.json(content_type=None)
-    except Exception:
-        return []
+    data = None
+    for attempt in range(TRIES):
+        if attempt:
+            await asyncio.sleep(BACKOFF * attempt)
+        try:
+            async with session.get(
+                SEARCH_URL, params=params, timeout=aiohttp.ClientTimeout(total=timeout), headers=HEADERS
+            ) as resp:
+                if resp.status == 200:
+                    data = await resp.json(content_type=None)
+                    if isinstance(data, dict) and "response" in data:
+                        break
+                    data = None
+        except Exception:
+            pass
+    if data is None:
+        return None
 
     out = []
     for doc in (data.get("response") or {}).get("docs", []):
@@ -135,12 +147,20 @@ async def verify_item(session, identifier, timeout):
     if not identifier:
         return False
     to = aiohttp.ClientTimeout(total=timeout)
-    try:
-        async with session.get(f"{META_URL}/{identifier}", timeout=to, headers=HEADERS) as resp:
-            if resp.status >= 400:
-                return False
-            data = await resp.json(content_type=None)
-    except Exception:
+    data = None
+    for attempt in range(TRIES):
+        if attempt:
+            await asyncio.sleep(BACKOFF * attempt)
+        try:
+            async with session.get(f"{META_URL}/{identifier}", timeout=to, headers=HEADERS) as resp:
+                if resp.status in (404, 410):
+                    return False
+                if resp.status == 200:
+                    data = await resp.json(content_type=None)
+                    break
+        except Exception:
+            pass
+    if not isinstance(data, dict):
         return False
     files = data.get("files") or []
     return any(str(f.get("name", "")).lower().endswith(AUDIO_EXTS) for f in files)
@@ -166,9 +186,13 @@ async def main_async(args) -> int:
 
         results = await asyncio.gather(*(fetch(r, q) for r, q in RELIGION_QUERIES.items()))
 
+    answered = [r for r in results if r is not None]
+    if len(answered) < len(results):
+        print(f"::warning title=New devotional items search::archive.org did not answer {len(results) - len(answered)} of "
+              f"{len(results)} searches, so fewer or no new items were added this time.")
     new_candidates = []
     seen_this_run = set()
-    for items in results:
+    for items in answered:
         for it in items:
             ident = it["identifier"]
             if ident in existing_ids or ident in seen_this_run:

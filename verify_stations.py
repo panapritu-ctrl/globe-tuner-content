@@ -183,27 +183,74 @@ async def check_audio_real(url: str, timeout: float) -> bool:
     return proc.returncode == 0 and b"audio" in stdout
 
 
-async def check_archive_item(session: aiohttp.ClientSession, identifier: str, timeout: float) -> bool:
-    """An Internet Archive item is 'live' if its metadata resolves and it
-    actually lists at least one playable audio file — matching what
-    devotional_api_service.dart / AudiobookApiService do at play time."""
+# archive.org throttles bursts: at 300 parallel requests it answered fewer than
+# half, every "too busy" was counted as a dead item, and the safety valve then
+# skipped audiobooks and devotional every day (nothing changed from 13 Dec 2026).
+# So: few requests at a time, a wait between tries, a time limit, and a clear
+# difference between "gone" (False) and "archive.org did not answer" (None).
+ARCHIVE_META_URL = "https://archive.org/metadata"
+ARCHIVE_HEADERS = {
+    "User-Agent": "GlobeTunerContentCheck/1.0 (+https://github.com/panapritu-ctrl/globe-tuner-content)"
+}
+ARCHIVE_CONCURRENCY = 8
+ARCHIVE_TIMEOUT = 25.0
+ARCHIVE_RETRIES = 3
+ARCHIVE_BACKOFF = 3.0
+ARCHIVE_SHARD_DAYS = 5  # check 1/5 of the list a day, all of it every 5 days
+ARCHIVE_BUDGET_SECONDS = 20 * 60  # per category; items not reached are kept
+AUDIO_EXTS = (".mp3", ".m4a", ".ogg", ".flac", ".wav")
+
+
+async def check_archive_item(session: aiohttp.ClientSession, identifier: str, timeout: float):
+    """True = playable audio is listed (what devotional_api_service.dart and
+    AudiobookApiService need at play time). False = archive.org answered and
+    the item is gone or has no audio. None = no usable answer (busy, timeout,
+    server error), which says nothing about the item itself."""
     if not identifier:
         return False
-    url = f"https://archive.org/metadata/{identifier}"
     to = aiohttp.ClientTimeout(total=timeout)
     try:
-        async with session.get(url, timeout=to, headers=HEADERS) as resp:
-            if resp.status >= 400:
+        async with session.get(f"{ARCHIVE_META_URL}/{identifier}", timeout=to, headers=ARCHIVE_HEADERS) as resp:
+            if resp.status in (404, 410):
                 return False
+            if resp.status >= 400:
+                return None
             data = await resp.json(content_type=None)
     except Exception:
-        return False
+        return None
+    if not isinstance(data, dict) or data.get("error"):
+        return None
+    # A deleted item is an empty object, a withdrawn one is marked dark.
     files = data.get("files") or []
-    audio_exts = (".mp3", ".m4a", ".ogg", ".flac", ".wav")
-    return any(str(f.get("name", "")).lower().endswith(audio_exts) for f in files)
+    return any(str(f.get("name", "")).lower().endswith(AUDIO_EXTS) for f in files)
 
 
-async def verify_batch(items, url_field, concurrency, timeout, retries, archive_org=False, ffprobe_timeout=None):
+async def verify_archive_batch(items, url_field, deadline):
+    """Gentle check for archive.org items. Same identifier is asked only once."""
+    sem = asyncio.Semaphore(ARCHIVE_CONCURRENCY)
+    idents = list(dict.fromkeys(it.get(url_field, "") for it in items))
+    answers = {}
+
+    async def worker(ident):
+        async with sem:
+            result = None
+            for attempt in range(ARCHIVE_RETRIES):
+                if time.monotonic() > deadline:
+                    break
+                if attempt:
+                    await asyncio.sleep(ARCHIVE_BACKOFF * attempt)
+                result = await check_archive_item(session, ident, ARCHIVE_TIMEOUT)
+                if result:
+                    break
+            answers[ident] = result
+
+    connector = aiohttp.TCPConnector(limit=ARCHIVE_CONCURRENCY, ttl_dns_cache=300)
+    async with aiohttp.ClientSession(connector=connector) as session:
+        await asyncio.gather(*(worker(ident) for ident in idents))
+    return [answers[it.get(url_field, "")] for it in items]
+
+
+async def verify_batch(items, url_field, concurrency, timeout, retries, ffprobe_timeout=None):
     sem = asyncio.Semaphore(concurrency)
     connector = aiohttp.TCPConnector(limit=concurrency, ttl_dns_cache=300)
     results = [None] * len(items)
@@ -213,8 +260,7 @@ async def verify_batch(items, url_field, concurrency, timeout, retries, archive_
         async with sem:
             ok = False
             for _ in range(retries):
-                ok = await (check_archive_item(session, value, timeout) if archive_org
-                            else check_one(session, value, timeout))
+                ok = await check_one(session, value, timeout)
                 if ok:
                     break
             # Deep layer: only spent on items that already passed the cheap
@@ -268,6 +314,8 @@ async def process_kind(kind: str, cfg: dict, args) -> dict:
     total_before = 0
     total_after = 0
     all_kept = []
+    unanswered = 0
+    archive_deadline = time.monotonic() + ARCHIVE_BUDGET_SECONDS
 
     # Radio-only, opt-in: check just today's 1/Nth slice of the catalog
     # instead of everything, so a daily run completes the full catalog once
@@ -275,6 +323,8 @@ async def process_kind(kind: str, cfg: dict, args) -> dict:
     # under catalog growth/shrinkage), today_shard() is date-based (no
     # cursor file needed — self-heals if a run is ever missed).
     shard_days = args.shard_cycle_days if (kind == "radio" and args.shard_cycle_days) else None
+    if archive_org:
+        shard_days = ARCHIVE_SHARD_DAYS
     todays_shard = today_shard(shard_days) if shard_days else None
     ffprobe_timeout = args.timeout if (kind == "radio" and args.ffprobe) else None
 
@@ -289,7 +339,8 @@ async def process_kind(kind: str, cfg: dict, args) -> dict:
         key = "stations" if "stations" in data else "items"
 
         if shard_days:
-            to_check_idx = [i for i, it in enumerate(items) if shard_of(it.get("id", ""), shard_days) == todays_shard]
+            to_check_idx = [i for i, it in enumerate(items)
+                            if shard_of(it.get("id") or it.get(url_field, ""), shard_days) == todays_shard]
         else:
             to_check_idx = list(range(len(items)))
         to_check = [items[i] for i in to_check_idx]
@@ -298,8 +349,11 @@ async def process_kind(kind: str, cfg: dict, args) -> dict:
         probe_note = " + ffprobe audio check" if ffprobe_timeout else ""
         print(f"[{kind}] {rel_file}: verifying {len(to_check)}/{len(items)} items{shard_note}{probe_note}...")
 
-        results = await verify_batch(to_check, url_field, args.concurrency, args.timeout, args.retries,
-                                      archive_org, ffprobe_timeout=ffprobe_timeout)
+        if archive_org:
+            results = await verify_archive_batch(to_check, url_field, archive_deadline)
+        else:
+            results = await verify_batch(to_check, url_field, args.concurrency, args.timeout, args.retries,
+                                          ffprobe_timeout=ffprobe_timeout)
         result_by_idx = dict(zip(to_check_idx, results))
 
         # Curated items (manually vetted on user request, not bulk-imported
@@ -317,7 +371,11 @@ async def process_kind(kind: str, cfg: dict, args) -> dict:
                 continue
             checked_count += 1
             ok = result_by_idx[i]
-            if ok:
+            if ok is None:
+                unanswered += 1  # not proven dead, so it stays
+                checked_passed += 1
+                kept.append(it)
+            elif ok:
                 checked_passed += 1
                 kept.append(it)
             elif it.get("curated"):
@@ -357,7 +415,12 @@ async def process_kind(kind: str, cfg: dict, args) -> dict:
     threshold = 0.85 if archive_org else 0.5
     survival = (total_after / total_before) if total_before else 1.0
     aborted = total_before > 0 and survival < threshold
+    if unanswered > total_before * 0.3:
+        print(f"::warning title={kind} only partly checked::archive.org did not answer for {unanswered} of "
+              f"{total_before} items. They were kept and will be checked again.")
     if aborted:
+        print(f"::warning title={kind} not updated::Only {survival*100:.0f}% of the checked items were live, so the "
+              "safety valve kept the old list. If this repeats for days, look at the log.")
         print(
             f"[{kind}] ABORTED: only {survival*100:.1f}% verified live — treating this as a "
             "checker problem (wrong field/endpoint for this content shape), not real content "
@@ -375,7 +438,8 @@ async def process_kind(kind: str, cfg: dict, args) -> dict:
         data["updated"] = now_iso()
         dump_json(file_path, data)
 
-    for region in index.get("regions", []):
+    for region in [r for k in ("regions", "genres", "religions", "categories")
+                   for r in index.get(k, []) if isinstance(r, dict) and "file" in r]:
         f = REPO_ROOT / region["file"]
         if f.exists():
             d = load_json(f)
