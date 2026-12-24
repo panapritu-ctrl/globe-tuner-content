@@ -32,8 +32,8 @@ _BLOCK = re.compile(
     # primer) and common surnames must not be blocked on their own.
     r"jash?im\s?udd?in.{0,12}rahmani|awlaki|aulaqi|العولقي|abdullah.azzam|عبد الله عزام|mujahideen|"
     r"\bisis\b|\bisil\b|داعش|al.?qaeda|تنظيم القاعدة|taliban|طالبان|bin.?laden|بن لادن|zawahiri|الظواهري|"
-    r"hezbollah|\bhamas\b|ajnad.media|kama.?sutra|erotic|sexual|tantra sex", re.I)
-_JUNK = re.compile(r"ring\s?tones?|\bwww\.|https?:|\.com\b|\.net\b|\btest\b|untitled|new recording|\bepisode \d+\b.*\bradio\b", re.I)
+    r"bhindranwale|\bspeeches of\b|hezbollah|\bhamas\b|ajnad.media|kama.?sutra|erotic|sexual|tantra sex", re.I)
+_JUNK = re.compile(r"ring\s?tones?|\bwww\.|https?:|\.com\b|\.net\b|\btest\b|untitled|new recording|\bepisode \d+\b.*\bradio\b|^episode \d+|^[a-z]+\d+$", re.I)
 
 
 # Taken out by hand on 24 Dec 2026: stories, novels and radio plays with loose
@@ -44,6 +44,11 @@ _REMOVED_IDS = {
     "the_ole_in_the_ark_2307.poem_librivox", "an_unwilling_guest_1901_librivox", "cuentosescogidos_1510_librivox",
     "kama_sutra_1008_librivox", "mufti_jashim_uddin_rahmani", "Ocean_in_a_Drop", "ringtone_201307",
     "002_20191029", "036_20230220_202302",
+    "cdpray012",
+    "Episode33-TheHawkAndTheDove",
+    "WhStory",
+    "SpeechesOfBabaJarnailSinghBhindranwale",
+    "SpeechesOfBabaJarnailSinghBhindranwale-Part2",
 }
 
 
