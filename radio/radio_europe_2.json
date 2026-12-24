@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-23T04:50:55Z",
+  "updated": "2026-12-24T04:57:12Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -33087,18 +33087,6 @@
       "streamUrl": "https://fra-pioneer08.dedicateware.com:2055/stream"
     },
     {
-      "id": "bonnfm_de_f70d1bc5",
-      "title": "bonnFM",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 5,
-      "bitrate": 256,
-      "streamUrl": "http://131.220.107.145:8000/live_high"
-    },
-    {
       "id": "mdr_sachen_anhalt_de_24c986ae",
       "title": "MDR Sachen Anhalt",
       "subtitle": "News",
@@ -36901,6 +36889,54 @@
       "clickCount": 9,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4ostjylland/masterab.m3u8"
+    },
+    {
+      "id": "danske_80_er_hits_dk_6ff1d48f",
+      "title": "Danske 80'er Hits",
+      "subtitle": "Denmark",
+      "location": "Denmark",
+      "genre": "Denmark",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 11,
+      "bitrate": 96,
+      "streamUrl": "https://live-bauerdk.sharp-stream.com/DK_HQ_RP05.aac"
+    },
+    {
+      "id": "80s80s_xmas_de_7ce8121b",
+      "title": "80s80s XMAS",
+      "subtitle": "80S",
+      "location": "Germany",
+      "genre": "80S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "http://streams.80s80s.de/christmas/mp3-192/volumio"
+    },
+    {
+      "id": "dr_p4_midt_vest_aac_dk_ed0c0d93",
+      "title": "DR P4 Midt-Vest (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 10,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4midtvest/masterab.m3u8"
+    },
+    {
+      "id": "dr_p5_k_benhavn_aac_dk_590a0c64",
+      "title": "DR P5 København (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 10,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
     }
   ]
 }

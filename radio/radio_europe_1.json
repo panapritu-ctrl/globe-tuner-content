@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-23T04:50:55Z",
+  "updated": "2026-12-24T04:57:12Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -19575,15 +19575,6 @@
       "bitrate": 128
     },
     {
-      "id": "54_house_fm_de_28c859",
-      "title": "54 House fm",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "streamUrl": "https://54house.fm:9013/stream",
-      "countryCode": "DE"
-    },
-    {
       "id": "rb2_54house_fm_clubstream_a20e7f55",
       "title": "54house.fm Clubstream",
       "subtitle": "Disco, House",
@@ -20676,19 +20667,6 @@
       "countryCode": "DE",
       "language": "english",
       "clickCount": 0,
-      "bitrate": 96
-    },
-    {
-      "id": "rb2_afn_360_wiesbaden_963c4c7e",
-      "title": "AFN 360 Wiesbaden",
-      "subtitle": "American Forces Network",
-      "imageUrl": "",
-      "streamUrl": "http://25453.live.streamtheworld.com:3690/AFNE_WBN_SC",
-      "location": "Hessen, Germany",
-      "genre": "American Forces Network",
-      "countryCode": "DE",
-      "language": "english",
-      "clickCount": 2,
       "bitrate": 96
     },
     {
@@ -35896,18 +35874,6 @@
       "streamUrl": "https://tinyurl.com/Antenna-Web-Sofia"
     },
     {
-      "id": "artexicy_ovr_1_de_021feee8",
-      "title": "ARTEXICY-OVR-1",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 27,
-      "bitrate": 0,
-      "streamUrl": "https://httpbin.org/response-headers?Server=ARTEXICYSRV&Content-Type=audio/mpeg&icy-name=ARTEXICYNAME&icy-description=ARTEXICYDESC&icy-url=http%3A%2F%2Fartexicy.example%2F&icy-genre=ARTEXICYGENRE"
-    },
-    {
       "id": "techno4ever_radio_main_de_334c37ea",
       "title": "Techno4ever Radio - Main",
       "subtitle": "De",
@@ -36316,18 +36282,6 @@
       "streamUrl": "https://rozhlas.stream/pohoda.mp3"
     },
     {
-      "id": "ora_news_al_fb65a00b",
-      "title": "Ora News",
-      "subtitle": "News",
-      "location": "Albania",
-      "genre": "News",
-      "countryCode": "AL",
-      "language": "albanian",
-      "clickCount": 10,
-      "bitrate": 0,
-      "streamUrl": "https://live1.mediadesk.al/oranews.m3u8"
-    },
-    {
       "id": "radio_studio_d_ba_637c8550",
       "title": "Radio Studio D",
       "subtitle": "Folk",
@@ -36590,6 +36544,54 @@
       "clickCount": 9,
       "bitrate": 128,
       "streamUrl": "https://stream.laut.fm/disneyland-360"
+    },
+    {
+      "id": "the_voice_bg_6073d45e",
+      "title": "The Voice",
+      "subtitle": "Dance",
+      "location": "Bulgaria",
+      "genre": "Dance",
+      "countryCode": "BG",
+      "language": "bulgarian",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://nova-radio.neterra.tv/thevoice"
+    },
+    {
+      "id": "radio_expres_cz_c3114480",
+      "title": "Radio Expres",
+      "subtitle": "Central-Europe",
+      "location": "Czechia",
+      "genre": "Central-Europe",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://icecast5.play.cz/expres128mp3"
+    },
+    {
+      "id": "r_dio_krokod_l_fm_cz_e042edd5",
+      "title": "Rádio Krokodýl FM",
+      "subtitle": "Central-Europe",
+      "location": "Czechia",
+      "genre": "Central-Europe",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://icecast4.play.cz/krokodyl128.mp3"
+    },
+    {
+      "id": "klassik_radio_feel_good_klassik_de_367ad697",
+      "title": "Klassik Radio Feel Good Klassik",
+      "subtitle": "Classical",
+      "location": "Germany",
+      "genre": "Classical",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://stream.klassikradio.de/feelgoodklassik/mp3-192/"
     }
   ]
 }

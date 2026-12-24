@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-23T04:50:55Z",
+  "updated": "2026-12-24T04:57:12Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -24392,18 +24392,6 @@
       "streamUrl": "http://icast.connectmedia.hu/5201/live.mp3"
     },
     {
-      "id": "hrt_hr_2_drugi_program_hr_3ce502cd",
-      "title": "HRT HR 2 - Drugi program",
-      "subtitle": "Radio",
-      "location": "Croatia",
-      "genre": "Radio",
-      "countryCode": "HR",
-      "language": "croatian",
-      "clickCount": 12,
-      "bitrate": 64,
-      "streamUrl": "http://28033.live.streamtheworld.com/PROGRAM2AAC_SC"
-    },
-    {
       "id": "club_music_radio_italo_disco_hr_1fac6cdf",
       "title": "Club Music Radio - ITALO DISCO",
       "subtitle": "Radio",
@@ -25110,18 +25098,6 @@
       "clickCount": 7,
       "bitrate": 128,
       "streamUrl": "https://sp3.server89.com:7013/;"
-    },
-    {
-      "id": "xt_alternative_ie_ad36569d",
-      "title": "XT Alternative",
-      "subtitle": "Alternative",
-      "location": "Ireland",
-      "genre": "Alternative",
-      "countryCode": "IE",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 64,
-      "streamUrl": "https://xt.stream.ie:8443/xt"
     },
     {
       "id": "club_music_radio_love_song_hr_141fba50",
@@ -25902,18 +25878,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://stream.frekvenci.com/space"
-    },
-    {
-      "id": "bridge_fm_hungary_hu_6ac296bf",
-      "title": "Bridge Fm Hungary",
-      "subtitle": "Comedy",
-      "location": "Hungary",
-      "genre": "Comedy",
-      "countryCode": "HU",
-      "language": "angol",
-      "clickCount": 4,
-      "bitrate": 96,
-      "streamUrl": "http://eu4.fastcast4u.com:1546/mp3"
     },
     {
       "id": "frekvenci_chill_hu_f228a09b",
@@ -29394,6 +29358,78 @@
       "clickCount": 9,
       "bitrate": 256,
       "streamUrl": "https://stream.laut.fm/italia80"
+    },
+    {
+      "id": "hrt_hr_2_drugi_program_hr_870eaf33",
+      "title": "HRT HR 2 - Drugi program",
+      "subtitle": "Radio",
+      "location": "Croatia",
+      "genre": "Radio",
+      "countryCode": "HR",
+      "language": "croatian",
+      "clickCount": 45,
+      "bitrate": 64,
+      "streamUrl": "http://25633.live.streamtheworld.com/PROGRAM2AAC_SC"
+    },
+    {
+      "id": "radio_ciccio_riccio_it_d00ba74b",
+      "title": "Radio Ciccio Riccio",
+      "subtitle": "Varied",
+      "location": "Italy",
+      "genre": "Varied",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://stream5.xdevel.com/audio0s975942-758/stream/icecast.audio"
+    },
+    {
+      "id": "radio_pilafi_it_bd74eb8e",
+      "title": "Radio Pilafi",
+      "subtitle": "Albanian Music",
+      "location": "Italy",
+      "genre": "Albanian Music",
+      "countryCode": "IT",
+      "language": "albanian",
+      "clickCount": 13,
+      "bitrate": 0,
+      "streamUrl": "https://radio-pilafi.jah24dhs83y8b8.workers.dev/live/radio.mp3"
+    },
+    {
+      "id": "multiradio_it_a647bfd6",
+      "title": "Multiradio",
+      "subtitle": "Adult Contemporary",
+      "location": "Italy",
+      "genre": "Adult Contemporary",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "http://s3.mediastreaming.it:9094/;"
+    },
+    {
+      "id": "mc2_new_age_channel_it_b454d9b8",
+      "title": "MC2 New Age Channel",
+      "subtitle": "Radio",
+      "location": "Italy",
+      "genre": "Radio",
+      "countryCode": "IT",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/6rzxwqfp81uvv"
+    },
+    {
+      "id": "bella_radio_it_20743747",
+      "title": "Bella Radio",
+      "subtitle": "It",
+      "location": "Italy",
+      "genre": "It",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 10,
+      "bitrate": 192,
+      "streamUrl": "https://server.bellaradio.it:8091/bellaradio.mp3"
     }
   ]
 }
