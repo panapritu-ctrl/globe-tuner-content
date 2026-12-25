@@ -5,6 +5,8 @@ archive.org subject tags are loose: "translation of holy books" uploads tagged
 lists, and "kirtan" put Krishna songs under Sikh. So an item is placed by what
 its own title says first, and by its tags only if the title says nothing.
 Anything that points to two religions, or to none, is skipped.
+
+The app has the same rules in lib/app/services/devotional_rules.dart. Change both.
 """
 import re
 
@@ -12,14 +14,14 @@ _WORDS = {
     "hindu": r"hindu\w*|bhajan\w*|bhagava[dt]h?\s*gita|bhagvad|gita|geeta|hanuman|krishn?a|krsna|ramayan\w*|ramcharit\w*|mahabharat\w*|"
              r"aarti\w*|aarati|chalisa|shiva?|mahadev|ganesh\w*|ganapat\w*|durga|devi|lakshmi|laxmi|saraswat\w*|vishnu|narayan\w*|"
              r"upanishad\w*|vedic|vedas?|veda\w*|yajur\w*|rigveda|purana\w*|bhagavatam?|bhagwat|stotr\w*|strotr\w*|suprabhat\w*|"
-             r"sahasranam\w*|iskcon|satyanarayan\w*|radhe?|gayatri|sundar\s?kand|vedanta|shambhu|shankar\w*|shivay|namah|puja|pooja|katha|satsang|swami|भजन\w*|आरती|चालीसा|गीता|रामायण|हनुमान|कृष्ण|शिव",
+             r"sahasranam\w*|iskcon|satyanarayan\w*|radhe?|gayatri|sundar\s?kand|vedanta|shambhu|shankar\w*|shivay|namah|puja|pooja|satsang|swami|भजन\w*|आरती|चालीसा|गीता|रामायण|हनुमान|कृष्ण|शिव",
     "islam": r"islam\w*|muslim\w*|qur.?an\w*|koran|coran|al-?quran|allah|sura[ht]?|surah|tafs[ie]r\w*|hadith|hadis|naat\w*|nasheed\w*|anasheed|"
              r"adh?an|azan|murott?al\w*|murattal|tilaw\w*|hatim|meali|tamil meal|anachid|suda[iy]s|afas[iy]|ghamd[iy]|shur[ae]\w?[iy]m|minshawi|hussary|basset|basit|ramadh?an|muhammad|sheikh|syeikh|khutbah?|dua|zikr|dhikr|namaz|"
              r"\S*(?:قرآن|القران|قران|مصحف|تلاو|الشيخ|للقارئ|أنشود|أناشيد|اناشيد|نشيد|تكبيرات|أذكار|اذكار|الاذان|الأذان|أدعية|رقية|سورة|اسلام|إسلام)\S*",
     "christian": r"christ\w*|bible|biblia|biblica|gospel|jesus|j[ée]sus|psalms?|psalmi|salmos?|genesis|exodus|testament\w*|evang\w*|catholic|church|"
                  r"rosary|novena|chaplet|hymns?|apostle\w*|epistle\w*|[ée]p[iî]tres?|puritan\w*|spurgeon|worship|praise songs?|holy spirit|saint|st\.",
     "sikh": r"sikh\w*|gurbani|gurmat|granth|shabads?|shabd|waheguru|japji|japuji|sukhmani|rehras|ardaas|guru nanak|nanak|gobind singh|"
-            r"kirtan sohila|gurdwara|harmandir|asa di vaa?r|bhai \w+ singh|ਗੁਰ\w*|ਸ਼ਬਦ|ਕੀਰਤਨ",
+            r"kirtan sohila|gurdwara|harmandir|asa di (?:vaa?r|war)|salok mahalla|salok sehaskriti|bhai \w+ singh|ਗੁਰ\w*|ਸ਼ਬਦ|ਕੀਰਤਨ",
     "buddhist": r"buddh\w*|dhamma\w*|zen|tibetan|vipassana|theravada|mahayana|sutta\w*|sutras?|dalai lama|lama|bhikkhu|ajahn|thich|"
                 r"metta|pali canon|avalokiteshwara|om mani padme\w*|พระ\S*|ธรรม\S*",
 }
@@ -32,7 +34,7 @@ _BLOCK = re.compile(
     # primer) and common surnames must not be blocked on their own.
     r"jash?im\s?udd?in.{0,12}rahmani|awlaki|aulaqi|العولقي|abdullah.azzam|عبد الله عزام|mujahideen|"
     r"\bisis\b|\bisil\b|داعش|al.?qaeda|تنظيم القاعدة|taliban|طالبان|bin.?laden|بن لادن|zawahiri|الظواهري|"
-    r"bhindranwale|\bspeeches of\b|hezbollah|\bhamas\b|ajnad.media|kama.?sutra|erotic|sexual|tantra sex", re.I)
+    r"العصف المأكول|كتائب القسام|عز الدين القسام|سرايا القدس|al.?qassam|bhindranwale|\bspeeches of\b|hezbollah|\bhamas\b|ajnad.media|kama.?sutra|erotic|sexual|tantra sex", re.I)
 _JUNK = re.compile(r"ring\s?tones?|\bwww\.|https?:|\.com\b|\.net\b|\btest\b|untitled|new recording|\bepisode \d+\b.*\bradio\b|^episode \d+|^[a-z]+\d+$", re.I)
 
 
@@ -66,7 +68,7 @@ def is_allowed(title: str, creator: str = "", subjects="", identifier: str = "")
 # When only the tags speak for an item, these show it is something else.
 _NOT_DEVOTIONAL = re.compile(
     r"fiction|novel|romance|short stor|old.?time radio|\botr\b|fairy|adventure|western|mystery|poetry|librivox anniversary|"
-    r"politic|news|debate|comedy|podcast", re.I)
+    r"politic|literature|adultery|news|debate|comedy|podcast", re.I)
 
 
 def religions_in(text: str) -> set:
