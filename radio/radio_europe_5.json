@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-24T04:57:12Z",
+  "updated": "2026-12-25T04:42:46Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -9974,19 +9974,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_station_14ad3897",
-      "title": "Τσιρίγο",
-      "subtitle": "Music, News",
-      "imageUrl": "http://resources.live24.gr/resources/images/stations/83e8e8c1-86ec-4dda-a00e-99445000aa9a.png",
-      "streamUrl": "http://s2.onweb.gr:8622/;",
-      "location": "Kythira, Greece",
-      "genre": "Music",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 96
-    },
-    {
       "id": "rb2_103_8_5bfc98c1",
       "title": "Τύρναβος 103.8",
       "subtitle": "Folk, Greek",
@@ -13846,19 +13833,6 @@
       "language": "hungarian",
       "clickCount": 4,
       "bitrate": 160
-    },
-    {
-      "id": "rb2_mixradio_fresh_139060ec",
-      "title": "Mixradio fresh",
-      "subtitle": "Fresh",
-      "imageUrl": "",
-      "streamUrl": "http://adas.adasszerver.hu/live",
-      "location": "Hungary",
-      "genre": "Fresh",
-      "countryCode": "HU",
-      "language": "hungarian",
-      "clickCount": 3,
-      "bitrate": 192
     },
     {
       "id": "rb2_momo_r_di_9e2de1bd",
@@ -25472,18 +25446,6 @@
       "streamUrl": "http://142.132.158.102:8221/stream"
     },
     {
-      "id": "mercy_r_di_kabar_hu_04d86632",
-      "title": "Mercy Rádió - Kabaré",
-      "subtitle": "Comedy",
-      "location": "Hungary",
-      "genre": "Comedy",
-      "countryCode": "HU",
-      "language": "hungarian",
-      "clickCount": 17,
-      "bitrate": 160,
-      "streamUrl": "http://stream.mercyradio.eu/kabare.mp3"
-    },
-    {
       "id": "vcr_classica_hi_fi_venice_classic_radio_italia_it_8b2dc6ab",
       "title": "VCR Classica+ Hi-Fi | Venice Classic Radio Italia",
       "subtitle": "Classical",
@@ -27296,18 +27258,6 @@
       "streamUrl": "https://a6.asurahosting.com:7030/radio.mp3"
     },
     {
-      "id": "94_2_gr_403a8571",
-      "title": "Χώρος 94.2",
-      "subtitle": "Rock",
-      "location": "Greece",
-      "genre": "Rock",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://xoros.samos.aegean.gr/stream?1792959015622"
-    },
-    {
       "id": "brian_daly_ie_65953e07",
       "title": "BRIAN DALY",
       "subtitle": "Community Radio",
@@ -28784,18 +28734,6 @@
       "streamUrl": "https://cast5.asurahosting.com/proxy/sinidisi/stream"
     },
     {
-      "id": "oxygen_xmas_hu_e062403a",
-      "title": "Oxygen Xmas",
-      "subtitle": "Radio",
-      "location": "Hungary",
-      "genre": "Radio",
-      "countryCode": "HU",
-      "language": null,
-      "clickCount": 9,
-      "bitrate": 160,
-      "streamUrl": "http://oxygenmusic.hu:8000/xmas_320"
-    },
-    {
       "id": "open_106_7_gr_5ec7419e",
       "title": "ΕΡΤ Open 106.7",
       "subtitle": "News",
@@ -29430,6 +29368,42 @@
       "clickCount": 10,
       "bitrate": 192,
       "streamUrl": "https://server.bellaradio.it:8091/bellaradio.mp3"
+    },
+    {
+      "id": "hr_hrvatski_radio_bo_i_hr_419e61e9",
+      "title": "HR Hrvatski radio - Božić",
+      "subtitle": "Christmas",
+      "location": "Croatia",
+      "genre": "Christmas",
+      "countryCode": "HR",
+      "language": "croatian",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://29053.live.streamtheworld.com/HR_CHRISTMASAAC.aac?dist=bozic-program&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=4b5fd00b-9cbc-4d84-9a18-520e9212fd47"
+    },
+    {
+      "id": "bravo_icons_christmas_hr_8db8b83c",
+      "title": "Bravo Icons (Christmas)",
+      "subtitle": "Radio",
+      "location": "Croatia",
+      "genre": "Radio",
+      "countryCode": "HR",
+      "language": null,
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://relay1.social3.hr/radio/8330/radio.mp3"
+    },
+    {
+      "id": "oxygen_xmas_hu_e062403a",
+      "title": "Oxygen Xmas",
+      "subtitle": "Radio",
+      "location": "Hungary",
+      "genre": "Radio",
+      "countryCode": "HU",
+      "language": null,
+      "clickCount": 13,
+      "bitrate": 160,
+      "streamUrl": "http://oxygenmusic.hu:8000/xmas_320"
     }
   ]
 }

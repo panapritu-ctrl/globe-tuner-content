@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-24T04:57:12Z",
+  "updated": "2026-12-25T04:42:46Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -5018,19 +5018,6 @@
       "language": null,
       "clickCount": 1,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_kerstradio_noordzee_49499424",
-      "title": "Kerstradio Noordzee",
-      "subtitle": "Christmas Music",
-      "imageUrl": "",
-      "streamUrl": "http://stream.noordzee105.be:8000/krn",
-      "location": "West-Vlaanderen, Oostende, Belgium",
-      "genre": "Christmas Music",
-      "countryCode": "BE",
-      "language": "flemish",
-      "clickCount": 2,
-      "bitrate": 320
     },
     {
       "id": "rb2_ketnet_hits_96296561",
@@ -32370,18 +32357,6 @@
       "streamUrl": "https://wdr-radio.ard-mcdn.de/wdr/radio/wdr4swf/hls/master.m3u8"
     },
     {
-      "id": "radio_hellbach_de_2876ea2d",
-      "title": "Radio Hellbach",
-      "subtitle": "60S",
-      "location": "Germany",
-      "genre": "60S",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://server3.streamserver-unlimited.de:8569/stream1"
-    },
-    {
       "id": "absolut_ai_de_7d590fe2",
       "title": "Absolut AI",
       "subtitle": "Radio",
@@ -35382,18 +35357,6 @@
       "streamUrl": "https://stream.laut.fm/hasifromhell"
     },
     {
-      "id": "antenna_web_la_vella_ad_d0e766d3",
-      "title": "Antenna Web la Vella",
-      "subtitle": "Ad",
-      "location": "Andorra",
-      "genre": "Ad",
-      "countryCode": "AD",
-      "language": "catalan",
-      "clickCount": 9,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/Antenna-Web-la-Vella"
-    },
-    {
       "id": "radio_b138_at_a61959b5",
       "title": "Radio B138",
       "subtitle": "Radio",
@@ -36592,6 +36555,102 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "https://stream.klassikradio.de/feelgoodklassik/mp3-192/"
+    },
+    {
+      "id": "wdr_1_live_de_1b20d7de",
+      "title": "WDR 1 LIVE",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 29,
+      "bitrate": 192,
+      "streamUrl": "https://addrad.io/4WRP7j"
+    },
+    {
+      "id": "br_bayern_4_klassik_de_48b42f38",
+      "title": "BR Bayern 4 Klassik",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 19,
+      "bitrate": 0,
+      "streamUrl": "http://streams.br.de/br-klassik_2.m3u"
+    },
+    {
+      "id": "radio_erzgebirge_weihnachtsradio_de_de6a5751",
+      "title": "Radio Erzgebirge Weihnachtsradio",
+      "subtitle": "Weihnachten",
+      "location": "Germany",
+      "genre": "Weihnachten",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 19,
+      "bitrate": 128,
+      "streamUrl": "https://web.radio.radioerzgebirge.de/radioerzgebirge-weihnachten/stream/mp3"
+    },
+    {
+      "id": "sunshine_trance_de_809120d5",
+      "title": "Sunshine Trance",
+      "subtitle": "Electronic",
+      "location": "Germany",
+      "genre": "Electronic",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://sunsl.streamabc.net/sunsl-trance-mp3-192-6936250?sABC=67s589q6%230%234313or3p195706q13n90589o7061s597%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1744144854"
+    },
+    {
+      "id": "good_sound_de_de_8c4605fc",
+      "title": "good-sound.de",
+      "subtitle": "Alternative",
+      "location": "Germany",
+      "genre": "Alternative",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 13,
+      "bitrate": 320,
+      "streamUrl": "https://www.good-sound.de/goodsound.mp3"
+    },
+    {
+      "id": "tannenbaum_radio_de_a0828de8",
+      "title": "Tannenbaum Radio",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://tannenbaumradio.stream.laut.fm/tannenbaumradio"
+    },
+    {
+      "id": "comfort_fm_by_eb8a31c2",
+      "title": "Comfort FM",
+      "subtitle": "All Music",
+      "location": "Belarus",
+      "genre": "All Music",
+      "countryCode": "BY",
+      "language": "russian",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://comfortfm.by/play/stream.php"
+    },
+    {
+      "id": "gta_classics_de_028a40d7",
+      "title": "GTA-Classics",
+      "subtitle": "De",
+      "location": "Germany",
+      "genre": "De",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://gta-classics.stream.laut.fm/gta-classics"
     }
   ]
 }

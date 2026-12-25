@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-24T04:57:12Z",
+  "updated": "2026-12-25T04:42:46Z",
   "region": "asia",
   "part": 3,
   "of": 3,
@@ -8632,19 +8632,6 @@
       "bitrate": 64
     },
     {
-      "id": "rb2_serhat_fm_91_5_ddf94722",
-      "title": "Serhat FM 91.5",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://yayin.serhatfm.com:9150/stream",
-      "location": "Kırklareli, Türkiye",
-      "genre": "Radio",
-      "countryCode": "TR",
-      "language": "turkish",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "show_radyo_tr_7f1ef3",
       "title": "Show Radyo",
       "subtitle": "Radio",
@@ -10292,19 +10279,6 @@
       "countryCode": "TW",
       "language": "hokkien",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_station_a945e7f7",
-      "title": "好事聯播網 高雄港都",
-      "subtitle": "Music",
-      "imageUrl": "https://cooltv.top/logo/best983.webp",
-      "streamUrl": "http://202.39.43.67:1935/live/RA000012/chunklist.m3u8",
-      "location": "Taiwan, Republic Of China",
-      "genre": "Music",
-      "countryCode": "TW",
-      "language": "chinese",
-      "clickCount": 3,
       "bitrate": 128
     },
     {
@@ -13241,18 +13215,6 @@
       "streamUrl": "https://us1.amfmph.com/proxy/iceshout?mp=/mp32&1689430369832"
     },
     {
-      "id": "station_tw_52fb9c71",
-      "title": "好事聯播網 蓮花電台",
-      "subtitle": "Music",
-      "location": "Taiwan, Republic Of China",
-      "genre": "Music",
-      "countryCode": "TW",
-      "language": "chinese",
-      "clickCount": 6,
-      "bitrate": 0,
-      "streamUrl": "http://202.39.43.67:1935/live/RA000011/chunklist.m3u8"
-    },
-    {
       "id": "cgtn_t_rk_radyo_tr_06bcac84",
       "title": "CGTN Türk Radyo",
       "subtitle": "Radio",
@@ -13539,18 +13501,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "https://ssl4.radyotvonline.com/radyohome/ulkeradyo.stream_aac/playlist.m3u8"
-    },
-    {
-      "id": "station_tw_ad7bbc4a",
-      "title": "陽光電台",
-      "subtitle": "Radio",
-      "location": "Taiwan, Republic Of China",
-      "genre": "Radio",
-      "countryCode": "TW",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 0,
-      "streamUrl": "http://202.39.43.67:1935/live/RA000079/chunklist.m3u8"
     },
     {
       "id": "lp_world_fm_tr_6df5350a",
@@ -17405,18 +17355,6 @@
       "streamUrl": "http://25443.live.streamtheworld.com/POP90128AAC_SC"
     },
     {
-      "id": "xone_fm_vn_3b095ab8",
-      "title": "XONE FM",
-      "subtitle": "Pop",
-      "location": "Vietnam",
-      "genre": "Pop",
-      "countryCode": "VN",
-      "language": null,
-      "clickCount": 8,
-      "bitrate": 0,
-      "streamUrl": "https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/Wbo0diyYozY/zhls/playback-realtime/audio/e75e51f26db784e9dda6/audio.m3u8"
-    },
-    {
       "id": "easy_rock_baguio_ph_3da8bbd0",
       "title": "Easy Rock Baguio",
       "subtitle": "Radio",
@@ -17945,18 +17883,6 @@
       "streamUrl": "https://radio-org-01-ott.prd.go.th/pre_fm91"
     },
     {
-      "id": "nbt_south_digital_tv_channel_11_th_db634d92",
-      "title": "NBT South: digital tv channel 11",
-      "subtitle": "Radio",
-      "location": "Thailand",
-      "genre": "Radio",
-      "countryCode": "TH",
-      "language": "thai",
-      "clickCount": 17,
-      "bitrate": 3128,
-      "streamUrl": "https://cdn-edge.iiptvcdn.com/live_event/smil:a834-75a7-a662-db55-5fa3.smil/playlist.m3u8?null"
-    },
-    {
       "id": "metro_fm_tr_afa735eb",
       "title": "Metro FM",
       "subtitle": "Radio",
@@ -18123,18 +18049,6 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "https://n02-eu1.rcs.revma.com/s1zttsg3qtzuv"
-    },
-    {
-      "id": "tgrt_fm_tr_05d26e88",
-      "title": "TGRT FM",
-      "subtitle": "Radio",
-      "location": "Türkiye",
-      "genre": "Radio",
-      "countryCode": "TR",
-      "language": "turkish",
-      "clickCount": 9,
-      "bitrate": 200,
-      "streamUrl": "http://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fead000e2128.smil/playlist.m3u8"
     },
     {
       "id": "joyt_rk_fm_tr_ed655458",
@@ -18687,6 +18601,90 @@
       "clickCount": 10,
       "bitrate": 192,
       "streamUrl": "https://a10.asurahosting.com:8180/radio.mp3"
+    },
+    {
+      "id": "tgrt_fm_tr_7463ee25",
+      "title": "TGRT FM",
+      "subtitle": "News Talk Music",
+      "location": "Türkiye",
+      "genre": "News Talk Music",
+      "countryCode": "TR",
+      "language": "tr",
+      "clickCount": 67,
+      "bitrate": 96,
+      "streamUrl": "https://icecasttgrt.ihlasdigitalassets.com/tgrtfm"
+    },
+    {
+      "id": "88_3jia_cantopop_best_of_all_time_cantonese_song_sg_1b1d4359",
+      "title": "88.3JIA Cantopop - Best of All Time Cantonese Song",
+      "subtitle": "Radio",
+      "location": "Singapore",
+      "genre": "Radio",
+      "countryCode": "SG",
+      "language": null,
+      "clickCount": 20,
+      "bitrate": 96,
+      "streamUrl": "https://22253.live.streamtheworld.com/HARRYS_S02.mp3"
+    },
+    {
+      "id": "station_sa_4e42d775",
+      "title": "إذاعة الألفي — القرآن الكريم",
+      "subtitle": "Quran",
+      "location": "Saudi Arabia",
+      "genre": "Quran",
+      "countryCode": "SA",
+      "language": "arabic",
+      "clickCount": 18,
+      "bitrate": 0,
+      "streamUrl": "https://quran.el-alfy.com/audio/quran/001.mp3"
+    },
+    {
+      "id": "xone_fm_vn_3b095ab8",
+      "title": "XONE FM",
+      "subtitle": "Pop",
+      "location": "Vietnam",
+      "genre": "Pop",
+      "countryCode": "VN",
+      "language": null,
+      "clickCount": 16,
+      "bitrate": 0,
+      "streamUrl": "https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/Wbo0diyYozY/zhls/playback-realtime/audio/e75e51f26db784e9dda6/audio.m3u8"
+    },
+    {
+      "id": "radyo_home_ankara_havalar_tr_51d191b4",
+      "title": "Radyo Home - Ankara Havaları",
+      "subtitle": "Rest-Europe",
+      "location": "Türkiye",
+      "genre": "Rest-Europe",
+      "countryCode": "TR",
+      "language": "turkish",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://moondigitaledge.radyotvonline.net/ankarahavalari/playlist.m3u8"
+    },
+    {
+      "id": "96_5_fm_thinking_radio_th_2612b914",
+      "title": "96.5 FM Thinking Radio",
+      "subtitle": "News",
+      "location": "Thailand",
+      "genre": "News",
+      "countryCode": "TH",
+      "language": "thai",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://play-fm965.mcot.net/fm965/fm965.m3u8"
+    },
+    {
+      "id": "mavi_boncuk_fm_tr_3e06520e",
+      "title": "Mavi Boncuk Fm",
+      "subtitle": "Pop Music",
+      "location": "Türkiye",
+      "genre": "Pop Music",
+      "countryCode": "TR",
+      "language": "türkish",
+      "clickCount": 12,
+      "bitrate": 192,
+      "streamUrl": "https://live.sinirsizhost.com.tr/8065/stream"
     }
   ]
 }

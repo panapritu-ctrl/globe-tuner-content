@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-24T04:57:12Z",
+  "updated": "2026-12-25T04:42:46Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -19557,15 +19557,6 @@
       "countryCode": "XK"
     },
     {
-      "id": "radio_k4_shqip_xk",
-      "title": "Radio K4 Shqip",
-      "subtitle": "Hits / Pop",
-      "location": "Kosovo",
-      "genre": "Pop",
-      "countryCode": "XK",
-      "streamUrl": "http://fm.radiokfor.com:8080/;"
-    },
-    {
       "id": "rb_radio_plus_7a9f9737",
       "title": "Radio Plus",
       "subtitle": "Radio",
@@ -23839,18 +23830,6 @@
       "streamUrl": "http://xn--80aibovgem6j.xn--p1ai:8000/live256"
     },
     {
-      "id": "monte_carlo_ru_bbaa4d5a",
-      "title": "Monte Carlo",
-      "subtitle": "Easy-Listening",
-      "location": "The Russian Federation",
-      "genre": "Easy-Listening",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 5,
-      "bitrate": 100,
-      "streamUrl": "https://hls-01-montecarlo.hostingradio.ru/montecarlo/playlist.m3u8"
-    },
-    {
       "id": "50_ru_e3594336",
       "title": "50",
       "subtitle": "Рок",
@@ -23981,18 +23960,6 @@
       "clickCount": 5,
       "bitrate": 0,
       "streamUrl": "https://karasevuy.ru/radiostream"
-    },
-    {
-      "id": "station_ru_e49aef88",
-      "title": "Монтекарло Санкт Петербург",
-      "subtitle": "12+",
-      "location": "The Russian Federation",
-      "genre": "12+",
-      "countryCode": "RU",
-      "language": "russian",
-      "clickCount": 5,
-      "bitrate": 100,
-      "streamUrl": "https://hls-01-montecarlo.hostingradio.ru/montecarlo-spb/playlist.m3u8"
     },
     {
       "id": "vsemirnoeodesscoeradio_ua_162af971",
@@ -26933,6 +26900,18 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "http://radio.ukr.radio:8000/ur1-mp3-m"
+    },
+    {
+      "id": "monte_carlo_ru_bbaa4d5a",
+      "title": "Monte Carlo",
+      "subtitle": "Easy-Listening",
+      "location": "The Russian Federation",
+      "genre": "Easy-Listening",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 19,
+      "bitrate": 100,
+      "streamUrl": "https://hls-01-montecarlo.hostingradio.ru/montecarlo/playlist.m3u8"
     }
   ]
 }

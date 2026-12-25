@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-24T04:57:12Z",
+  "updated": "2026-12-25T04:42:46Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -36351,30 +36351,6 @@
       "streamUrl": "https://radiostream.mainkinzigradio.de/listen/main-kinzig-radio/radio.mp3"
     },
     {
-      "id": "br_bayern_4_klassik_de_48b42f38",
-      "title": "BR Bayern 4 Klassik",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 9,
-      "bitrate": 0,
-      "streamUrl": "http://streams.br.de/br-klassik_2.m3u"
-    },
-    {
-      "id": "wdr_1_live_de_1b20d7de",
-      "title": "WDR 1 LIVE",
-      "subtitle": "De",
-      "location": "Germany",
-      "genre": "De",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 8,
-      "bitrate": 192,
-      "streamUrl": "https://addrad.io/4WRP7j"
-    },
-    {
       "id": "bayern_1_de_dbed9bbb",
       "title": "Bayern 1",
       "subtitle": "De",
@@ -36937,6 +36913,66 @@
       "clickCount": 10,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
+    },
+    {
+      "id": "dr_p4_sj_lland_aac_dk_760081a0",
+      "title": "DR P4 Sjælland (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 14,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4sjaelland/masterab.m3u8"
+    },
+    {
+      "id": "dr_p4_nordjylland_aac_dk_412ae0ef",
+      "title": "DR P4 Nordjylland (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 14,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4nordjylland/masterab.m3u8"
+    },
+    {
+      "id": "christmas_movie_hits_de_029cd457",
+      "title": "Christmas MOVIE HITS",
+      "subtitle": "Adult Contemporary",
+      "location": "Germany",
+      "genre": "Adult Contemporary",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://0nlineradio.radioho.st/0r-christmas-movie-hits/mp3-192?ref=radio-browser-info"
+    },
+    {
+      "id": "90s00s_millennium_de_be3e2f18",
+      "title": "90s00s-millennium",
+      "subtitle": "2000S",
+      "location": "Germany",
+      "genre": "2000S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://regiocast.streamabc.net/regc-90s90s90s00s-mp3-192-4732500?sABC=6o219448%230%230p4s655nq99q14s63228nn919on7169p%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797362760"
+    },
+    {
+      "id": "schlager_radio_http_de_0a3a20eb",
+      "title": "Schlager Radio (HTTP)",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "http://stream.schlagerradio.de/b2-schlagerradio-national/mp3-192/"
     }
   ]
 }

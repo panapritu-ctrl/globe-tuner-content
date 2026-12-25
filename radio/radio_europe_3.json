@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-24T04:57:12Z",
+  "updated": "2026-12-25T04:42:46Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -15504,19 +15504,6 @@
       "bitrate": 107
     },
     {
-      "id": "rb2_myzen_radio_51a279e4",
-      "title": "MyZen Radio",
-      "subtitle": "Easy Listening",
-      "imageUrl": "",
-      "streamUrl": "https://stream.rcs.revma.com/gnn6u7czd8uvv",
-      "location": "France",
-      "genre": "Easy Listening",
-      "countryCode": "FR",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_mydoom_666_5f6081fb",
       "title": "Mydoom-666",
       "subtitle": "Radio",
@@ -16788,19 +16775,6 @@
       "genre": "Santé",
       "countryCode": "FR",
       "language": null,
-      "clickCount": 0,
-      "bitrate": 192
-    },
-    {
-      "id": "rb2_puissance_max_la_radio_3066bfc4",
-      "title": "Puissance Max la Radio",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.image-heberg.fr/files/17675323612993863926.png",
-      "streamUrl": "http://ecmanager2.pro-fhi.net:1220/;?type=http&nocache=1784537822",
-      "location": "Auvergne-Rhône-Alpes, France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": "franch",
       "clickCount": 0,
       "bitrate": 192
     },
@@ -27863,18 +27837,6 @@
       "streamUrl": "https://stream.zeno.fm/qbokroxv6yetv"
     },
     {
-      "id": "josema_metal_radio_es_845d53ba",
-      "title": "Josema Metal Radio",
-      "subtitle": "Grindcore",
-      "location": "Spain",
-      "genre": "Grindcore",
-      "countryCode": "ES",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 64,
-      "streamUrl": "https://radio.josema.zapto.org:8443/listen/metal/radio"
-    },
-    {
       "id": "stunt_radio_fr_2b8fb6d1",
       "title": "Stunt Radio",
       "subtitle": "Pop",
@@ -29351,18 +29313,6 @@
       "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8"
     },
     {
-      "id": "france24_fran_ais_fr_1ab4e9e9",
-      "title": "France24 Français",
-      "subtitle": "Information",
-      "location": "France",
-      "genre": "Information",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 20,
-      "bitrate": 105,
-      "streamUrl": "http://static.france24.com/live/F24_FR_LO_HLS/live_audio.m3u8"
-    },
-    {
       "id": "loca_fm_hard_techno_es_4119fe2c",
       "title": "Loca FM Hard Techno",
       "subtitle": "Music",
@@ -30081,6 +30031,42 @@
       "clickCount": 10,
       "bitrate": 255,
       "streamUrl": "https://novasanta.ice.infomaniak.ch/nova-santa-256.aac"
+    },
+    {
+      "id": "dazn_laliga_es_ae42c543",
+      "title": "DAZN LALIGA",
+      "subtitle": "Futbol",
+      "location": "Spain",
+      "genre": "Futbol",
+      "countryCode": "ES",
+      "language": "castellano. español",
+      "clickCount": 24,
+      "bitrate": 0,
+      "streamUrl": "https://13.hls.gd/ch2106/mono.m3u8?token=andreas80.v2_RuEn7ATvRxhYt-YUh3FkjxQWhQe2ccIFNY8Dwnrjp6czS7cRQngoN_OVp1jhwampYUx_1faz4PiELuU"
+    },
+    {
+      "id": "bikini_fm_es_229a9bdf",
+      "title": "Bikini FM",
+      "subtitle": "C Valenciana",
+      "location": "Spain",
+      "genre": "C Valenciana",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.emisorasmusicales.net/radio/8030/bikinifm.mp3"
+    },
+    {
+      "id": "radio_popular_herri_irratia_bilbao_es_fa13d764",
+      "title": "Radio Popular Herri Irratia - Bilbao",
+      "subtitle": "Local News",
+      "location": "Spain",
+      "genre": "Local News",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "http://79.137.33.224/radiopopular2"
     }
   ]
 }
