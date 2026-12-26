@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-26T04:41:57Z",
+  "updated": "2026-12-26T18:47:19Z",
   "region": "africa",
   "stations": [
     {
@@ -1519,19 +1519,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_sankofa_radio_64002a7b",
-      "title": "Sankofa Radio",
-      "subtitle": "Music, News",
-      "imageUrl": "https://cdn-radiotime-logos.tunein.com/s111596q.png",
-      "streamUrl": "https://ssl.nexuscast.com:8060/stream",
-      "location": "Ghana",
-      "genre": "Music",
-      "countryCode": "GH",
-      "language": "akan",
-      "clickCount": 3,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_secret_fm_online_d3138709",
       "title": "Secret Fm Online",
       "subtitle": "Variety",
@@ -1904,19 +1891,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_kingstone_0ba2a129",
-      "title": "KINGSTONE",
-      "subtitle": "Classical",
-      "imageUrl": "",
-      "streamUrl": "http://198.57.187.102:8080/kingston12",
-      "location": "Kenya",
-      "genre": "Classical",
-      "countryCode": "KE",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 140
-    },
-    {
       "id": "kameme_fm_ke_ac15c0",
       "title": "Kameme FM",
       "subtitle": "Radio",
@@ -2149,19 +2123,6 @@
       "language": "arabic",
       "clickCount": 3,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_chada_fm_f622d310",
-      "title": "Chada FM",
-      "subtitle": "Radio",
-      "imageUrl": "https://chada.ma/wp-content/uploads/2022/09/cropped-LOGO-CHADA-NEW-1.png",
-      "streamUrl": "https://stream.bodkas.com/playlist?id=chadafmradio",
-      "location": "Morocco",
-      "genre": "Radio",
-      "countryCode": "MA",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 128
     },
     {
       "id": "fayroz_ma_e8d4a7",
@@ -4183,19 +4144,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_station_26e47152",
-      "title": "الشيخ صلاح بو خاطر",
-      "subtitle": "قران",
-      "imageUrl": "",
-      "streamUrl": "https://qurango.net/radio/slaah_bukhatir",
-      "location": "Tunisia",
-      "genre": "قران",
-      "countryCode": "TN",
-      "language": "العربية",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_station_55ecc6c2",
       "title": "الشيخ فارس عباد",
       "subtitle": "قران",
@@ -4396,15 +4344,6 @@
       "genre": "Devotional",
       "countryCode": "TZ",
       "streamUrl": "https://s2.citrus3.com:8050/stream"
-    },
-    {
-      "id": "wasafi_fm_tz_b2219f",
-      "title": "Wasafi Fm",
-      "subtitle": "Radio",
-      "location": "Tanzania, United Republic Of Tanzania",
-      "genre": "Radio",
-      "streamUrl": "http://streaming.radionomy.com/JamendoLounge",
-      "countryCode": "TZ"
     },
     {
       "id": "107_3_bbc_radio_uganda_ug_1647ef",
@@ -6986,19 +6925,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_afrobeat_radio_7701a154",
-      "title": "afrobeat radio",
-      "subtitle": "Radio",
-      "imageUrl": "https://afrobeatradio.org/assets/images/iso-ar-clr.webp",
-      "streamUrl": "https://broadcast.icast.world/listen/afrobeatradio/radio.mp3",
-      "location": "South Africa",
-      "genre": "Radio",
-      "countryCode": "ZA",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_jacaranda_high_5fcebb16",
       "title": "jacaranda_high",
       "subtitle": "Radio",
@@ -8840,18 +8766,6 @@
       "streamUrl": "http://mediaserv38.live-streams.nl:8006/live"
     },
     {
-      "id": "christian_life_radio_ug_0425df4a",
-      "title": "Christian life radio",
-      "subtitle": "Christian",
-      "location": "Uganda",
-      "genre": "Christian",
-      "countryCode": "UG",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://ice64.securenetsystems.net/CLR1MP3"
-    },
-    {
       "id": "jazz_ethopia_world_et_290e90f9",
       "title": "Jazz Ethopia World",
       "subtitle": "Radio",
@@ -10064,18 +9978,6 @@
       "streamUrl": "https://stream.zeno.fm/r3bdvssp6yzuv"
     },
     {
-      "id": "k_sun66_the_hits_dz_8f9ea4b0",
-      "title": "K-SUN66 \"THE HITS\"",
-      "subtitle": "Classic Rock",
-      "location": "Algeria",
-      "genre": "Classic Rock",
-      "countryCode": "DZ",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 192,
-      "streamUrl": "https://radio8.pro-fhi.net/listen/ksunclassics/stream.mp3"
-    },
-    {
       "id": "k_sun66_the_diner_dz_97ab9b93",
       "title": "K-SUN66 - The Diner",
       "subtitle": "Jazz",
@@ -10086,18 +9988,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/hmxb7e243mruv"
-    },
-    {
-      "id": "k_sun66_the_road_dz_b49aa7d3",
-      "title": "K-SUN66 — THE ROAD",
-      "subtitle": "Classic Rock",
-      "location": "Algeria",
-      "genre": "Classic Rock",
-      "countryCode": "DZ",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 192,
-      "streamUrl": "https://radio8.pro-fhi.net/listen/ksunclassics/stream"
     },
     {
       "id": "k_sun66_the_river_dz_38c45c6f",
@@ -10244,18 +10134,6 @@
       "streamUrl": "https://stream.zeno.fm/mvtbzpenhzzuv"
     },
     {
-      "id": "jojo_fm_mw_6806da13",
-      "title": "JoJo FM",
-      "subtitle": "News",
-      "location": "Malawi",
-      "genre": "News",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 4,
-      "bitrate": 192,
-      "streamUrl": "https://live.netradio.pro/listen/jojofm/radio.mp3"
-    },
-    {
       "id": "tiwale_radio_station_mw_55989549",
       "title": "TIWALE RADIO STATION",
       "subtitle": "Christian",
@@ -10362,18 +10240,6 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/zz40oe1wtfwtv"
-    },
-    {
-      "id": "breeze_fm_91_2_zw_3b2274d1",
-      "title": "Breeze FM 91.2",
-      "subtitle": "News",
-      "location": "Zimbabwe",
-      "genre": "News",
-      "countryCode": "ZW",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zeno.fm/d1vbtsfem98uv"
     },
     {
       "id": "kingdom_live_radio_247_gospel_zw_2c2de001",
@@ -11192,18 +11058,6 @@
       "streamUrl": "https://stream.zeno.fm/n5r034egx4zuv"
     },
     {
-      "id": "linga_fm_mw_08319eef",
-      "title": "Linga FM",
-      "subtitle": "Education",
-      "location": "Malawi",
-      "genre": "Education",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://live.netradio.pro/listen/lingfm/radio.mp3"
-    },
-    {
       "id": "afrobeats_fm_za_5ecb8082",
       "title": "AFROBEATS FM",
       "subtitle": "Radio",
@@ -11382,18 +11236,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "https://paineldj5.com.br:20129/stream"
-    },
-    {
-      "id": "radio_veritas_cm_c5cf4dc4",
-      "title": "Radio Veritas",
-      "subtitle": "Christian",
-      "location": "Cameroon",
-      "genre": "Christian",
-      "countryCode": "CM",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zeno.fm/habvtzvnqxiuv"
     },
     {
       "id": "radio_elyssa_tn_5fd3fae7",
@@ -12056,18 +11898,6 @@
       "streamUrl": "https://stream.zeno.fm/vk1yf5a8z98uv"
     },
     {
-      "id": "happy_fm_gh_021125f4",
-      "title": "Happy Fm",
-      "subtitle": "News",
-      "location": "Ghana",
-      "genre": "News",
-      "countryCode": "GH",
-      "language": "akan",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://atunwadigital.streamguys1.com/happyfm989accra"
-    },
-    {
       "id": "holo_vibe_cm_25f56e7e",
       "title": "HOLO VIBE",
       "subtitle": "Dance",
@@ -12198,18 +12028,6 @@
       "clickCount": 41,
       "bitrate": 128,
       "streamUrl": "https://listen.rba.co.rw:8008/rwanda/"
-    },
-    {
-      "id": "omniradio_salah_bukhatir_eg_14153ec2",
-      "title": "OmniRadio - Salah Bukhatir (صلاح بوخاطر)",
-      "subtitle": "Arabic",
-      "location": "Egypt",
-      "genre": "Arabic",
-      "countryCode": "EG",
-      "language": "ar",
-      "clickCount": 11,
-      "bitrate": 32,
-      "streamUrl": "https://radio.xecod.com/station/salah-bukhatir"
     },
     {
       "id": "omniradio_sheikh_adelrayan_eg_a5af3052",
@@ -12416,18 +12234,6 @@
       "streamUrl": "https://eu4.fastcast4u.com/proxy/lancguma?mp=/1"
     },
     {
-      "id": "chanco_community_radio_mw_f0090ed6",
-      "title": "Chanco Community Radio",
-      "subtitle": "Education",
-      "location": "Malawi",
-      "genre": "Education",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://live.netradio.pro/listen/chanco/radio.mp3"
-    },
-    {
       "id": "c_y_a_m_a_radio_malawi_mw_aa183add",
       "title": "C.Y.A.M.A Radio Malawi",
       "subtitle": "Christian",
@@ -12558,18 +12364,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://c30.radioboss.fm:9050/stream"
-    },
-    {
-      "id": "lilanguka_radio_mw_b2a58b07",
-      "title": "Lilanguka Radio",
-      "subtitle": "Christian",
-      "location": "Malawi",
-      "genre": "Christian",
-      "countryCode": "MW",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://live.netradio.pro/listen/nguka/radio.mp3"
     },
     {
       "id": "radio_tokpa_bj_d2f98745",
@@ -13028,18 +12822,6 @@
       "streamUrl": "https://stream.zeno.fm/5x61r9a8azzuv"
     },
     {
-      "id": "royal_fm_cameroun_cm_49b65aa8",
-      "title": "Royal FM Cameroun",
-      "subtitle": "Cameroon",
-      "location": "Cameroon",
-      "genre": "Cameroon",
-      "countryCode": "CM",
-      "language": "french",
-      "clickCount": 4,
-      "bitrate": 80,
-      "streamUrl": "http://server.it-innov.com:8000/royalfm.mp3"
-    },
-    {
       "id": "radio_mishapi_24_cd_3da2ccf0",
       "title": "Radio Mishapi 24",
       "subtitle": "Radio",
@@ -13170,18 +12952,6 @@
       "clickCount": 7,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/yandf6mhsuhvv"
-    },
-    {
-      "id": "mitundu_community_radio_mw_6817da2e",
-      "title": "Mitundu Community Radio",
-      "subtitle": "News",
-      "location": "Malawi",
-      "genre": "News",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 6,
-      "bitrate": 192,
-      "streamUrl": "https://live.netradio.pro/listen/mtcr/radio.mp3"
     },
     {
       "id": "jambo_fm_cm_aa5f05ff",
@@ -13928,18 +13698,6 @@
       "streamUrl": "https://stream.zeno.fm/0k4sknvq1p8uv"
     },
     {
-      "id": "r_dio_morena_comercial_ao_0ff01eac",
-      "title": "Rádio Morena Comercial",
-      "subtitle": "News",
-      "location": "Angola",
-      "genre": "News",
-      "countryCode": "AO",
-      "language": "portuguese",
-      "clickCount": 10,
-      "bitrate": 128,
-      "streamUrl": "https://stream-179.surfernetwork.com/yda95lbllawtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZGE5NWxibGxhd3R2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJDUjFWd0FaVlJMU3FIRnp4ZzhGVHl3IiwiaWF0IjoxNzk2MDAwNDI3LCJleHAiOjE3OTYwMDA0ODd9.Lann6843NfV8KGAFdt9R76MOqe_MTZIWz49w43bn3AE"
-    },
-    {
       "id": "radio_nuit_blanche_ci_68fadc13",
       "title": "Radio Nuit Blanche",
       "subtitle": "Talk",
@@ -14118,18 +13876,6 @@
       "clickCount": 15,
       "bitrate": 128,
       "streamUrl": "https://listen.radioking.com/radio/597841/stream/658903"
-    },
-    {
-      "id": "antenna_web_niamey_ne_aba6a785",
-      "title": "Antenna Web Niamey",
-      "subtitle": "Africa",
-      "location": "The Niger",
-      "genre": "Africa",
-      "countryCode": "NE",
-      "language": "french",
-      "clickCount": 15,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebNiamey"
     },
     {
       "id": "skyrock_alger_dz_bc245e3f",
@@ -14324,18 +14070,6 @@
       "streamUrl": "https://listen.radioking.com/radio/508756/stream/566446"
     },
     {
-      "id": "mfm_tunisie_tn_4e08cd45",
-      "title": "MFM Tunisie",
-      "subtitle": "Africa",
-      "location": "Tunisia",
-      "genre": "Africa",
-      "countryCode": "TN",
-      "language": "arabic",
-      "clickCount": 10,
-      "bitrate": 128,
-      "streamUrl": "https://mfmtunisie.toutech.net/mfmlive"
-    },
-    {
       "id": "kanele_97_7_fm_zm_166944ad",
       "title": "Kanele 97.7 FM",
       "subtitle": "News",
@@ -14358,18 +14092,6 @@
       "clickCount": 9,
       "bitrate": 64,
       "streamUrl": "https://live.paineldj.com.br/proxy/rnangola?mp=/stream"
-    },
-    {
-      "id": "antenna_web_luanda_ao_1a6b0c80",
-      "title": "Antenna Web Luanda",
-      "subtitle": "Africa",
-      "location": "Angola",
-      "genre": "Africa",
-      "countryCode": "AO",
-      "language": "portuguese",
-      "clickCount": 9,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennawebAngola"
     },
     {
       "id": "hausafulani_radio_cm_0cd6c796",
@@ -14672,30 +14394,6 @@
       "streamUrl": "https://stream.zeno.fm/v7v98w9vhchvv"
     },
     {
-      "id": "radio_bonne_nouvelle_ga_4eea7746",
-      "title": "Radio Bonne Nouvelle",
-      "subtitle": "Africa",
-      "location": "Gabon",
-      "genre": "Africa",
-      "countryCode": "GA",
-      "language": "french",
-      "clickCount": 7,
-      "bitrate": 96,
-      "streamUrl": "https://studio.webradio.solutions:7001/stream"
-    },
-    {
-      "id": "antenna_web_khartum_sd_65176034",
-      "title": "Antenna Web Khartum",
-      "subtitle": "Africa",
-      "location": "The Sudan",
-      "genre": "Africa",
-      "countryCode": "SD",
-      "language": "arabic",
-      "clickCount": 7,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebKhartum"
-    },
-    {
       "id": "station_sd_6980856a",
       "title": "⬤ إذاعة المقرن ⬤",
       "subtitle": "Africa",
@@ -14732,18 +14430,6 @@
       "streamUrl": "https://stream.zeno.fm/hnp45knerm0uv"
     },
     {
-      "id": "antenna_web_mbabane_sz_5f18756b",
-      "title": "Antenna Web Mbabane",
-      "subtitle": "Africa",
-      "location": "Eswatini",
-      "genre": "Africa",
-      "countryCode": "SZ",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebMbabane"
-    },
-    {
       "id": "skyrock_tunis_tn_abb31ece",
       "title": "Skyrock Tunis",
       "subtitle": "Africa",
@@ -14754,18 +14440,6 @@
       "clickCount": 7,
       "bitrate": 128,
       "streamUrl": "https://icecast.skyrock.net/s/tunis_aac_64k"
-    },
-    {
-      "id": "antenna_web_tunisi_tn_284082bc",
-      "title": "Antenna Web Tunisi",
-      "subtitle": "Africa",
-      "location": "Tunisia",
-      "genre": "Africa",
-      "countryCode": "TN",
-      "language": "arabic",
-      "clickCount": 7,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebTunisi"
     },
     {
       "id": "radio_maria_tz_83324d24",
@@ -14900,18 +14574,6 @@
       "streamUrl": "https://radio10rwanda-atunwadigital.streamguys1.com/Radio10Rwanda"
     },
     {
-      "id": "station_sd_9d91192a",
-      "title": "۩ الزاوية التجانية ۩",
-      "subtitle": "Africa",
-      "location": "The Sudan",
-      "genre": "Africa",
-      "countryCode": "SD",
-      "language": "arabic",
-      "clickCount": 6,
-      "bitrate": 32,
-      "streamUrl": "https://tijaniyyah.asuscomm.com:8000/stream/1/"
-    },
-    {
       "id": "station_sd_03d17a24",
       "title": "۩ السيادة ۩",
       "subtitle": "Africa",
@@ -14946,18 +14608,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/s1e9xquzk18uv"
-    },
-    {
-      "id": "antenna_web_addis_abeba_et_4dc2fe0f",
-      "title": "Antenna Web Addis Abeba",
-      "subtitle": "Africa",
-      "location": "Ethiopia",
-      "genre": "Africa",
-      "countryCode": "ET",
-      "language": "amharic",
-      "clickCount": 26,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebEtiopia"
     },
     {
       "id": "radio_maisha_ke_30a3db85",
@@ -15032,18 +14682,6 @@
       "streamUrl": "https://stream.zeno.fm/zedt9fv1w0hvv"
     },
     {
-      "id": "antenna_web_gondar_et_a946a19b",
-      "title": "Antenna Web Gondar",
-      "subtitle": "Africa",
-      "location": "Ethiopia",
-      "genre": "Africa",
-      "countryCode": "ET",
-      "language": "amharic",
-      "clickCount": 11,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebGondar"
-    },
-    {
       "id": "capital_fm_kenya_ke_5bb93a23",
       "title": "Capital Fm Kenya",
       "subtitle": "Africa",
@@ -15078,18 +14716,6 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "https://play.streamafrica.net/vol"
-    },
-    {
-      "id": "sibuka_fm_tz_dac28964",
-      "title": "Sibuka Fm",
-      "subtitle": "Africa",
-      "location": "United Republic Of Tanzania",
-      "genre": "Africa",
-      "countryCode": "TZ",
-      "language": "english",
-      "clickCount": 10,
-      "bitrate": 192,
-      "streamUrl": "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     },
     {
       "id": "street_one_radio_tz_f3042556",
@@ -15150,18 +14776,6 @@
       "clickCount": 9,
       "bitrate": 128,
       "streamUrl": "https://swahilipotfm.out.airtime.pro/swahilipotfm_a"
-    },
-    {
-      "id": "chisomo_radio_station_mw_18fb4b0b",
-      "title": "Chisomo Radio Station",
-      "subtitle": "Adult Contemporary",
-      "location": "Malawi",
-      "genre": "Adult Contemporary",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 9,
-      "bitrate": 128,
-      "streamUrl": "https://live.netradio.pro:3082/radio.mp3?&amp;_ic2=1"
     },
     {
       "id": "radio_voice_of_the_cross_rvc_koume_cm_b5362701",
@@ -15246,18 +14860,6 @@
       "clickCount": 8,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/181zrps10a0uv"
-    },
-    {
-      "id": "mphate_community_radio_mw_4f1280e9",
-      "title": "Mphate Community Radio",
-      "subtitle": "News",
-      "location": "Malawi",
-      "genre": "News",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 8,
-      "bitrate": 320,
-      "streamUrl": "https://live.netradio.pro/listen/mphate/radio.mp3"
     },
     {
       "id": "kc_radio_kigali_rw_12fac00d",
@@ -15476,18 +15078,6 @@
       "streamUrl": "https://cast3.asurahosting.com/proxy/jambocom/stream"
     },
     {
-      "id": "times_fm_tz_dc9983dd",
-      "title": "Times FM",
-      "subtitle": "Africa",
-      "location": "United Republic Of Tanzania",
-      "genre": "Africa",
-      "countryCode": "TZ",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zeno.fm/3aorzyvpaymuv"
-    },
-    {
       "id": "baba_fm_87_7_ug_7d079c46",
       "title": "Baba FM 87.7",
       "subtitle": "Africa",
@@ -15570,18 +15160,6 @@
       "clickCount": 6,
       "bitrate": 192,
       "streamUrl": "https://play.streamafrica.net/bembeke"
-    },
-    {
-      "id": "92_8_radio_o_rw_49d86bfb",
-      "title": "92.8 Radio O",
-      "subtitle": "Africa",
-      "location": "Rwanda",
-      "genre": "Africa",
-      "countryCode": "RW",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zeno.fm/wek79fxvy7zuv"
     },
     {
       "id": "radio_dakar_internationale_sn_0f86bbb1",
@@ -15692,18 +15270,6 @@
       "streamUrl": "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac"
     },
     {
-      "id": "rubanda_tukore_fm_ug_88597ac9",
-      "title": "Rubanda Tukore Fm",
-      "subtitle": "Africa",
-      "location": "Uganda",
-      "genre": "Africa",
-      "countryCode": "UG",
-      "language": "english",
-      "clickCount": 13,
-      "bitrate": 80,
-      "streamUrl": "https://stream.zeno.fm/449xd1stlsqtv"
-    },
-    {
       "id": "sdn_radio_ug_34e5b8a2",
       "title": "SDN Radio",
       "subtitle": "Africa",
@@ -15774,18 +15340,6 @@
       "clickCount": 8,
       "bitrate": 192,
       "streamUrl": "https://a11.asurahosting.com:7360/angola.mp3"
-    },
-    {
-      "id": "antenna_web_libreville_ga_6ee5c0da",
-      "title": "Antenna Web Libreville",
-      "subtitle": "Africa",
-      "location": "Gabon",
-      "genre": "Africa",
-      "countryCode": "GA",
-      "language": "french",
-      "clickCount": 8,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebLibreville"
     },
     {
       "id": "oyerepa_100_7_fm_gh_8c0573a3",
@@ -15932,18 +15486,6 @@
       "streamUrl": "https://stream.zeno.fm/1g8bb8ueuuhvv"
     },
     {
-      "id": "99_5_global_fm_bahamas_ug_10129491",
-      "title": "99.5 Global Fm Bahamas",
-      "subtitle": "Music",
-      "location": "Uganda",
-      "genre": "Music",
-      "countryCode": "UG",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 32,
-      "streamUrl": "http://ice64.securenetsystems.net/GLOBALBS"
-    },
-    {
       "id": "radio_b_nin_bj_e5472595",
       "title": "Radio Bénin",
       "subtitle": "Africa",
@@ -16002,18 +15544,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://s7.myradiostream.com:60218/;;"
-    },
-    {
-      "id": "dzimwe_community_radio_mw_2631946b",
-      "title": "Dzimwe Community Radio",
-      "subtitle": "Africa",
-      "location": "Malawi",
-      "genre": "Africa",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://live.netradio.pro/listen/dzimw/radio.mp3"
     },
     {
       "id": "rumphi_community_radio_rumphi_fm_mw_44fb0489",
@@ -16076,18 +15606,6 @@
       "streamUrl": "https://eu7.fastcast4u.com/proxy/energy?mp=%2F1"
     },
     {
-      "id": "ijwi_ry_ubugorozi_rw_946a9969",
-      "title": "Ijwi ry Ubugorozi",
-      "subtitle": "Africa",
-      "location": "Rwanda",
-      "genre": "Africa",
-      "countryCode": "RW",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://listen.radioking.com/radio/627886/stream/690256"
-    },
-    {
       "id": "mlimi_radio_mw_66c18228",
       "title": "Mlimi Radio",
       "subtitle": "Education",
@@ -16134,18 +15652,6 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/s0244utefg8uv"
-    },
-    {
-      "id": "antenna_web_gitega_bi_798fa811",
-      "title": "Antenna Web Gitega",
-      "subtitle": "Africa",
-      "location": "Burundi",
-      "genre": "Africa",
-      "countryCode": "BI",
-      "language": "french",
-      "clickCount": 9,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebGitega"
     },
     {
       "id": "alefamusic_mg_339f8782",
@@ -16268,18 +15774,6 @@
       "streamUrl": "https://stream.zeno.fm/0famqyaljaotv"
     },
     {
-      "id": "antenna_web_monrovia_lr_da39be9e",
-      "title": "Antenna Web Monrovia",
-      "subtitle": "Africa",
-      "location": "Liberia",
-      "genre": "Africa",
-      "countryCode": "LR",
-      "language": "english",
-      "clickCount": 7,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebMonrovia"
-    },
-    {
       "id": "105_7_fm_ly_b9328d09",
       "title": "إذاعة نور الإيمان المسموعة 105.7 FM",
       "subtitle": "Radio",
@@ -16364,30 +15858,6 @@
       "streamUrl": "https://stream.zeno.fm/568yfwna2rhvv"
     },
     {
-      "id": "mgonda_fm_tz_20b14dfa",
-      "title": "Mgonda fm",
-      "subtitle": "Radio",
-      "location": "United Republic Of Tanzania",
-      "genre": "Radio",
-      "countryCode": "TZ",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "https://live.radioworld.fm/stream/mgonda"
-    },
-    {
-      "id": "antenna_web_massaua_er_de68623b",
-      "title": "Antenna Web Massaua",
-      "subtitle": "Africa",
-      "location": "Eritrea",
-      "genre": "Africa",
-      "countryCode": "ER",
-      "language": "arabic",
-      "clickCount": 6,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebEritrea"
-    },
-    {
       "id": "cevam_radio_mg_8b4d724d",
       "title": "Cevam Radio",
       "subtitle": "Africa",
@@ -16422,18 +15892,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/9ougf5vnqyhvv"
-    },
-    {
-      "id": "isaiah_fm_ug_6e635088",
-      "title": "Isaiah Fm",
-      "subtitle": "The Promise",
-      "location": "Uganda",
-      "genre": "The Promise",
-      "countryCode": "UG",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 32,
-      "streamUrl": "https://ice66.securenetsystems.net/FFBN?playSessionID=8D29A2B7-D966-0B14-AFCD7A340AFA6C15"
     },
     {
       "id": "kwazulu_natal_104_4_fm_safm_za_e8ff6f8a",
@@ -16496,18 +15954,6 @@
       "streamUrl": "http://s32.myradiostream.com:18066/listen.mp3"
     },
     {
-      "id": "antenna_web_conakry_gn_e8562592",
-      "title": "Antenna Web Conakry",
-      "subtitle": "Africa",
-      "location": "Guinea",
-      "genre": "Africa",
-      "countryCode": "GN",
-      "language": "french",
-      "clickCount": 5,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebConakry"
-    },
-    {
       "id": "sulwe_fm_ke_ef4a4cf6",
       "title": "Sulwe FM",
       "subtitle": "Africa",
@@ -16518,18 +15964,6 @@
       "clickCount": 12,
       "bitrate": 50,
       "streamUrl": "https://sulwefm-atunwadigital.streamguys1.com/sulwefm"
-    },
-    {
-      "id": "bethel_radio_rw_rw_74f8d5b0",
-      "title": "Bethel Radio (RW)",
-      "subtitle": "Africa",
-      "location": "Rwanda",
-      "genre": "Africa",
-      "countryCode": "RW",
-      "language": "english",
-      "clickCount": 10,
-      "bitrate": 128,
-      "streamUrl": "https://a5.asurahosting.com:7290/Rwanda"
     },
     {
       "id": "accra_fm_gh_ed171277",
@@ -16868,18 +16302,6 @@
       "streamUrl": "https://stream.zeno.fm/tx5ktvnp4ehvv"
     },
     {
-      "id": "antenna_web_kigali_rw_1d9ed315",
-      "title": "Antenna Web Kigali",
-      "subtitle": "Africa",
-      "location": "Rwanda",
-      "genre": "Africa",
-      "countryCode": "RW",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebKigali"
-    },
-    {
       "id": "93_3_kfm_ug_bb2766d8",
       "title": "93.3 KFM",
       "subtitle": "Africa",
@@ -16890,18 +16312,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://worldradio.online/proxy/?q=http%3A%2F%2Fradio.kfm.co.ug%3A8000%2Fstream&plugin_id=13399&site_id=13513928"
-    },
-    {
-      "id": "byta_fm_zm_f0be19f8",
-      "title": "Byta FM",
-      "subtitle": "News",
-      "location": "Zambia",
-      "genre": "News",
-      "countryCode": "ZM",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 96,
-      "streamUrl": "https://s13.myradiostream.com/38946/listen.mp3"
     },
     {
       "id": "utuntu_fm_zm_8e67787e",
@@ -17000,18 +16410,6 @@
       "streamUrl": "https://stream.zeno.fm/1iyvqiofnrxtv"
     },
     {
-      "id": "yfm_979_takoradi_gh_4f66b258",
-      "title": "YFm 979 Takoradi",
-      "subtitle": "Entertainment",
-      "location": "Ghana",
-      "genre": "Entertainment",
-      "countryCode": "GH",
-      "language": "akan",
-      "clickCount": 6,
-      "bitrate": 64,
-      "streamUrl": "https://atunwadigital.streamguys1.com/yfm979takoradi"
-    },
-    {
       "id": "hoodradio_kenya_ke_47372d1c",
       "title": "HoodRadio Kenya",
       "subtitle": "Africa",
@@ -17060,18 +16458,6 @@
       "streamUrl": "https://muugafm-atunwadigital.streamguys1.com/muugafm"
     },
     {
-      "id": "bethel_radio_kenya_ke_bb20ce2d",
-      "title": "Bethel Radio (Kenya)",
-      "subtitle": "Africa",
-      "location": "Kenya",
-      "genre": "Africa",
-      "countryCode": "KE",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://a5.asurahosting.com:7290/Kenya"
-    },
-    {
       "id": "radio_kassara_barikama_ml_c4991c7d",
       "title": "Radio Kassara barikama",
       "subtitle": "Africa",
@@ -17082,18 +16468,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://stream.zenolive.com/u5u4gvaxh4duv"
-    },
-    {
-      "id": "choice_fm_national_radio_mw_2da98c28",
-      "title": "Choice FM National Radio",
-      "subtitle": "Talk",
-      "location": "Malawi",
-      "genre": "Talk",
-      "countryCode": "MW",
-      "language": "chichewa",
-      "clickCount": 6,
-      "bitrate": 192,
-      "streamUrl": "https://live.netradio.pro/listen/choicemw/radio.mp3"
     },
     {
       "id": "tmc_radio_ng_843da0a7",
@@ -17214,18 +16588,6 @@
       "clickCount": 5,
       "bitrate": 64,
       "streamUrl": "https://angelfm-atunwadigital.streamguys1.com/angelfm"
-    },
-    {
-      "id": "otec_fm_gh_959fb271",
-      "title": "Otec FM",
-      "subtitle": "Africa",
-      "location": "Ghana",
-      "genre": "Africa",
-      "countryCode": "GH",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zeno.fm/e9epazpy1xmtv"
     },
     {
       "id": "star_fm_101_5_ng_12ed6281",
@@ -17420,18 +16782,6 @@
       "streamUrl": "https://s3.radio.co/s97f38db97/listen"
     },
     {
-      "id": "antenna_web_n_djamena_td_9e1d566b",
-      "title": "Antenna Web N'Djamena",
-      "subtitle": "Africa",
-      "location": "Chad",
-      "genre": "Africa",
-      "countryCode": "TD",
-      "language": "arabic",
-      "clickCount": 19,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebCiad"
-    },
-    {
       "id": "radio_nasroulahi_fm_sn_11cbaa4a",
       "title": "Radio Nasroulahi FM",
       "subtitle": "Africa",
@@ -17552,30 +16902,6 @@
       "streamUrl": "https://stream.zeno.fm/6ukexvkz6k0uv"
     },
     {
-      "id": "iteka_fm_bi_a3c62443",
-      "title": "Iteka FM",
-      "subtitle": "Africa",
-      "location": "Burundi",
-      "genre": "Africa",
-      "countryCode": "BI",
-      "language": "french",
-      "clickCount": 33,
-      "bitrate": 128,
-      "streamUrl": "https://stream.zeno.fm/nsmhaykzqf9uv"
-    },
-    {
-      "id": "antenna_web_harare_zw_d84f394a",
-      "title": "Antenna Web Harare",
-      "subtitle": "Africa",
-      "location": "Zimbabwe",
-      "genre": "Africa",
-      "countryCode": "ZW",
-      "language": "english",
-      "clickCount": 24,
-      "bitrate": 320,
-      "streamUrl": "https://tinyurl.com/AntennaWebHarare"
-    },
-    {
       "id": "radio_oc_an_indien_km_aa8277d4",
       "title": "Radio Océan Indien",
       "subtitle": "Africa",
@@ -17634,18 +16960,6 @@
       "clickCount": 9,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/sx1rtiepnwitv"
-    },
-    {
-      "id": "eritrean_ethiopian_music_er_c5f954e3",
-      "title": "Eritrean/Ethiopian music",
-      "subtitle": "Radio",
-      "location": "Eritrea",
-      "genre": "Radio",
-      "countryCode": "ER",
-      "language": null,
-      "clickCount": 19,
-      "bitrate": 56,
-      "streamUrl": "https://linuxfreelancer.com:8443/test.mp3"
     },
     {
       "id": "kam_radio_ng_1901c487",
@@ -17898,18 +17212,6 @@
       "clickCount": 12,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/npdpjb8iyesvv"
-    },
-    {
-      "id": "radio_gold_gh_b28cf3e9",
-      "title": "Radio Gold",
-      "subtitle": "Africa",
-      "location": "Ghana",
-      "genre": "Africa",
-      "countryCode": "GH",
-      "language": "english",
-      "clickCount": 12,
-      "bitrate": 48,
-      "streamUrl": "https://radiogold-atunwadigital.streamguys1.com/radiogold"
     },
     {
       "id": "city_fm_gh_d63f4358",
