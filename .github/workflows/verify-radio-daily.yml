@@ -6,9 +6,9 @@ name: Verify radio (daily, deep audio check)
 #      catches stations whose web server is healthy (200, plausible
 #      Content-Type) but whose actual encoder feed is dead, which a plain
 #      HTTP check can't tell apart from the real thing.
-#   2. Sharded: only checks ~1/15th of the radio catalog per day (stable,
+#   2. Sharded: only checks ~1/7th of the radio catalog per day (stable,
 #      id-hash based — see shard_of() in verify_stations.py), so the full
-#      ~33k-station catalog gets fully re-verified once every 15 days
+#      ~33k-station catalog gets fully re-verified once a week
 #      without one huge daily burst, and a run that's delayed or skipped by
 #      GitHub just self-heals on the next date-based shard — no cursor file.
 # Then runs grow_stations.py so the catalog keeps growing daily too, not
@@ -48,7 +48,7 @@ jobs:
         # Lower concurrency than the weekly job's 300 — each check here
         # spawns a real ffprobe process (heavier than a plain HTTP request),
         # so this trades some throughput for not overloading the runner.
-        run: python3 verify_stations.py --only radio --ffprobe --shard-cycle-days 15 --concurrency 25 --timeout 8 --retries 2
+        run: python3 verify_stations.py --only radio --ffprobe --shard-cycle-days 7 --concurrency 40 --timeout 8 --retries 2
 
       - name: Run growth (add new verified radio stations)
         # Keeps adding, not just removing — capped at 500/run to keep
@@ -68,7 +68,7 @@ jobs:
           git add -A
           git commit -m "Auto-update (radio, daily): remove dead stations in today's shard, add newly verified ones
 
-          Scheduled run of verify_stations.py --ffprobe --shard-cycle-days 15
+          Scheduled run of verify_stations.py --ffprobe --shard-cycle-days 7
           + grow_stations.py — see workflow run logs for before/after counts
           and which shard was checked today."
           git push
