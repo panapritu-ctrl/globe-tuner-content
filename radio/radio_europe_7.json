@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-25T04:42:47Z",
+  "updated": "2026-12-26T04:41:57Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -10298,19 +10298,6 @@
       "language": "romanian",
       "clickCount": 0,
       "bitrate": 192
-    },
-    {
-      "id": "rb2_radio_sud_craiova_97_4_fm_0a5ebb09",
-      "title": "Radio Sud Craiova 97,4 FM",
-      "subtitle": "News, Pop",
-      "imageUrl": "https://www.radiosud.ro/",
-      "streamUrl": "http://media.gds.ro:8500/128.mp3",
-      "location": "Craiova, Romania",
-      "genre": "News",
-      "countryCode": "RO",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_radio_tequila_manele_romania_dcae60bc",
@@ -25177,18 +25164,6 @@
       "streamUrl": "http://stream4.nadaje.com:10334/"
     },
     {
-      "id": "stil_rom_nia_radio_stil_manele_ro_4289fb71",
-      "title": "Stil România -Radio Stil Manele",
-      "subtitle": "Manele",
-      "location": "Romania",
-      "genre": "Manele",
-      "countryCode": "RO",
-      "language": "romania",
-      "clickCount": 7,
-      "bitrate": 128,
-      "streamUrl": "https://mp3.radiostill.ro:8888/stream"
-    },
-    {
       "id": "squad_radio_flore_ti_cj_ro_b815ad9d",
       "title": "Squad Radio -Florești CJ",
       "subtitle": "Alternative",
@@ -26185,18 +26160,6 @@
       "streamUrl": "https://stream.rcs.revma.com/s4exa6c6y33vv"
     },
     {
-      "id": "radio_popular_arhiva_1_ro_e1decb15",
-      "title": "Radio Popular (Arhiva) (1)",
-      "subtitle": "Folk",
-      "location": "Romania",
-      "genre": "Folk",
-      "countryCode": "RO",
-      "language": null,
-      "clickCount": 18,
-      "bitrate": 0,
-      "streamUrl": "http://web.archive.org/web/20180110095018if_/http://mp3.radiopopular.ro:7777/;"
-    },
-    {
       "id": "radio_jura_cz_stochowa_pl_6c6cb8d7",
       "title": "Radio Jura Częstochowa",
       "subtitle": "Hits",
@@ -26891,6 +26854,30 @@
       "clickCount": 14,
       "bitrate": 192,
       "streamUrl": "https://stream.radio.co/s1136b59f3/listen"
+    },
+    {
+      "id": "radio_refrain_pl_770c8cc2",
+      "title": "Radio Refrain",
+      "subtitle": "Ai Music",
+      "location": "Poland",
+      "genre": "Ai Music",
+      "countryCode": "PL",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://radio.castpol.pl:8390/radio.mp3"
+    },
+    {
+      "id": "party_mix_ro_29798933",
+      "title": "Party Mix",
+      "subtitle": "Radio",
+      "location": "Romania",
+      "genre": "Radio",
+      "countryCode": "RO",
+      "language": null,
+      "clickCount": 10,
+      "bitrate": 320,
+      "streamUrl": "https://play.discomix.ro/8004/stream"
     }
   ]
 }

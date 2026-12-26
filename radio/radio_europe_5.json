@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-25T04:42:46Z",
+  "updated": "2026-12-26T04:41:57Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -9098,19 +9098,6 @@
       "bitrate": 64
     },
     {
-      "id": "rb2_station_9cd01c41",
-      "title": "Πρωινή Καβάλα",
-      "subtitle": "News, Pop",
-      "imageUrl": "http://resources.live24.gr/resources/images/stations/3e771ed2-b9ac-4556-8dc6-58e561499b53.png",
-      "streamUrl": "http://62.103.31.151:8000/stream",
-      "location": "Kavala, Greece",
-      "genre": "News",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 1,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_99_3366f97e",
       "title": "Πρώτο 99",
       "subtitle": "Greek, Mainstream",
@@ -13649,19 +13636,6 @@
       "countryCode": "HU",
       "language": "hungarian",
       "clickCount": 0,
-      "bitrate": 192
-    },
-    {
-      "id": "rb2_mnews_r_di_2e5c0eb0",
-      "title": "MNEWS Rádió",
-      "subtitle": "News, Top Hits",
-      "imageUrl": "https://magyarnews.online/wp-content/uploads/2026/01/mnewsradio.png",
-      "streamUrl": "https://a5.asurahosting.com:6680/radio.mp3",
-      "location": "Hungary",
-      "genre": "News",
-      "countryCode": "HU",
-      "language": "hungarian",
-      "clickCount": 2,
       "bitrate": 192
     },
     {
@@ -26574,18 +26548,6 @@
       "streamUrl": "https://sr6.inmystream.it/proxy/claudio/stream"
     },
     {
-      "id": "deep_house_radio_dhr_ie_c7091117",
-      "title": "Deep House Radio (DHR)",
-      "subtitle": "Chillout+Lounge",
-      "location": "Ireland",
-      "genre": "Chillout+Lounge",
-      "countryCode": "IE",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 0,
-      "streamUrl": "https://listen.adtonos.com/deep-house-radio-dhr-4"
-    },
-    {
       "id": "psybient_sunset_on_mixlive_net_ie_26045668",
       "title": "Psybient Sunset on MixLive.net",
       "subtitle": "Darkpsy",
@@ -26704,18 +26666,6 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://sr14.inmystream.it/stream/freedom"
-    },
-    {
-      "id": "radio_laikorempetiko_gr_bd8a50b9",
-      "title": "Radio Laikorempetiko",
-      "subtitle": "Greek Folk",
-      "location": "Greece",
-      "genre": "Greek Folk",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://solid48.streamupsolutions.com/proxy/wvoenkxn/stream"
     },
     {
       "id": "save_radio_gr_336a966b",
@@ -29404,6 +29354,30 @@
       "clickCount": 13,
       "bitrate": 160,
       "streamUrl": "http://oxygenmusic.hu:8000/xmas_320"
+    },
+    {
+      "id": "mercy_r_di_kabar_hu_04d86632",
+      "title": "Mercy Rádió - Kabaré",
+      "subtitle": "Comedy",
+      "location": "Hungary",
+      "genre": "Comedy",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 54,
+      "bitrate": 160,
+      "streamUrl": "http://stream.mercyradio.eu/kabare.mp3"
+    },
+    {
+      "id": "play_radio_gr_61c9b70c",
+      "title": "Play Radio",
+      "subtitle": "Electronic Dance Music",
+      "location": "Greece",
+      "genre": "Electronic Dance Music",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 21,
+      "bitrate": 0,
+      "streamUrl": "https://n12.radiojar.com/0zs50dbr274tv?rj-ttl=5&rj-tok=AAABhP2aZowAREeJDqq73dSjNA"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-25T04:42:46Z",
+  "updated": "2026-12-26T04:41:57Z",
   "region": "europe",
   "part": 3,
   "of": 8,
@@ -7881,19 +7881,6 @@
       "genre": "00S",
       "countryCode": "FR",
       "streamUrl": "http://hosting.studioradiomedia.fr:1100/boombox"
-    },
-    {
-      "id": "rb2_bretagne_5_963b7e6f",
-      "title": "Bretagne 5",
-      "subtitle": "Local News, Local Weather",
-      "imageUrl": "http://www.bretagne5.fr/sites/default/files/favicon.png",
-      "streamUrl": "http://bretagne5.streamakaci.com/bretagne5.mp3",
-      "location": "Bretagne, France",
-      "genre": "Local News",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 0,
-      "bitrate": 192
     },
     {
       "id": "rb2_buddha_beach_be2d4017",
@@ -30067,6 +30054,126 @@
       "clickCount": 12,
       "bitrate": 128,
       "streamUrl": "http://79.137.33.224/radiopopular2"
+    },
+    {
+      "id": "cadena_dial_sevilla_es_81b3109d",
+      "title": "Cadena Dial Sevilla",
+      "subtitle": "Baladas En Español",
+      "location": "Spain",
+      "genre": "Baladas En Español",
+      "countryCode": "ES",
+      "language": "espaňol",
+      "clickCount": 16,
+      "bitrate": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_SEVILLA.mp3"
+    },
+    {
+      "id": "oldies_fm_es_f7f3858f",
+      "title": "Oldies FM",
+      "subtitle": "1960S",
+      "location": "Spain",
+      "genre": "1960S",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 14,
+      "bitrate": 64,
+      "streamUrl": "https://h3004255.stratoserver.net:8000/oldiesfmmovil"
+    },
+    {
+      "id": "lasten_jouluradio_fi_6a28ce02",
+      "title": "Lasten jouluradio",
+      "subtitle": "Childrens Music",
+      "location": "Finland",
+      "genre": "Childrens Music",
+      "countryCode": "FI",
+      "language": "finnish",
+      "clickCount": 12,
+      "bitrate": 137,
+      "streamUrl": "https://aud-stream-jouluradio04.nm-elemental.nelonenmedia.fi/master.m3u8"
+    },
+    {
+      "id": "klassinen_joulu_jouluradio_fi_4225a13a",
+      "title": "Klassinen joulu (Jouluradio)",
+      "subtitle": "Christmas Music",
+      "location": "Finland",
+      "genre": "Christmas Music",
+      "countryCode": "FI",
+      "language": "finnish",
+      "clickCount": 12,
+      "bitrate": 137,
+      "streamUrl": "https://aud-stream-jouluradio07.nm-elemental.nelonenmedia.fi/master.m3u8"
+    },
+    {
+      "id": "4u_80s_fr_7c846ef0",
+      "title": "4U 80s",
+      "subtitle": "1980S",
+      "location": "France",
+      "genre": "1980S",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://live.4uradios.com/4u80s.mp3?provider=radiobrowser"
+    },
+    {
+      "id": "le_bon_mix_soft_aac128lc_fr_42203207",
+      "title": "Le Bon Mix Soft - AAC128LC",
+      "subtitle": "Chill Out",
+      "location": "France",
+      "genre": "Chill Out",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://stream.lebonmix.radio/softradio-agre"
+    },
+    {
+      "id": "julradion_jouluradio_fi_b731246a",
+      "title": "Julradion (Jouluradio)",
+      "subtitle": "Christmas Music",
+      "location": "Finland",
+      "genre": "Christmas Music",
+      "countryCode": "FI",
+      "language": "swedish",
+      "clickCount": 10,
+      "bitrate": 137,
+      "streamUrl": "https://aud-stream-jouluradio02.nm-elemental.nelonenmedia.fi/master.m3u8"
+    },
+    {
+      "id": "rmc_france_fr_9cdf84b9",
+      "title": "RMC France",
+      "subtitle": "Sport",
+      "location": "France",
+      "genre": "Sport",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 10,
+      "bitrate": 232,
+      "streamUrl": "https://hls-rmc.nextradiotv.com/ssai/master.m3u8"
+    },
+    {
+      "id": "myzen_radio_fr_d641276a",
+      "title": "MyZen Radio",
+      "subtitle": "Easy Listening",
+      "location": "France",
+      "genre": "Easy Listening",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 10,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/gnn6u7czd8uvv"
+    },
+    {
+      "id": "le_bon_mix_aac128lc_fr_f33f0466",
+      "title": "Le Bon Mix - AAC128LC",
+      "subtitle": "Disco",
+      "location": "France",
+      "genre": "Disco",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 10,
+      "bitrate": 128,
+      "streamUrl": "https://stream.lebonmix.radio/lebonmix-agre"
     }
   ]
 }
