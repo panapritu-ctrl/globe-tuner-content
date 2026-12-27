@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-26T18:47:19Z",
+  "updated": "2026-12-27T04:19:45Z",
   "region": "oceania",
   "stations": [
     {
@@ -3317,19 +3317,6 @@
       "streamUrl": "http://abm21.com.au:8000/CONTAINER109",
       "location": "Sydney NSW, Australia",
       "genre": "Islands Music",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_jazz_mp_4f0ae0e5",
-      "title": "Australian Digital Radio Network - Jazz (MP3)",
-      "subtitle": "Easy Listening, Jazz",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER121",
-      "location": "Sydney NSW, Australia",
-      "genre": "Easy Listening",
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
@@ -15537,6 +15524,30 @@
       "clickCount": 10,
       "bitrate": 64,
       "streamUrl": "https://27273.live.streamtheworld.com/NZME_83AAC/HLS/playlist.m3u8"
+    },
+    {
+      "id": "fox_news_as_b1da3236",
+      "title": "Fox news",
+      "subtitle": "Radio",
+      "location": "American Samoa",
+      "genre": "Radio",
+      "countryCode": "AS",
+      "language": null,
+      "clickCount": 27,
+      "bitrate": 311,
+      "streamUrl": "https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8"
+    },
+    {
+      "id": "power_98_gu_4df74d0a",
+      "title": "Power 98",
+      "subtitle": "Radio",
+      "location": "Guam",
+      "genre": "Radio",
+      "countryCode": "GU",
+      "language": "chamorro",
+      "clickCount": 15,
+      "bitrate": 64,
+      "streamUrl": "https://ice3.securenetsystems.net/KZGZ"
     }
   ]
 }

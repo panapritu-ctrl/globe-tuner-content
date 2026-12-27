@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-26T18:47:19Z",
+  "updated": "2026-12-27T04:19:45Z",
   "region": "americas",
   "part": 1,
   "of": 5,
@@ -9128,15 +9128,6 @@
       "bitrate": 128
     },
     {
-      "id": "digital_jazz_br_c40c4d",
-      "title": "Digital Jazz",
-      "subtitle": "Blues",
-      "location": "São Paulo, Brazil",
-      "genre": "Blues",
-      "streamUrl": "http://stm01.virtualcast.com.br:8190/live",
-      "countryCode": "BR"
-    },
-    {
       "id": "rb2_dinamicofm_bab4080b",
       "title": "DinamicoFM",
       "subtitle": "Rock Em Geral",
@@ -12437,19 +12428,6 @@
       "genre": "Religious",
       "countryCode": "BR",
       "language": "brazilian portuguese",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_olinda_105_3_46aa85ad",
-      "title": "Radio Olinda 105,3",
-      "subtitle": "Catolica",
-      "imageUrl": "https://radioolinda.com.br/wp-content/uploads/2022/01/cropped-logo-radio-a2-1-180x180.png",
-      "streamUrl": "https://radio.saopaulo01.com.br:10771/stream",
-      "location": "Brazil",
-      "genre": "Catolica",
-      "countryCode": "BR",
-      "language": "português (brasil)",
       "clickCount": 0,
       "bitrate": 128
     },
@@ -24218,18 +24196,6 @@
       "streamUrl": "https://cc6.streammaximum.com/proxy/radiofolha/stream"
     },
     {
-      "id": "melodia_gospel_96_7_fm_foz_br_a5a00937",
-      "title": "Melodia Gospel 96.7 FM Foz",
-      "subtitle": "Brasil",
-      "location": "Brazil",
-      "genre": "Brasil",
-      "countryCode": "BR",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 32,
-      "streamUrl": "https://srv2.braudio.com.br/7598"
-    },
-    {
       "id": "ultimate_hidden_treasures_of_all_multiverses_br_57610be3",
       "title": "Ultimate Hidden Treasures Of All Multiverses",
       "subtitle": "Radio",
@@ -27110,18 +27076,6 @@
       "streamUrl": "https://radio.fmalas93.com/listen/fm_alas_93.9/radio.mp3"
     },
     {
-      "id": "nova_cerro_azul_fm_87_9_br_99d46258",
-      "title": "Nova Cerro Azul FM 87,9",
-      "subtitle": "Forró",
-      "location": "Brazil",
-      "genre": "Forró",
-      "countryCode": "BR",
-      "language": "português  brasil",
-      "clickCount": 10,
-      "bitrate": 64,
-      "streamUrl": "https://servidor28-2.brlogic.com:8646/live?source=website"
-    },
-    {
       "id": "102_fm_todo_mundo_ouve_br_67ad6fa0",
       "title": "102 FM Todo Mundo Ouve",
       "subtitle": "Br",
@@ -28008,18 +27962,6 @@
       "clickCount": 5,
       "bitrate": 64,
       "streamUrl": "https://stream.zeno.fm/08pzyh88azzuv"
-    },
-    {
-      "id": "r_dio_am_news_br_301d8fa2",
-      "title": "Rádio AM News",
-      "subtitle": "Amazonas",
-      "location": "Brazil",
-      "genre": "Amazonas",
-      "countryCode": "BR",
-      "language": "portuguese",
-      "clickCount": 8,
-      "bitrate": 64,
-      "streamUrl": "https://stm17.painelcast.com:7442/stream"
     },
     {
       "id": "r_dio_t_fm_brasil_ndia_do_sul_pr_br_14846e10",
@@ -29244,6 +29186,54 @@
       "clickCount": 10,
       "bitrate": 128,
       "streamUrl": "https://stream.zeno.fm/qqbd8ta7ps8uv"
+    },
+    {
+      "id": "caribbean_radio_lighthouse_ag_f39bbf85",
+      "title": "Caribbean Radio Lighthouse",
+      "subtitle": "Christian",
+      "location": "Antigua And Barbuda",
+      "genre": "Christian",
+      "countryCode": "AG",
+      "language": "english",
+      "clickCount": 25,
+      "bitrate": 64,
+      "streamUrl": "https://ice25.securenetsystems.net/CRL"
+    },
+    {
+      "id": "vob_92_9_fm_bb_2ea63aa5",
+      "title": "VOB 92.9 FM",
+      "subtitle": "Call-In",
+      "location": "Barbados",
+      "genre": "Call-In",
+      "countryCode": "BB",
+      "language": "english",
+      "clickCount": 25,
+      "bitrate": 48,
+      "streamUrl": "https://ice66.securenetsystems.net:80/VOB929"
+    },
+    {
+      "id": "hott_95_3fm_bb_da6a1a5b",
+      "title": "HOTT 95.3FM",
+      "subtitle": "Reggae",
+      "location": "Barbados",
+      "genre": "Reggae",
+      "countryCode": "BB",
+      "language": "english",
+      "clickCount": 22,
+      "bitrate": 64,
+      "streamUrl": "https://ice64.securenetsystems.net/HOTT953"
+    },
+    {
+      "id": "r_dio_liga_samba_br_f5fb4bff",
+      "title": "RÁDIO LIGA SAMBA",
+      "subtitle": "Radio",
+      "location": "Brazil",
+      "genre": "Radio",
+      "countryCode": "BR",
+      "language": null,
+      "clickCount": 18,
+      "bitrate": 256,
+      "streamUrl": "http://srv1.braudio.com.br:7308/;stream.nsv"
     }
   ]
 }

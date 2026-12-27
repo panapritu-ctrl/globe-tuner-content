@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-26T18:47:19Z",
+  "updated": "2026-12-27T04:19:45Z",
   "region": "other",
   "stations": [
     {
@@ -9302,18 +9302,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "http://fast.citrus3.com:8254/stream"
-    },
-    {
-      "id": "american_voice_radio_network_avrn_1_us_8912343d",
-      "title": "American Voice Radio Network (AVRN) 1",
-      "subtitle": "Conservative Talk",
-      "location": "The United States Of America",
-      "genre": "Conservative Talk",
-      "countryCode": "US",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 96,
-      "streamUrl": "http://ca9.rcast.net:8040/stream"
     },
     {
       "id": "magic_city_radio_wata_db_us_f7a91340",
@@ -28742,6 +28730,78 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "https://stream.streambase.ch/abba/mp3-192/"
+    },
+    {
+      "id": "rock_fm_espa_a_es_c1d26f33",
+      "title": "ROCK FM (España)",
+      "subtitle": "Rock",
+      "location": "Spain",
+      "genre": "Rock",
+      "countryCode": "ES",
+      "language": "castellano. español",
+      "clickCount": 54,
+      "bitrate": 64,
+      "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8"
+    },
+    {
+      "id": "rfi_monde_fr_6f08081b",
+      "title": "RFI Monde",
+      "subtitle": "Radio",
+      "location": "France",
+      "genre": "Radio",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 18,
+      "bitrate": 64,
+      "streamUrl": "http://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3"
+    },
+    {
+      "id": "deluxe_radio_perreo_es_b76a35a4",
+      "title": "Deluxe Radio - Perreo",
+      "subtitle": "Latin",
+      "location": "Spain",
+      "genre": "Latin",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 17,
+      "bitrate": 32,
+      "streamUrl": "https://stream-286.surfernetwork.com/ikhwrm0mzwmtv"
+    },
+    {
+      "id": "4u_french_80s_fr_2aacdecb",
+      "title": "4U French 80s",
+      "subtitle": "1980S",
+      "location": "France",
+      "genre": "1980S",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 17,
+      "bitrate": 128,
+      "streamUrl": "https://live.4uradios.com/4ufrench.mp3?provider=radiobrowser"
+    },
+    {
+      "id": "cadena100_es_17ad5ae5",
+      "title": "Cadena100",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 16,
+      "bitrate": 64,
+      "streamUrl": "https://cadena100-cope.flumotion.com/playlist.m3u8"
+    },
+    {
+      "id": "cl_sicarock_es_7f0e4aee",
+      "title": "ClásicaRock",
+      "subtitle": "Alternative",
+      "location": "Spain",
+      "genre": "Alternative",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 16,
+      "bitrate": 128,
+      "streamUrl": "https://clasicarock.streamradio.live/listen/clasicarock/radio.AAC"
     }
   ]
 }

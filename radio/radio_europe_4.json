@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-26T18:47:19Z",
+  "updated": "2026-12-27T04:19:45Z",
   "region": "europe",
   "part": 4,
   "of": 8,
@@ -20109,19 +20109,6 @@
       "bitrate": 320
     },
     {
-      "id": "rb2_fm_life_105_3_782cabbb",
-      "title": "FM Life 105.3",
-      "subtitle": "Pop",
-      "imageUrl": "https://www.facebook.com/favicon.ico",
-      "streamUrl": "http://s6.onweb.gr:8044/;",
-      "location": "Kalymnos, Greece",
-      "genre": "Pop",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 1,
-      "bitrate": 192
-    },
-    {
       "id": "rb2_frgfree_radio_greece_6f7c34fb",
       "title": "FRGFREE Radio Greece",
       "subtitle": "Mainstream, Pop",
@@ -29107,6 +29094,138 @@
       "clickCount": 10,
       "bitrate": 0,
       "streamUrl": "https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8"
+    },
+    {
+      "id": "bbc_radio_5_live_uk_gb_210d2fdc",
+      "title": "BBC Radio 5 Live (UK)",
+      "subtitle": "News",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "News",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 60,
+      "bitrate": 135,
+      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live.m3u8"
+    },
+    {
+      "id": "bbc_radio_5_live_uk_hls_akamai_gb_27714514",
+      "title": "BBC Radio 5 Live (UK-HLS-Akamai)",
+      "subtitle": "Radio",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Radio",
+      "countryCode": "GB",
+      "language": null,
+      "clickCount": 33,
+      "bitrate": 339,
+      "streamUrl": "http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_high_sbr_v1/ak/bbc_radio_five_live.m3u8"
+    },
+    {
+      "id": "bbc_radio_5_sports_extra_uk_only_gb_7ca967df",
+      "title": "BBC Radio 5 Sports Extra (UK only)",
+      "subtitle": "Sports",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Sports",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 29,
+      "bitrate": 135,
+      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8"
+    },
+    {
+      "id": "mystery_train_radio_gb_3e560e48",
+      "title": "Mystery Train Radio",
+      "subtitle": "Americana",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Americana",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 28,
+      "bitrate": 256,
+      "streamUrl": "https://streamer.radio.co/sf662f27c0/listen"
+    },
+    {
+      "id": "bbc_6_indie_forever_gb_8a9e79f8",
+      "title": "BBC 6 Indie Forever",
+      "subtitle": "Alternative / Indie",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Alternative / Indie",
+      "countryCode": "GB",
+      "language": null,
+      "clickCount": 28,
+      "bitrate": 135,
+      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/mobile_wifi_main_hd_abr_v2/aks/bbc_radio_six_indie_forever.m3u8"
+    },
+    {
+      "id": "bbc_arabic_radio_gb_fdfbc1fe",
+      "title": "BBC Arabic Radio",
+      "subtitle": "Arabic",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Arabic",
+      "countryCode": "GB",
+      "language": "arabic",
+      "clickCount": 27,
+      "bitrate": 101,
+      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8"
+    },
+    {
+      "id": "bbc_afrique_radio_gb_bd80f7c9",
+      "title": "BBC Afrique Radio",
+      "subtitle": "Afrique",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Afrique",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 18,
+      "bitrate": 101,
+      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_afrique_radio.m3u8"
+    },
+    {
+      "id": "bbc_somali_radio_gb_c328b53d",
+      "title": "BBC Somali Radio",
+      "subtitle": "News",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "News",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 14,
+      "bitrate": 101,
+      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_somali_radio.m3u8"
+    },
+    {
+      "id": "akashvani_betul_in_ce9b6df1",
+      "title": "Akashvani Betul",
+      "subtitle": "Akashvani",
+      "location": "India",
+      "genre": "Akashvani",
+      "countryCode": "IN",
+      "language": "hindi",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://radio.wavespb.com/live/4cfe5f1045c8a0d9/4cfe5f1045c8a0d9.m3u8"
+    },
+    {
+      "id": "akashvani_gwalior_in_5dec2157",
+      "title": "Akashvani Gwalior",
+      "subtitle": "Akashvani",
+      "location": "India",
+      "genre": "Akashvani",
+      "countryCode": "IN",
+      "language": "hindi",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://radio.wavespb.com/live/4934ba16034cf481/4934ba16034cf481.m3u8"
+    },
+    {
+      "id": "tekno_tronix_fm_in_af16140c",
+      "title": "TeKno TroniX FM",
+      "subtitle": "Electronic",
+      "location": "India",
+      "genre": "Electronic",
+      "countryCode": "IN",
+      "language": null,
+      "clickCount": 14,
+      "bitrate": 320,
+      "streamUrl": "https://listen.nobexradio.com/station_teknotronixfm?ref=radiobrowser"
     }
   ]
 }

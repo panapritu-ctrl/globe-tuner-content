@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-26T18:47:19Z",
+  "updated": "2026-12-27T04:19:45Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -18686,19 +18686,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_fm_67a26db6",
-      "title": "Прямий FM",
-      "subtitle": "320 Kbit/S, Https",
-      "imageUrl": "https://prm.fm/aboutC.png",
-      "streamUrl": "https://cast.mediaonline.net.ua/prmfm320",
-      "location": "Ukraine",
-      "genre": "320 Kbit/S",
-      "countryCode": "UA",
-      "language": "ukrainian",
-      "clickCount": 3,
-      "bitrate": 320
-    },
-    {
       "id": "98_fm_ua_75049d",
       "title": "РАДІО КИЇВ – 98 FM",
       "subtitle": "Talk",
@@ -21384,18 +21371,6 @@
       "clickCount": 4,
       "bitrate": 320,
       "streamUrl": "http://79.111.14.76:8000/hardbop"
-    },
-    {
-      "id": "avtoradio_balakovo_ru_841dec4c",
-      "title": "Avtoradio-Balakovo",
-      "subtitle": "Pop Rock",
-      "location": "The Russian Federation",
-      "genre": "Pop Rock",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 0,
-      "streamUrl": "http://control1.craftradio.ru:8000/153_328f858f"
     },
     {
       "id": "station_ru_2fe053ae",
@@ -26364,6 +26339,66 @@
       "clickCount": 10,
       "bitrate": 320,
       "streamUrl": "http://radio.mfm.ua:8080/online128"
+    },
+    {
+      "id": "station_ru_cbe3c545",
+      "title": "Маруся ФМ",
+      "subtitle": "Танцевальная Музыка",
+      "location": "The Russian Federation",
+      "genre": "Танцевальная Музыка",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 92,
+      "bitrate": 128,
+      "streamUrl": "https://listen.vdfm.ru:8000/marusya"
+    },
+    {
+      "id": "made_in_ukraine_ua_362ddb81",
+      "title": "Радіо Київстар Made in Ukraine",
+      "subtitle": "Https",
+      "location": "Ukraine",
+      "genre": "Https",
+      "countryCode": "UA",
+      "language": "ukranian",
+      "clickCount": 42,
+      "bitrate": 281,
+      "streamUrl": "https://radio.kyivstar.ua/stream/ukraine/master.m3u8"
+    },
+    {
+      "id": "station_ru_ad7ce318",
+      "title": "На шашлыки!",
+      "subtitle": "Pop",
+      "location": "The Russian Federation",
+      "genre": "Pop",
+      "countryCode": "RU",
+      "language": "english",
+      "clickCount": 25,
+      "bitrate": 113,
+      "streamUrl": "https://hls-01-radiorecord.hostingradio.ru/record-nashashlyki/playlist.m3u8"
+    },
+    {
+      "id": "monte_carlo_ru_bbaa4d5a",
+      "title": "Monte Carlo",
+      "subtitle": "Easy Listening",
+      "location": "The Russian Federation",
+      "genre": "Easy Listening",
+      "countryCode": "RU",
+      "language": "russian",
+      "clickCount": 23,
+      "bitrate": 100,
+      "streamUrl": "https://hls-01-montecarlo.hostingradio.ru/montecarlo/playlist.m3u8"
+    },
+    {
+      "id": "anima_amoris_dub_techno_mix_ru_0e2c3d6c",
+      "title": "Anima Amoris Dub Techno Mix",
+      "subtitle": "Dub",
+      "location": "The Russian Federation",
+      "genre": "Dub",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 15,
+      "bitrate": 0,
+      "streamUrl": "http://amoris.sknt.ru/dubtechnomix.mp3"
     }
   ]
 }
