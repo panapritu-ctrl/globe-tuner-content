@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-27T04:19:45Z",
+  "updated": "2026-12-28T04:48:45Z",
   "region": "other",
   "stations": [
     {
@@ -2954,18 +2954,6 @@
       "clickCount": 2,
       "bitrate": 0,
       "streamUrl": "https://app.aloncast.com/api/stream/gin-radio-24-a7f910"
-    },
-    {
-      "id": "noaa_weather_radio_kec49_monterey_california_us_0d6e496d",
-      "title": "NOAA Weather Radio KEC49, Monterey, California",
-      "subtitle": "Local Weather",
-      "location": "The United States Of America",
-      "genre": "Local Weather",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 27,
-      "bitrate": 32,
-      "streamUrl": "https://wxradio.org/CA-Monterey-KEC49"
     },
     {
       "id": "radio_viva_deep_house_dance_us_5c34b41d",
@@ -16420,18 +16408,6 @@
       "streamUrl": "https://wecast-bl01.flumotion.com/copesedes/gijon.mp3"
     },
     {
-      "id": "ktnq_1020_am_us_d537164a",
-      "title": "ktnq 1020 am",
-      "subtitle": "Beisbol",
-      "location": "The United States Of America",
-      "genre": "Beisbol",
-      "countryCode": "US",
-      "language": "spanish",
-      "clickCount": 6,
-      "bitrate": 64,
-      "streamUrl": "https://lmn.streamguys1.com/ktnqam/playlist.m3u8?key=a1e751202157c8d037a4f453698087f605c937356359a6774ea3fcd2e53d04e4"
-    },
-    {
       "id": "ch_rie_fm_rnb_2000_fr_28a8031c",
       "title": "Chérie FM RNB 2000",
       "subtitle": "Cherie Fm",
@@ -28780,18 +28756,6 @@
       "streamUrl": "https://live.4uradios.com/4ufrench.mp3?provider=radiobrowser"
     },
     {
-      "id": "cadena100_es_17ad5ae5",
-      "title": "Cadena100",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 16,
-      "bitrate": 64,
-      "streamUrl": "https://cadena100-cope.flumotion.com/playlist.m3u8"
-    },
-    {
       "id": "cl_sicarock_es_7f0e4aee",
       "title": "ClásicaRock",
       "subtitle": "Alternative",
@@ -28802,6 +28766,114 @@
       "clickCount": 16,
       "bitrate": 128,
       "streamUrl": "https://clasicarock.streamradio.live/listen/clasicarock/radio.AAC"
+    },
+    {
+      "id": "cadena100_es_17ad5ae5",
+      "title": "Cadena100",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 21,
+      "bitrate": 64,
+      "streamUrl": "https://cadena100-cope.flumotion.com/playlist.m3u8"
+    },
+    {
+      "id": "josema_metal_radio_es_845d53ba",
+      "title": "Josema Metal Radio",
+      "subtitle": "Grindcore",
+      "location": "Spain",
+      "genre": "Grindcore",
+      "countryCode": "ES",
+      "language": "english",
+      "clickCount": 16,
+      "bitrate": 64,
+      "streamUrl": "https://radio.josema.zapto.org:8443/listen/metal/radio"
+    },
+    {
+      "id": "rfi_persian_fr_cc89371d",
+      "title": "RFI Persian",
+      "subtitle": "Persian",
+      "location": "France",
+      "genre": "Persian",
+      "countryCode": "FR",
+      "language": "persian",
+      "clickCount": 15,
+      "bitrate": 64,
+      "streamUrl": "http://live02.rfi.fr/rfienpersan-64k.mp3"
+    },
+    {
+      "id": "music_radio_opera_fr_f5359d88",
+      "title": "Music Radio Opera",
+      "subtitle": "Classical",
+      "location": "France",
+      "genre": "Classical",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://radio.musicradio.ai/listen/music_radio_opera/radio.mp3"
+    },
+    {
+      "id": "all_stars_radio_es_fb441a51",
+      "title": "All Stars Radio",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.allstarsradio.net:8000/radio.mp3"
+    },
+    {
+      "id": "radio_24_taylor_swift_ch_623df53b",
+      "title": "Radio 24 Taylor Swift",
+      "subtitle": "Pop",
+      "location": "Switzerland",
+      "genre": "Pop",
+      "countryCode": "CH",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://stream.streambase.ch/rollings/mp3-192/"
+    },
+    {
+      "id": "radio_connectfm_es_54d8ebd0",
+      "title": "Radio ConnectFm",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": "romani",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://live.radioconnect.ro/8052/stream"
+    },
+    {
+      "id": "onda_cero_alicante_es_de6d46e6",
+      "title": "Onda Cero Alicante",
+      "subtitle": "C Valenciana",
+      "location": "Spain",
+      "genre": "C Valenciana",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALICANTEAAC.m3u8"
+    },
+    {
+      "id": "babyradio_cuentos_infantiles_es_db2e5936",
+      "title": "Babyradio Cuentos Infantiles",
+      "subtitle": "Children",
+      "location": "Spain",
+      "genre": "Children",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 11,
+      "bitrate": 64,
+      "streamUrl": "https://srv6022.dns-lcinternet.com:8049/stream"
     }
   ]
 }

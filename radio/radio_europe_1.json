@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-27T04:19:16Z",
+  "updated": "2026-12-28T04:48:46Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -32323,18 +32323,6 @@
       "streamUrl": "https://cp1.sednastream.com/proxy/deephouse/stream"
     },
     {
-      "id": "radio_4_al_c1289f9f",
-      "title": "Radio 4+",
-      "subtitle": "Folk",
-      "location": "Albania",
-      "genre": "Folk",
-      "countryCode": "AL",
-      "language": "albanian",
-      "clickCount": 4,
-      "bitrate": 192,
-      "streamUrl": "https://play.4plusmedia.tv/radio.mp3"
-    },
-    {
       "id": "radio_pendimi_live_kanali_1_al_936863f5",
       "title": "Radio Pendimi Live Kanali-1",
       "subtitle": "Islamic",
@@ -35923,18 +35911,6 @@
       "streamUrl": "http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017?sABC=6o27n8rp%230%2309sq1n814r5159r6r332178sr7p7p028%23ibyhzvb&aw_0_1st.playerid=volumio&amsparams=playerid:volumio;skey:1797761260"
     },
     {
-      "id": "swr4_bw_de_f170997d",
-      "title": "SWR4 - BW",
-      "subtitle": "De",
-      "location": "Germany",
-      "genre": "De",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 12,
-      "bitrate": 192,
-      "streamUrl": "http://addrad.io/4WRP4W"
-    },
-    {
       "id": "badrock_681_rock_bg_f732af26",
       "title": "BadRock 681 ROCK",
       "subtitle": "Bulgarian Rock",
@@ -36185,6 +36161,30 @@
       "clickCount": 10,
       "bitrate": 64,
       "streamUrl": "https://ip154.radyotelekom.com.tr/9394/stream"
+    },
+    {
+      "id": "r_dio_presst_n_cz_672c2115",
+      "title": "Ráádio Presstón",
+      "subtitle": "Country",
+      "location": "Czechia",
+      "genre": "Country",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 15,
+      "bitrate": 0,
+      "streamUrl": "https://uksoutha.streaming.broadcast.radio/raadio-presston"
+    },
+    {
+      "id": "kemp_impuls_cz_ed90538c",
+      "title": "KEMP Impuls",
+      "subtitle": "Country",
+      "location": "Czechia",
+      "genre": "Country",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://stream.sepia.sk:8000/kemp128.mp3"
     }
   ]
 }

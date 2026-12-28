@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-27T04:19:45Z",
+  "updated": "2026-12-28T04:48:45Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -25770,18 +25770,6 @@
       "streamUrl": "https://onair7.xdevel.com/proxy/xautocloud_hgil_2336?mp=/;1/"
     },
     {
-      "id": "radio_eustachio_it_829db631",
-      "title": "Radio Eustachio",
-      "subtitle": "Radio",
-      "location": "Italy",
-      "genre": "Radio",
-      "countryCode": "IT",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://stream.indivia.net:8000/radioeustachio.ogg"
-    },
-    {
       "id": "rtl_102_5_best_mobile_48kbps_it_41a71eab",
       "title": "RTL 102.5 Best [Mobile 48kbps]",
       "subtitle": "All-Time Hits",
@@ -26596,18 +26584,6 @@
       "clickCount": 4,
       "bitrate": 192,
       "streamUrl": "https://www.1431am.org:8001/1431high"
-    },
-    {
-      "id": "velvet_jazz_radio_gr_f3a14a8a",
-      "title": "Velvet Jazz Radio",
-      "subtitle": "Jazz",
-      "location": "Greece",
-      "genre": "Jazz",
-      "countryCode": "GR",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 192,
-      "streamUrl": "http://152.53.229.53:8000/radio.mp3"
     },
     {
       "id": "silibre_gr_05aefa44",
@@ -29188,6 +29164,42 @@
       "clickCount": 1986,
       "bitrate": 0,
       "streamUrl": "https://onair.armisa.it/listen/armisa/radio.mp3"
+    },
+    {
+      "id": "rai_news_24_it_8831f2b9",
+      "title": "Rai News 24",
+      "subtitle": "News",
+      "location": "Italy",
+      "genre": "News",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 17,
+      "bitrate": 0,
+      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8"
+    },
+    {
+      "id": "dance_80_it_8cbabeba",
+      "title": "Dance 80",
+      "subtitle": "1980S",
+      "location": "Italy",
+      "genre": "1980S",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://www.shoutcastitalia.com/proxy/dance80?mp=/stream"
+    },
+    {
+      "id": "metal_athens_gr_635171ba",
+      "title": "Metal Athens",
+      "subtitle": "Hardrock",
+      "location": "Greece",
+      "genre": "Hardrock",
+      "countryCode": "GR",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 320,
+      "streamUrl": "https://smartstream.myautodj.com:8090/stream"
     }
   ]
 }
