@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-28T04:48:45Z",
+  "updated": "2026-12-29T06:00:10Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -28566,18 +28566,6 @@
       "streamUrl": "https://icecast.visir.is/orb80s.aac"
     },
     {
-      "id": "radiozora_hu_f1bf3865",
-      "title": "RadiOzora",
-      "subtitle": "Darkpsy",
-      "location": "Hungary",
-      "genre": "Darkpsy",
-      "countryCode": "HU",
-      "language": "english",
-      "clickCount": 23,
-      "bitrate": 192,
-      "streamUrl": "http://trance.out.airtime.pro:8000/trance_a"
-    },
-    {
       "id": "pesti_kabar_hu_5593cf8e",
       "title": "Pesti Kabaré",
       "subtitle": "Comedy",
@@ -29166,18 +29154,6 @@
       "streamUrl": "https://onair.armisa.it/listen/armisa/radio.mp3"
     },
     {
-      "id": "rai_news_24_it_8831f2b9",
-      "title": "Rai News 24",
-      "subtitle": "News",
-      "location": "Italy",
-      "genre": "News",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 17,
-      "bitrate": 0,
-      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8"
-    },
-    {
       "id": "dance_80_it_8cbabeba",
       "title": "Dance 80",
       "subtitle": "1980S",
@@ -29200,6 +29176,90 @@
       "clickCount": 12,
       "bitrate": 320,
       "streamUrl": "https://smartstream.myautodj.com:8090/stream"
+    },
+    {
+      "id": "rai_news_24_it_8831f2b9",
+      "title": "Rai News 24",
+      "subtitle": "News",
+      "location": "Italy",
+      "genre": "News",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 40,
+      "bitrate": 0,
+      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8"
+    },
+    {
+      "id": "dromos_fm_gr_d5801993",
+      "title": "Dromos FM",
+      "subtitle": "Radio",
+      "location": "Greece",
+      "genre": "Radio",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://stream.rcs.revma.com/10q3enqxbfhvv"
+    },
+    {
+      "id": "station_gr_2787ad54",
+      "title": "Ορθοδοξία Παναγόπουλος",
+      "subtitle": "Ομιλίες",
+      "location": "Greece",
+      "genre": "Ομιλίες",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 11,
+      "bitrate": 32,
+      "streamUrl": "https://rasp35.ddnsfree.com:3535/pngpls"
+    },
+    {
+      "id": "radio_kriti_gr_d9aa7e6c",
+      "title": "Radio Kriti",
+      "subtitle": "Radio",
+      "location": "Greece",
+      "genre": "Radio",
+      "countryCode": "GR",
+      "language": "greek",
+      "clickCount": 11,
+      "bitrate": 98,
+      "streamUrl": "https://6182bfa7cd933.streamlock.net:8843/Radiokriti/Radiokriti/playlist.m3u8"
+    },
+    {
+      "id": "sl_ger_fm_budapest_hu_c96c0701",
+      "title": "Sláger FM - Budapest",
+      "subtitle": "1970S",
+      "location": "Hungary",
+      "genre": "1970S",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://slagerfm.netregator.hu:7813/slagerfm128.mp3"
+    },
+    {
+      "id": "all_irish_today_fm_ie_d6022a2a",
+      "title": "All Irish (Today FM)",
+      "subtitle": "Dublin",
+      "location": "Ireland",
+      "genre": "Dublin",
+      "countryCode": "IE",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://live-bauerie.sharp-stream.com/TDIRISH"
+    },
+    {
+      "id": "admr_web_rock_radio_it_644d1d86",
+      "title": "ADMR Web Rock Radio",
+      "subtitle": "Country",
+      "location": "Italy",
+      "genre": "Country",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://nr8.newradio.it/proxy/studioar?mp=/stream"
     }
   ]
 }

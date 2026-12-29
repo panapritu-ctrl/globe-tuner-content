@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-28T04:48:46Z",
+  "updated": "2026-12-29T06:00:10Z",
   "region": "oceania",
   "stations": [
     {
@@ -3154,32 +3154,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_australian_digital_radio_network_bollywo_389c5442",
-      "title": "Australian Digital Radio Network - Bollywood - Classic (MP3)",
-      "subtitle": "Bollywood, Classic",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER115",
-      "location": "Sydney NSW, Australia",
-      "genre": "Bollywood",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_cat_ste_6eb5f2ec",
-      "title": "Australian Digital Radio Network - Cat Stevens (MP3)",
-      "subtitle": "Cat Stevens",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER95",
-      "location": "Sydney NSW, Australia",
-      "genre": "Cat Stevens",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_australian_digital_radio_network_christm_2f7b8675",
       "title": "Australian Digital Radio Network - Christmas Country (MP3)",
       "subtitle": "Christmas Music, Country",
@@ -3229,19 +3203,6 @@
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_dubstep_08575760",
-      "title": "Australian Digital Radio Network - Dubstep (MP3)",
-      "subtitle": "Dubstep",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER23",
-      "location": "Sydney NSW, Australia",
-      "genre": "Dubstep",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -15559,6 +15520,18 @@
       "clickCount": 11,
       "bitrate": 64,
       "streamUrl": "https://ice25.securenetsystems.net/PWIPWI"
+    },
+    {
+      "id": "last_embers_radio_nz_ce029eb9",
+      "title": "余烬台 · 营地广播 (Last Embers Radio)",
+      "subtitle": "Chinese",
+      "location": "New Zealand",
+      "genre": "Chinese",
+      "countryCode": "NZ",
+      "language": "chinese",
+      "clickCount": 15,
+      "bitrate": 0,
+      "streamUrl": "https://radio.anymk.app/live.m3u8"
     }
   ]
 }

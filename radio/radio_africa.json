@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-28T04:48:45Z",
+  "updated": "2026-12-29T06:00:10Z",
   "region": "africa",
   "stations": [
     {
@@ -839,15 +839,6 @@
       "genre": "Radio",
       "streamUrl": "https://work.radiowayak.org/listen/live/live.mp3",
       "countryCode": "EG"
-    },
-    {
-      "id": "eri_tv_er",
-      "title": "Eri-TV",
-      "subtitle": "Drama / News",
-      "location": "Eritrea",
-      "genre": "News",
-      "countryCode": "ER",
-      "streamUrl": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8"
     },
     {
       "id": "rb_hip_hop_756783df",
@@ -13929,18 +13920,6 @@
       "streamUrl": "https://stream.zeno.fm/heepkvo1lfavv"
     },
     {
-      "id": "homeboyz_radio_ke_ee59aef1",
-      "title": "Homeboyz Radio",
-      "subtitle": "Africa",
-      "location": "Kenya",
-      "genre": "Africa",
-      "countryCode": "KE",
-      "language": "english",
-      "clickCount": 11,
-      "bitrate": 64,
-      "streamUrl": "https://homeboyzradio-atunwadigital.streamguys1.com/homeboyzradio"
-    },
-    {
       "id": "radio_nador_ma_77332c44",
       "title": "Radio Nador",
       "subtitle": "Africa",
@@ -17659,6 +17638,42 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "http://11233.cloudrad.io:9102/live"
+    },
+    {
+      "id": "radio_bonne_nouvelle_ga_4eea7746",
+      "title": "Radio Bonne Nouvelle",
+      "subtitle": "Radio",
+      "location": "Gabon",
+      "genre": "Radio",
+      "countryCode": "GA",
+      "language": "french",
+      "clickCount": 21,
+      "bitrate": 96,
+      "streamUrl": "https://studio.webradio.solutions:7001/stream"
+    },
+    {
+      "id": "frissons_radio_bj_388241ba",
+      "title": "Frissons Radio",
+      "subtitle": "Radio",
+      "location": "Benin",
+      "genre": "Radio",
+      "countryCode": "BJ",
+      "language": "french",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://frissonsradio.ice.infomaniak.ch/frissonsradio-128.mp3"
+    },
+    {
+      "id": "angel_fm_gh_42028525",
+      "title": "Angel FM",
+      "subtitle": "Arts",
+      "location": "Ghana",
+      "genre": "Arts",
+      "countryCode": "GH",
+      "language": "akan",
+      "clickCount": 11,
+      "bitrate": 64,
+      "streamUrl": "https://atunwadigital.streamguys1.com/angelfm"
     }
   ]
 }

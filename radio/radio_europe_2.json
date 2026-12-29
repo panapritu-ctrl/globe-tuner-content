@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-28T04:48:45Z",
+  "updated": "2026-12-29T06:00:10Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -35865,18 +35865,6 @@
       "streamUrl": "http://stream.sunshine-live.de/house/mp3-192/stream.sunshine-live.de/"
     },
     {
-      "id": "br_bayern_4_klassik_de_48b42f38",
-      "title": "BR Bayern 4 Klassik",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 24,
-      "bitrate": 0,
-      "streamUrl": "http://streams.br.de/br-klassik_2.m3u"
-    },
-    {
       "id": "radio_bob_bobs_gothic_rock_de_9ccf9f74",
       "title": "RADIO BOB! BOBs Gothic Rock",
       "subtitle": "Gothic",
@@ -36163,6 +36151,54 @@
       "clickCount": 11,
       "bitrate": 82,
       "streamUrl": "https://live.err.ee/live/klarameditatsioon.m3u8"
+    },
+    {
+      "id": "dr_p4_stjylland_aac_dk_86d978b1",
+      "title": "DR P4 Østjylland (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 13,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4ostjylland/masterab.m3u8"
+    },
+    {
+      "id": "furry_radio_by_laut_fm_de_8e6e6a1e",
+      "title": "furry radio by laut.fm",
+      "subtitle": "Blues",
+      "location": "Germany",
+      "genre": "Blues",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/furryradio"
+    },
+    {
+      "id": "sunshine_live_ibiza_de_2fef5a19",
+      "title": "Sunshine Live - Ibiza",
+      "subtitle": "Clubbing",
+      "location": "Germany",
+      "genre": "Clubbing",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "http://sunsl.streamabc.net/sunsl-ibiza-mp3-192-7872628?sABC=5nr16r6p%230%23q40266oo6p321s1695o82262nq851ppo%23Jroenqvb-Cynlre&amsparams=playerid:Webradio-Player;skey:1524723308"
+    },
+    {
+      "id": "dr_p4_fyn_aac_dk_50d1da47",
+      "title": "DR P4 Fyn (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 11,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8"
     }
   ]
 }

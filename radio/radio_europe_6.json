@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-28T04:48:46Z",
+  "updated": "2026-12-29T06:00:10Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -25732,18 +25732,6 @@
       "streamUrl": "https://stream.dirtydiscoradio.com/listen/dirty_disco_radio_247/radio.mp3"
     },
     {
-      "id": "ini_radijas_64_kbps_mp3_lt_1406f19d",
-      "title": "Žinių radijas [64 kbps MP3]",
-      "subtitle": "Radio",
-      "location": "Lithuania",
-      "genre": "Radio",
-      "countryCode": "LT",
-      "language": "lithuanian",
-      "clickCount": 8,
-      "bitrate": 64,
-      "streamUrl": "http://netradio.ziniur.lt/ziniur_64.mp3"
-    },
-    {
       "id": "luxembourg_global_radio_lu_a9782928",
       "title": "Luxembourg Global Radio",
       "subtitle": "Easy Listening",
@@ -29006,6 +28994,54 @@
       "clickCount": 11,
       "bitrate": 192,
       "streamUrl": "https://icecast.omroep.nl/radio2-bb-mp3"
+    },
+    {
+      "id": "ini_radijas_64_kbps_mp3_lt_1406f19d",
+      "title": "Žinių radijas [64 kbps MP3]",
+      "subtitle": "Radio",
+      "location": "Lithuania",
+      "genre": "Radio",
+      "countryCode": "LT",
+      "language": "lithuanian",
+      "clickCount": 26,
+      "bitrate": 64,
+      "streamUrl": "http://netradio.ziniur.lt/ziniur_64.mp3"
+    },
+    {
+      "id": "nrk_p1_buskerud_no_015b85de",
+      "title": "NRK P1 Buskerud",
+      "subtitle": "Radio",
+      "location": "Norway",
+      "genre": "Radio",
+      "countryCode": "NO",
+      "language": "norwegian",
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://lyd.nrk.no/nrk_radio_p1_buskerud_mp3_h"
+    },
+    {
+      "id": "dance_fm_md_9083f38a",
+      "title": "DANCE FM",
+      "subtitle": "Radio",
+      "location": "The Republic Of Moldova",
+      "genre": "Radio",
+      "countryCode": "MD",
+      "language": "romanian",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.mmgmoldova.md:8443/dancefm"
+    },
+    {
+      "id": "sky_radio_smooth_hits_nl_968c9924",
+      "title": "Sky Radio Smooth Hits",
+      "subtitle": "Smooth",
+      "location": "The Netherlands",
+      "genre": "Smooth",
+      "countryCode": "NL",
+      "language": "dutch",
+      "clickCount": 12,
+      "bitrate": 64,
+      "streamUrl": "http://22673.live.streamtheworld.com/SRGSTR15AAC_SC"
     }
   ]
 }

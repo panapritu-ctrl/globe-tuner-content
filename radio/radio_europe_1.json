@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-28T04:48:46Z",
+  "updated": "2026-12-29T06:00:10Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -9199,19 +9199,6 @@
       "language": null,
       "clickCount": 4,
       "bitrate": 160
-    },
-    {
-      "id": "rb2_raimos_disco_radio_63e43cf1",
-      "title": "Raimos Disco Radio",
-      "subtitle": "Pop",
-      "imageUrl": "",
-      "streamUrl": "http://a1.virtualradio.eu:8000/discoradio",
-      "location": "Bulgaria",
-      "genre": "Pop",
-      "countryCode": "BG",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 128
     },
     {
       "id": "rb2_raimos_rock_radio_61edd90d",
@@ -36185,6 +36172,102 @@
       "clickCount": 14,
       "bitrate": 128,
       "streamUrl": "https://stream.sepia.sk:8000/kemp128.mp3"
+    },
+    {
+      "id": "electrue_radio_funky_disco_house_online_radio_24_7_at_147f3e85",
+      "title": "Electrue Radio – Funky & Disco House Online Radio 24/7",
+      "subtitle": "Disco House",
+      "location": "Austria",
+      "genre": "Disco House",
+      "countryCode": "AT",
+      "language": "english",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://stream.electrue.at/"
+    },
+    {
+      "id": "pro_fm_ba_2292a238",
+      "title": "PRO fM",
+      "subtitle": "Dance",
+      "location": "Bosnia And Herzegovina",
+      "genre": "Dance",
+      "countryCode": "BA",
+      "language": "bosnian",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://stream.leftor.com/proxy/haris2/stream/;stream.mp3"
+    },
+    {
+      "id": "ai_fm_cz_4698674d",
+      "title": "AI FM",
+      "subtitle": "Dance",
+      "location": "Czechia",
+      "genre": "Dance",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://radio.petrvurm.cz/listen/ai-fm/radio.mp3"
+    },
+    {
+      "id": "electro_swing_at_286a6ed1",
+      "title": "Electro Swing",
+      "subtitle": "Radio",
+      "location": "Austria",
+      "genre": "Radio",
+      "countryCode": "AT",
+      "language": "german",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/electro-swing"
+    },
+    {
+      "id": "radio_te_anj_ba_005dce34",
+      "title": "Radio Tešanj",
+      "subtitle": "Folk",
+      "location": "Bosnia And Herzegovina",
+      "genre": "Folk",
+      "countryCode": "BA",
+      "language": "bosanski",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "http://radio.daj.ba:18404/;"
+    },
+    {
+      "id": "hitradio_oldies_cz_ad5e2982",
+      "title": "Hitradio Oldies",
+      "subtitle": "Radio",
+      "location": "Czechia",
+      "genre": "Radio",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/hitradiooldies"
+    },
+    {
+      "id": "fm_fm_plus_bg_236d6ca9",
+      "title": "Радио FM+ (FM Plus)",
+      "subtitle": "Hits",
+      "location": "Bulgaria",
+      "genre": "Hits",
+      "countryCode": "BG",
+      "language": "bulgarian",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://pulsar.atlantis.bg:8443/fmplusnew?station=fmplus"
+    },
+    {
+      "id": "radio_oldies_rock_cz_98034956",
+      "title": "Radio Oldies Rock",
+      "subtitle": "Radio",
+      "location": "Czechia",
+      "genre": "Radio",
+      "countryCode": "CZ",
+      "language": "czech",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://ice4.abradio.cz/oldiesrock128.mp3"
     }
   ]
 }
