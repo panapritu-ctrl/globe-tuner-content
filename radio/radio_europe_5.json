@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-29T06:00:10Z",
+  "updated": "2026-12-30T05:02:01Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -13705,19 +13705,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_mercy_r_di_mulat_s_96386e28",
-      "title": "Mercy Rádió - Mulatós",
-      "subtitle": "Radio",
-      "imageUrl": "http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png",
-      "streamUrl": "http://stream.mercyradio.eu/mulatos.mp3",
-      "location": "Hungary",
-      "genre": "Radio",
-      "countryCode": "HU",
-      "language": "hungarian",
-      "clickCount": 4,
-      "bitrate": 160
-    },
-    {
       "id": "rb2_momo_r_di_9e2de1bd",
       "title": "Momo Rádió",
       "subtitle": "Folk",
@@ -24594,18 +24581,6 @@
       "streamUrl": "http://matrix-server.hr:8010/live.mp3"
     },
     {
-      "id": "prolaznik_evergreen_lepoglava_hr_4c748fe3",
-      "title": "Prolaznik Evergreen Lepoglava",
-      "subtitle": "Classic Hits 60S 70A 80S",
-      "location": "Croatia",
-      "genre": "Classic Hits 60S 70A 80S",
-      "countryCode": "HR",
-      "language": "croatian",
-      "clickCount": 3,
-      "bitrate": 64,
-      "streamUrl": "https://s8.ssl-stream.com/prolaznik"
-    },
-    {
       "id": "92_5_phoenix_fm_ie_39ad458c",
       "title": "92.5 Phoenix FM",
       "subtitle": "Community Radio",
@@ -29260,6 +29235,54 @@
       "clickCount": 11,
       "bitrate": 192,
       "streamUrl": "https://nr8.newradio.it/proxy/studioar?mp=/stream"
+    },
+    {
+      "id": "streamx_radio_hu_37021234",
+      "title": "StreamX Radio",
+      "subtitle": "Edm",
+      "location": "Hungary",
+      "genre": "Edm",
+      "countryCode": "HU",
+      "language": "english",
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://radio.streamxradio.live/listen/streamx_radio/radio.mp3"
+    },
+    {
+      "id": "radio_ciccio_riccio_it_d00ba74b",
+      "title": "Radio Ciccio Riccio",
+      "subtitle": "Varied",
+      "location": "Italy",
+      "genre": "Varied",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://stream5.xdevel.com/audio0s975942-758/stream/icecast.audio"
+    },
+    {
+      "id": "mixradio_fresh_hu_8ab1d33b",
+      "title": "Mixradio fresh",
+      "subtitle": "Fresh",
+      "location": "Hungary",
+      "genre": "Fresh",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "http://adas.adasszerver.hu/live"
+    },
+    {
+      "id": "italia_settanta_la_musica_italiana_dei_settanta_it_c7094107",
+      "title": "Italia Settanta - La musica italiana dei settanta",
+      "subtitle": "Radio",
+      "location": "Italy",
+      "genre": "Radio",
+      "countryCode": "IT",
+      "language": "italian",
+      "clickCount": 11,
+      "bitrate": 256,
+      "streamUrl": "https://stream.laut.fm/italia70"
     }
   ]
 }

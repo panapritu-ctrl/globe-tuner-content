@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-29T06:00:10Z",
+  "updated": "2026-12-30T05:02:01Z",
   "region": "oceania",
   "stations": [
     {
@@ -3271,19 +3271,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_australian_digital_radio_network_latin_m_df27ce30",
-      "title": "Australian Digital Radio Network - Latin Music (MP3)",
-      "subtitle": "Latin Music",
-      "imageUrl": "",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER104",
-      "location": "Sydney NSW, Australia",
-      "genre": "Latin Music",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_australian_digital_radio_network_miley_c_04efeb05",
       "title": "Australian Digital Radio Network - Miley Cyrus and Taylor Swift (MP3)",
       "subtitle": "Miley Cyrus, Taylor Swift",
@@ -3320,19 +3307,6 @@
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_phil_co_96d4c538",
-      "title": "Australian Digital Radio Network - Phil Collins & Genesis (MP3)",
-      "subtitle": "Genesis, Phil Collins",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER163",
-      "location": "Sydney NSW, Australia",
-      "genre": "Genesis",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 2,
       "bitrate": 128
     },
     {
@@ -3382,19 +3356,6 @@
       "streamUrl": "http://abm22.com.au:8000/CONTAINER90",
       "location": "Sydney NSW, Australia",
       "genre": "The Doors",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_the_mon_f09513aa",
-      "title": "Australian Digital Radio Network - The Monkees (MP3)",
-      "subtitle": "The Monkees",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER161",
-      "location": "Sydney NSW, Australia",
-      "genre": "The Monkees",
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
@@ -8251,19 +8212,6 @@
       "language": "english",
       "clickCount": 0,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_rich_nigga_radio_c64a999f",
-      "title": "Rich Nigga Radio",
-      "subtitle": "Comedy, Disco",
-      "imageUrl": "https://www.richnigga.wtf/logo.png",
-      "streamUrl": "https://richnigga.wtf/radio/stream",
-      "location": "NSW, Australia",
-      "genre": "Comedy",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 1,
-      "bitrate": 192
     },
     {
       "id": "rb2_rim_fm_100_1_35d1ec37",
@@ -15532,6 +15480,30 @@
       "clickCount": 15,
       "bitrate": 0,
       "streamUrl": "https://radio.anymk.app/live.m3u8"
+    },
+    {
+      "id": "australian_digital_radio_network_bollywood_classic_mp3_au_bc4c7a4f",
+      "title": "Australian Digital Radio Network - Bollywood - Classic (MP3)",
+      "subtitle": "Bollywood",
+      "location": "Australia",
+      "genre": "Bollywood",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 20,
+      "bitrate": 128,
+      "streamUrl": "http://abm21.com.au:8000/CONTAINER115"
+    },
+    {
+      "id": "kiji_104_3_fm_hagatna_guam_gu_02a52253",
+      "title": "KIJI 104.3 FM Hagatna, Guam",
+      "subtitle": "Classic Hits",
+      "location": "Guam",
+      "genre": "Classic Hits",
+      "countryCode": "GU",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 32,
+      "streamUrl": "https://ice10.securenetsystems.net:80/KIJI"
     }
   ]
 }

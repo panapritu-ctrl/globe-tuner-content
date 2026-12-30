@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-29T06:00:10Z",
+  "updated": "2026-12-30T05:02:01Z",
   "region": "other",
   "stations": [
     {
@@ -28696,18 +28696,6 @@
       "streamUrl": "https://stream.streambase.ch/abba/mp3-192/"
     },
     {
-      "id": "rock_fm_espa_a_es_c1d26f33",
-      "title": "ROCK FM (España)",
-      "subtitle": "Rock",
-      "location": "Spain",
-      "genre": "Rock",
-      "countryCode": "ES",
-      "language": "castellano. español",
-      "clickCount": 54,
-      "bitrate": 64,
-      "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8"
-    },
-    {
       "id": "rfi_monde_fr_6f08081b",
       "title": "RFI Monde",
       "subtitle": "Radio",
@@ -28946,6 +28934,114 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://azurasttp.es/listen/wepappnew/webappnew.mp3"
+    },
+    {
+      "id": "esradio_madrid_es_e9466ae3",
+      "title": "esRadio Madrid",
+      "subtitle": "News",
+      "location": "Spain",
+      "genre": "News",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 559,
+      "bitrate": 56,
+      "streamUrl": "http://livestreaming3.esradio.fm/stream64.mp3"
+    },
+    {
+      "id": "cope_madrid_fm_es_e696c5a4",
+      "title": "Cope Madrid FM",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 471,
+      "bitrate": 64,
+      "streamUrl": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
+    },
+    {
+      "id": "esradio_madrid_es_3a978907",
+      "title": "esRadio Madrid",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 62,
+      "bitrate": 56,
+      "streamUrl": "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-med.aac"
+    },
+    {
+      "id": "rock_fm_espa_a_es_c1d26f33",
+      "title": "ROCK FM (España)",
+      "subtitle": "Rock",
+      "location": "Spain",
+      "genre": "Rock",
+      "countryCode": "ES",
+      "language": "castellano. español",
+      "clickCount": 42,
+      "bitrate": 64,
+      "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8"
+    },
+    {
+      "id": "4u_smooth_jazz_fr_fbc6a5f8",
+      "title": "4U Smooth Jazz",
+      "subtitle": "Chillout",
+      "location": "France",
+      "genre": "Chillout",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://live.4uradios.com/4usmoothjazz.mp3?provider=radiobrowser"
+    },
+    {
+      "id": "hit_fm_madrid_es_b5a7768c",
+      "title": "Hit FM Madrid",
+      "subtitle": "Hits",
+      "location": "Spain",
+      "genre": "Hits",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 12,
+      "bitrate": 56,
+      "streamUrl": "https://adhandler.kissfmradio.cires21.com/get_link?url=https%3A%2F%2Fbbhitfm.kissfmradio.cires21.com%2Fbbhitfm.mp3"
+    },
+    {
+      "id": "r_dio_4_rne_es_a9104e06",
+      "title": "Ràdio 4 RNE",
+      "subtitle": "Cataluña",
+      "location": "Spain",
+      "genre": "Cataluña",
+      "countryCode": "ES",
+      "language": "catalan",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main.m3u8"
+    },
+    {
+      "id": "canal_m_laga_rtv_es_a2f15314",
+      "title": "Canal Málaga RTV",
+      "subtitle": "Andalucía",
+      "location": "Spain",
+      "genre": "Andalucía",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://canalmalaga-radio-live-hls.flumotion.com/playlist.m3u8"
+    },
+    {
+      "id": "cope_c_rdoba_es_132c0286",
+      "title": "COPE Córdoba",
+      "subtitle": "Radio",
+      "location": "Spain",
+      "genre": "Radio",
+      "countryCode": "ES",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a6/jit/2/hls-ts-5s/gcs/a-68f8c7362b8a568613046da5/v-68f8c7362b8a568613046da3.68f8c7362b8a568613046da4.68f8c7362b8a568613046da5/s-661a4d540b0bd57b8304/index-f3-v1.m3u8"
     }
   ]
 }

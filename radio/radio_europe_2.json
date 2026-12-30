@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-29T06:00:10Z",
+  "updated": "2026-12-30T05:02:01Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -35745,18 +35745,6 @@
       "streamUrl": "https://streams.80s80s.de/italodiscomix/mp3-192/"
     },
     {
-      "id": "dr_p3_aac_dk_c42bfd7b",
-      "title": "DR P3 (AAC)",
-      "subtitle": "Pop",
-      "location": "Denmark",
-      "genre": "Pop",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 34,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p3/masterab.m3u8"
-    },
-    {
       "id": "sunshine_live_hardtechno_de_452e7da6",
       "title": "Sunshine Live - Hardtechno",
       "subtitle": "Hard Techno",
@@ -36021,18 +36009,6 @@
       "streamUrl": "https://stream.rpr1.de/karneval/mp3-128/radiobrowser"
     },
     {
-      "id": "br3_de_0929b2ae",
-      "title": "BR3",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 13,
-      "bitrate": 0,
-      "streamUrl": "https://streams.br.de/bayern3_2.m3u"
-    },
-    {
       "id": "radio_bob_bobs_punk_de_6ffbe6fa",
       "title": "RADIO BOB! BOBs Punk",
       "subtitle": "Punk",
@@ -36153,18 +36129,6 @@
       "streamUrl": "https://live.err.ee/live/klarameditatsioon.m3u8"
     },
     {
-      "id": "dr_p4_stjylland_aac_dk_86d978b1",
-      "title": "DR P4 Østjylland (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 13,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4ostjylland/masterab.m3u8"
-    },
-    {
       "id": "furry_radio_by_laut_fm_de_8e6e6a1e",
       "title": "furry radio by laut.fm",
       "subtitle": "Blues",
@@ -36199,6 +36163,114 @@
       "clickCount": 11,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8"
+    },
+    {
+      "id": "dr_p3_aac_dk_c42bfd7b",
+      "title": "DR P3 (AAC)",
+      "subtitle": "Pop",
+      "location": "Denmark",
+      "genre": "Pop",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 43,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p3/masterab.m3u8"
+    },
+    {
+      "id": "dr_p4_stjylland_aac_dk_86d978b1",
+      "title": "DR P4 Østjylland (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 14,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4ostjylland/masterab.m3u8"
+    },
+    {
+      "id": "sunshine_live_mix_mission_de_05e3df32",
+      "title": "Sunshine Live - Mix Mission",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 13,
+      "bitrate": 0,
+      "streamUrl": "http://stream.sunshine-live.de/mixmission/mp3-192"
+    },
+    {
+      "id": "radio_tango_para_bailar_de_cc0435c5",
+      "title": "Radio Tango para Bailar",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://tangoparabailar.stream.laut.fm/tangoparabailar"
+    },
+    {
+      "id": "90s90s_hiphop_deutsch_de_16ac29f9",
+      "title": "90s90s Hiphop deutsch",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "http://regiocast.streamabc.net/regc-90s90shiphopger1075276-mp3-192-7006589?sABC=6o34304n%230%234s6n5868227q2nr457331nsnp5r6pns1%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1798582346"
+    },
+    {
+      "id": "bigfm_nordrhein_westfalen_de_b2e4ee7e",
+      "title": "bigFM Nordrhein-Westfalen",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://stream.bigfm.de/nrw/mp3-128/radiobrowser"
+    },
+    {
+      "id": "radio_bob_bobs_wacken_nonstop_192kbit_de_dfc39d42",
+      "title": "RADIO BOB! BOBs Wacken Nonstop (192kbit)",
+      "subtitle": "Festival",
+      "location": "Germany",
+      "genre": "Festival",
+      "countryCode": "DE",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "http://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de/"
+    },
+    {
+      "id": "radio_siegen_de_c2e8c7f7",
+      "title": "Radio Siegen",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://stream.lokalradio.nrw/444z54y"
+    },
+    {
+      "id": "dr_p5_k_benhavn_aac_dk_590a0c64",
+      "title": "DR P5 København (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 11,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-29T06:00:10Z",
+  "updated": "2026-12-30T05:02:01Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -7937,19 +7937,6 @@
       "countryCode": "BG",
       "language": null,
       "clickCount": 1,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_eilo_radio_progressive_radio_01ced4c6",
-      "title": "Eilo Radio - Progressive Radio",
-      "subtitle": "Progressive",
-      "imageUrl": "",
-      "streamUrl": "http://eilo.org:8000/progressive",
-      "location": "Bulgaria",
-      "genre": "Progressive",
-      "countryCode": "BG",
-      "language": null,
-      "clickCount": 0,
       "bitrate": 128
     },
     {
@@ -28326,18 +28313,6 @@
       "streamUrl": "https://stream.sweetradio.online:8001/tvr"
     },
     {
-      "id": "hot_fm_vratsa_bg_a557b8a6",
-      "title": "Hot FM Vratsa",
-      "subtitle": "Hits",
-      "location": "Bulgaria",
-      "genre": "Hits",
-      "countryCode": "BG",
-      "language": "bulgarian",
-      "clickCount": 4,
-      "bitrate": 256,
-      "streamUrl": "http://77.76.184.254:8000/cch256"
-    },
-    {
       "id": "internacional_1_bg_7ad48f00",
       "title": "Internacional 1",
       "subtitle": "Balkan",
@@ -36066,18 +36041,6 @@
       "streamUrl": "https://tannenbaumradio.stream.laut.fm/tannenbaumradio"
     },
     {
-      "id": "comfort_fm_by_eb8a31c2",
-      "title": "Comfort FM",
-      "subtitle": "All Music",
-      "location": "Belarus",
-      "genre": "All Music",
-      "countryCode": "BY",
-      "language": "russian",
-      "clickCount": 12,
-      "bitrate": 0,
-      "streamUrl": "https://comfortfm.by/play/stream.php"
-    },
-    {
       "id": "gta_classics_de_028a40d7",
       "title": "GTA-Classics",
       "subtitle": "De",
@@ -36268,6 +36231,18 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://ice4.abradio.cz/oldiesrock128.mp3"
+    },
+    {
+      "id": "radio_s_dtirol_at_0070e316",
+      "title": "Radio Südtirol",
+      "subtitle": "Radio",
+      "location": "Austria",
+      "genre": "Radio",
+      "countryCode": "AT",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://server7.streamserver24.com:8080/proxy/radiosue?mp=%2Fstream"
     }
   ]
 }
