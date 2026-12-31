@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30T05:02:01Z",
+  "updated": "2026-12-31T05:04:01Z",
   "region": "europe",
   "part": 8,
   "of": 8,
@@ -25475,18 +25475,6 @@
       "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     },
     {
-      "id": "station_ru_fd28f8b2",
-      "title": "Советская Волна",
-      "subtitle": "Ретро",
-      "location": "The Russian Federation",
-      "genre": "Ретро",
-      "countryCode": "RU",
-      "language": null,
-      "clickCount": 8,
-      "bitrate": 128,
-      "streamUrl": "https://station.waveradio.org/soviet.mp3?pltsukioahxdexkqsjgf"
-    },
-    {
       "id": "station_ua_8b9489e1",
       "title": "Подільське",
       "subtitle": "Pop",
@@ -26517,6 +26505,66 @@
       "clickCount": 13,
       "bitrate": 48,
       "streamUrl": "http://213.141.131.10:8002/frenchrap"
+    },
+    {
+      "id": "djfm_dance_ua_b4cc0079",
+      "title": "DJFM DANCE",
+      "subtitle": "Dance",
+      "location": "Ukraine",
+      "genre": "Dance",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 24,
+      "bitrate": 256,
+      "streamUrl": "https://cast.brg.ua/djfmdance_main_public_mp3_hq"
+    },
+    {
+      "id": "station_ru_fd28f8b2",
+      "title": "Советская Волна",
+      "subtitle": "Ретро",
+      "location": "The Russian Federation",
+      "genre": "Ретро",
+      "countryCode": "RU",
+      "language": null,
+      "clickCount": 15,
+      "bitrate": 128,
+      "streamUrl": "https://station.waveradio.org/soviet.mp3?pltsukioahxdexkqsjgf"
+    },
+    {
+      "id": "fm_ua_d081fb99",
+      "title": "Прямий FM",
+      "subtitle": "Https",
+      "location": "Ukraine",
+      "genre": "Https",
+      "countryCode": "UA",
+      "language": "ukrainian",
+      "clickCount": 14,
+      "bitrate": 320,
+      "streamUrl": "https://cast.mediaonline.net.ua/prmfm320"
+    },
+    {
+      "id": "vortex_diy_radio_ru_bb56cc2e",
+      "title": "Vortex DIY Radio",
+      "subtitle": "Alternative Metal",
+      "location": "The Russian Federation",
+      "genre": "Alternative Metal",
+      "countryCode": "RU",
+      "language": "american english",
+      "clickCount": 12,
+      "bitrate": 320,
+      "streamUrl": "https://vrtx.live/icecast/stream"
+    },
+    {
+      "id": "pirate_rock_se_fb01bc05",
+      "title": "Pirate Rock",
+      "subtitle": "Radio",
+      "location": "Sweden",
+      "genre": "Radio",
+      "countryCode": "SE",
+      "language": "swedish",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://stream.piraterock.se:8100/webradio"
     }
   ]
 }

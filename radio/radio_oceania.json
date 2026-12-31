@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30T05:02:01Z",
+  "updated": "2026-12-31T05:04:01Z",
   "region": "oceania",
   "stations": [
     {
@@ -3297,19 +3297,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_australian_digital_radio_network_percuss_e90af186",
-      "title": "Australian Digital Radio Network - Percussive House (MP3)",
-      "subtitle": "Percussive House",
-      "imageUrl": "",
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER70",
-      "location": "Sydney NSW, Australia",
-      "genre": "Percussive House",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_australian_digital_radio_network_pop_hit_2429e77b",
       "title": "Australian Digital Radio Network - Pop Hits of 2016 (MP3)",
       "subtitle": "2016, Pop",
@@ -3359,19 +3346,6 @@
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_warehou_ca3f37b5",
-      "title": "Australian Digital Radio Network - Warehouse House (MP3)",
-      "subtitle": "Warehouse House",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER16",
-      "location": "Sydney NSW, Australia",
-      "genre": "Warehouse House",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 1,
       "bitrate": 128
     },
     {
@@ -13826,18 +13800,6 @@
       "streamUrl": "http://abm22.com.au:8000/CONTAINER29"
     },
     {
-      "id": "australian_digital_radio_network_bruce_springsteen_mp3_au_4a1f0b67",
-      "title": "Australian Digital Radio Network - Bruce Springsteen (MP3)",
-      "subtitle": "Bruce Springsteen",
-      "location": "Australia",
-      "genre": "Bruce Springsteen",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER76"
-    },
-    {
       "id": "abc_radio_great_southern_au_0ce3289b",
       "title": "ABC Radio Great Southern",
       "subtitle": "Local",
@@ -15504,6 +15466,42 @@
       "clickCount": 12,
       "bitrate": 32,
       "streamUrl": "https://ice10.securenetsystems.net:80/KIJI"
+    },
+    {
+      "id": "allied_international_radio_au_e488de6d",
+      "title": "Allied International Radio",
+      "subtitle": "Radio",
+      "location": "Australia",
+      "genre": "Radio",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 192,
+      "streamUrl": "https://s5.radio.co/s7b2d86c68/listen"
+    },
+    {
+      "id": "kiss_fm_au_cea11d2f",
+      "title": "KISS FM",
+      "subtitle": "Radio",
+      "location": "Australia",
+      "genre": "Radio",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 48,
+      "streamUrl": "https://s9.nexuscast.com:9565/kissfm.aac"
+    },
+    {
+      "id": "buzz_fm_96_3_vu_b875e303",
+      "title": "BUZZ FM 96.3",
+      "subtitle": "News",
+      "location": "Vanuatu",
+      "genre": "News",
+      "countryCode": "VU",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://streamer.dailypost.vu/live"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30T05:02:01Z",
+  "updated": "2026-12-31T05:04:01Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -18144,19 +18144,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_radio_aktiv_hameln_5efabc5c",
-      "title": "radio aktiv Hameln",
-      "subtitle": "Pop, Talk",
-      "imageUrl": "",
-      "streamUrl": "https://live.radio-aktiv.de/r-aktiv.mp3",
-      "location": "Lower Saxony, Germany",
-      "genre": "Pop",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 1,
-      "bitrate": 256
-    },
-    {
       "id": "rb2_radio_aporee_4abbffaf",
       "title": "radio aporee",
       "subtitle": "Experimental, Sound Art",
@@ -25185,19 +25172,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_makina_wifon_fm_09963b82",
-      "title": "Makina _ WiFon Fm",
-      "subtitle": "Dance, Electronic",
-      "imageUrl": "https://play-lh.googleusercontent.com/fsH1q6XjjD42uI-UcbglhhHniU6hZj1J-vVEElIAChsvTYv0EL2v9WM95VpdnbWWQA",
-      "streamUrl": "https://pegasus.nucast.co.uk:2020/stream/8024/live",
-      "location": "Spain, Spain",
-      "genre": "Dance",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 1,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_mallorca_sunshine_radio_997a6de5",
       "title": "Mallorca Sunshine Radio",
       "subtitle": "Radio",
@@ -28159,18 +28133,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "https://stream.laut.fm/retrowelle2"
-    },
-    {
-      "id": "apollo_radio_de_f3e63d2f",
-      "title": "Apollo radio",
-      "subtitle": "Radio",
-      "location": "Germany",
-      "genre": "Radio",
-      "countryCode": "DE",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 320,
-      "streamUrl": "https://ecmanager5.pro-fhi.net:1985/stream"
     },
     {
       "id": "radio_regenbogen_schlager_de_74782033",
@@ -35901,18 +35863,6 @@
       "streamUrl": "https://streams.90s90s.de/hiphop/aac-64/surfmusik/?1707015744"
     },
     {
-      "id": "bayern1_obb_de_6d39ba57",
-      "title": "Bayern1 Obb",
-      "subtitle": "70/8",
-      "location": "Germany",
-      "genre": "70/8",
-      "countryCode": "DE",
-      "language": "bayrisch",
-      "clickCount": 18,
-      "bitrate": 0,
-      "streamUrl": "https://streams.br.de/bayern1obb_2.m3u"
-    },
-    {
       "id": "rock_fm_christmas_rock_de_55bdae1f",
       "title": "ROCK FM CHRISTMAS ROCK",
       "subtitle": "Radio",
@@ -35959,18 +35909,6 @@
       "clickCount": 14,
       "bitrate": 0,
       "streamUrl": "https://streams.90s90s.de/90s00s/mp3-192/streams.90s90s.de/"
-    },
-    {
-      "id": "br1_schwaben_de_ab6ef567",
-      "title": "BR1 Schwaben",
-      "subtitle": "Schlager",
-      "location": "Germany",
-      "genre": "Schlager",
-      "countryCode": "DE",
-      "language": "german",
-      "clickCount": 14,
-      "bitrate": 0,
-      "streamUrl": "https://streams.br.de/bayern1schw_2.m3u"
     },
     {
       "id": "cashmere_radio_de_74628527",
@@ -36271,6 +36209,54 @@
       "clickCount": 11,
       "bitrate": 324,
       "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
+    },
+    {
+      "id": "radio_bob_bobs_90er_rock_de_9818af0d",
+      "title": "RADIO BOB! BOBs 90er Rock",
+      "subtitle": "Alternative",
+      "location": "Germany",
+      "genre": "Alternative",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 18,
+      "bitrate": 0,
+      "streamUrl": "http://streams.radiobob.de/bob-90srock/mp3-192/streams.radiobob.de/"
+    },
+    {
+      "id": "free_free_radio_de_3c4413d2",
+      "title": "Free Free Radio",
+      "subtitle": "Experimental",
+      "location": "Germany",
+      "genre": "Experimental",
+      "countryCode": "DE",
+      "language": "englisch / f",
+      "clickCount": 17,
+      "bitrate": 192,
+      "streamUrl": "https://admin.berlin2027.de/listen/berlin2027/radio.mp3"
+    },
+    {
+      "id": "radio_bob_2000er_rock_de_652a77ca",
+      "title": "Radio BOB! 2000er Rock",
+      "subtitle": "2000S",
+      "location": "Germany",
+      "genre": "2000S",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 13,
+      "bitrate": 0,
+      "streamUrl": "https://streams.radiobob.de/2000er/mp3-192/streams.radiobob.de/"
+    },
+    {
+      "id": "bigfm_mashup_de_2613617b",
+      "title": "bigFM Mashup",
+      "subtitle": "Club",
+      "location": "Germany",
+      "genre": "Club",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://stream.bigfm.de/mashup/mp3-128/radio-browser"
     }
   ]
 }

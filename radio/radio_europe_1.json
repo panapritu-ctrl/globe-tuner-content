@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30T05:02:01Z",
+  "updated": "2026-12-31T05:04:01Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -3685,19 +3685,6 @@
       "subtitle": "Radio",
       "imageUrl": "",
       "streamUrl": "http://cast2.name.ba:8127/stream/",
-      "location": "Bosnia And Herzegovina",
-      "genre": "Radio",
-      "countryCode": "BA",
-      "language": "bosnian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_7_tuzla_b0094504",
-      "title": "Radio 7 Tuzla",
-      "subtitle": "Radio",
-      "imageUrl": "https://rtv7.ba/favicon.ico",
-      "streamUrl": "https://webtvstream.bhtelecom.ba/radio_7_tuzla.m3u8",
       "location": "Bosnia And Herzegovina",
       "genre": "Radio",
       "countryCode": "BA",
@@ -8572,19 +8559,6 @@
       "subtitle": "Misc",
       "imageUrl": "",
       "streamUrl": "http://79.98.108.170:8004/autodj",
-      "location": "Bulgaria",
-      "genre": "Misc",
-      "countryCode": "BG",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_bg_london_plus_fddb5705",
-      "title": "Radio BG London Plus",
-      "subtitle": "Misc",
-      "imageUrl": "",
-      "streamUrl": "http://live.radiobg.co.uk:8000/live",
       "location": "Bulgaria",
       "genre": "Misc",
       "countryCode": "BG",
@@ -31661,18 +31635,6 @@
       "streamUrl": "https://sfn.edge-ovh-gra5.streams.radiosphere.io/557b7263-9216-46b5-a813-a156ffbc9acb/channels/aa1a53ce-7743-444d-a0b9-115ba01c7321/stream.aac?quality=4&quality=4&source=fluxmusic.api.radiosphere.io&companionAds=true&aw_0_req.userConsentV2=CQLQfCgQLQfCgAfLoBDEBYFsAP_AAEPAAAigF7QFQACAAVAAuAB4AEEAJwAoABkADQAI4AXwAwgBuAGrAO4A7wB-gF1AOAAfsBFQC3gF7AH7AJAAqABcADwAIAAZAA0ACPAO4A7wB-gAAA"
     },
     {
-      "id": "radio_usk_2_ba_64750e9b",
-      "title": "Radio USK 2",
-      "subtitle": "Radio",
-      "location": "Bosnia And Herzegovina",
-      "genre": "Radio",
-      "countryCode": "BA",
-      "language": "bosnian",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://radiousk2.radioca.st/;"
-    },
-    {
       "id": "i_love_rock_radio_i_love_music_de_9e4811d3",
       "title": "I Love Rock Radio - I Love Music",
       "subtitle": "Pop Rock",
@@ -33675,18 +33637,6 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "http://live.alpha.by:7000/tuner_grodno"
-    },
-    {
-      "id": "prime_shqip_al_886940a6",
-      "title": "Prime Shqip",
-      "subtitle": "Pop",
-      "location": "Albania",
-      "genre": "Pop",
-      "countryCode": "AL",
-      "language": "albanian",
-      "clickCount": 7,
-      "bitrate": 256,
-      "streamUrl": "https://play.primeradio.al/primeshqip"
     },
     {
       "id": "servus_radio_at_20ca611c",
@@ -36243,6 +36193,18 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://server7.streamserver24.com:8080/proxy/radiosue?mp=%2Fstream"
+    },
+    {
+      "id": "prime_shqip_al_886940a6",
+      "title": "Prime Shqip",
+      "subtitle": "Pop",
+      "location": "Albania",
+      "genre": "Pop",
+      "countryCode": "AL",
+      "language": "albanian",
+      "clickCount": 11,
+      "bitrate": 256,
+      "streamUrl": "https://play.primeradio.al/primeshqip"
     }
   ]
 }

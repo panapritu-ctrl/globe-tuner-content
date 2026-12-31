@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30T05:02:01Z",
+  "updated": "2026-12-31T05:04:01Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -673,19 +673,6 @@
       "subtitle": "Hits, Pop",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYfpC51bFqCjmKeEIPQh-wVj5sD8rmznk1dd_FAEPR-Q&s=10",
       "streamUrl": "http://sr7.inmystream.it:9109/stream.mp3",
-      "location": "Italy",
-      "genre": "Hits",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_radio_lattemiele_sicilia_ovest_5348ddc8",
-      "title": "Radio Lattemiele (Sicilia Ovest)",
-      "subtitle": "Hits, Pop",
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYfpC51bFqCjmKeEIPQh-wVj5sD8rmznk1dd_FAEPR-Q&s=10",
-      "streamUrl": "http://streaminglattemiele.lemcloud.net:12200/lemsicilia2.mp3",
       "location": "Italy",
       "genre": "Hits",
       "countryCode": "IT",
@@ -1736,19 +1723,6 @@
       "streamUrl": "http://onair18.xdevel.com:8052/;",
       "location": "Italy",
       "genre": "Radio",
-      "countryCode": "IT",
-      "language": "italian",
-      "clickCount": 1,
-      "bitrate": 192
-    },
-    {
-      "id": "rb2_radio_onda_blu_962b3bfe",
-      "title": "Radio Onda Blu",
-      "subtitle": "Adult Contemporary",
-      "imageUrl": "https://www.radiondablu.it/wp-content/uploads/2016/11/rob.ico",
-      "streamUrl": "http://188.165.206.81:10050/stream",
-      "location": "Lazio, Italy",
-      "genre": "Adult Contemporary",
       "countryCode": "IT",
       "language": "italian",
       "clickCount": 1,
@@ -28909,18 +28883,6 @@
       "streamUrl": "https://radio7.md/stream/mountr7.mp3"
     },
     {
-      "id": "europa_plus_moldova_md_993c6831",
-      "title": "Europa Plus Moldova",
-      "subtitle": "Radio",
-      "location": "The Republic Of Moldova",
-      "genre": "Radio",
-      "countryCode": "MD",
-      "language": "romanian",
-      "clickCount": 10,
-      "bitrate": 0,
-      "streamUrl": "http://217.26.167.180:8081/broadwave.mp3"
-    },
-    {
       "id": "ini_radijas_lt_dd37f20f",
       "title": "Žinių Radijas",
       "subtitle": "Lietuvos Zinios",
@@ -29039,6 +29001,42 @@
       "clickCount": 12,
       "bitrate": 128,
       "streamUrl": "https://listen.radioking.com/radio/139750/stream/179842"
+    },
+    {
+      "id": "l_essentiel_lu_3c1ccbd3",
+      "title": "L'essentiel",
+      "subtitle": "Pop",
+      "location": "Luxembourg",
+      "genre": "Pop",
+      "countryCode": "LU",
+      "language": "french",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://n08-eu1.rcs.revma.com/rfwscbz9tepwv"
+    },
+    {
+      "id": "radio_plai_md_56294f33",
+      "title": "Radio Plai",
+      "subtitle": "Folk",
+      "location": "The Republic Of Moldova",
+      "genre": "Folk",
+      "countryCode": "MD",
+      "language": "romanian",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://stream.radioplai.md/live"
+    },
+    {
+      "id": "firsthits_li_3e01d8c7",
+      "title": "FirstHits",
+      "subtitle": "Rest-World",
+      "location": "Liechtenstein",
+      "genre": "Rest-World",
+      "countryCode": "LI",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://stream.laut.fm/firsthits"
     }
   ]
 }

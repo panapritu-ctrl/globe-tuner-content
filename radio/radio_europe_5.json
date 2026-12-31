@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30T05:02:01Z",
+  "updated": "2026-12-31T05:04:01Z",
   "region": "europe",
   "part": 5,
   "of": 8,
@@ -4307,19 +4307,6 @@
       "streamUrl": "http://live3.istoikona.net:8324/stream",
       "location": "Serres, Greece",
       "genre": "Alternative",
-      "countryCode": "GR",
-      "language": "greek",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_rodos_fm_ef46dced",
-      "title": "Rodos FM",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://i.streams.ovh:9327/stream",
-      "location": "Rhodes, Greece",
-      "genre": "Radio",
       "countryCode": "GR",
       "language": "greek",
       "clickCount": 0,
@@ -27941,18 +27928,6 @@
       "streamUrl": "https://radio.aisoto.com/stream"
     },
     {
-      "id": "memory_gr_gr_0b1595e9",
-      "title": "Memory GR",
-      "subtitle": "Adult Hits",
-      "location": "Greece",
-      "genre": "Adult Hits",
-      "countryCode": "GR",
-      "language": null,
-      "clickCount": 9,
-      "bitrate": 128,
-      "streamUrl": "https://i2.streams.ovh:2200/ssl/radiomem?mp=/stream"
-    },
-    {
       "id": "zoo_rnb_gr_e7f40118",
       "title": "ZOO RnB",
       "subtitle": "Radio",
@@ -28167,18 +28142,6 @@
       "clickCount": 6,
       "bitrate": 192,
       "streamUrl": "https://s3.radio.co:80/s05b500bb8/listen"
-    },
-    {
-      "id": "smooth_gold_radio_ireland_ie_1a91667b",
-      "title": "Smooth Gold Radio Ireland",
-      "subtitle": "Ie",
-      "location": "Ireland",
-      "genre": "Ie",
-      "countryCode": "IE",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://az11.yesstreaming.net:8060/radio.mp3"
     },
     {
       "id": "high_hood_radio_gr_6f8ee26f",
@@ -29283,6 +29246,30 @@
       "clickCount": 11,
       "bitrate": 256,
       "streamUrl": "https://stream.laut.fm/italia70"
+    },
+    {
+      "id": "mercy_r_di_mulat_s_hu_cdd29859",
+      "title": "Mercy Rádió - Mulatós",
+      "subtitle": "Radio",
+      "location": "Hungary",
+      "genre": "Radio",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 14,
+      "bitrate": 160,
+      "streamUrl": "http://stream.mercyradio.eu/mulatos.mp3"
+    },
+    {
+      "id": "miamifm_hu_af33ace9",
+      "title": "MiamiFM",
+      "subtitle": "Radio",
+      "location": "Hungary",
+      "genre": "Radio",
+      "countryCode": "HU",
+      "language": "hungarian",
+      "clickCount": 11,
+      "bitrate": 64,
+      "streamUrl": "https://stream.zeno.fm/udvtbum3238uv"
     }
   ]
 }
