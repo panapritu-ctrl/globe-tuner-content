@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2027-01-01T05:26:05Z",
+  "updated": "2027-01-01T15:28:29Z",
   "region": "other",
   "stations": [
     {
@@ -952,30 +952,6 @@
       "streamUrl": "https://icecast.walmradio.com:8443/walm2"
     },
     {
-      "id": "walm_old_time_radio_opus_us_d92e4789",
-      "title": "WALM - Old Time Radio Opus",
-      "subtitle": "78",
-      "location": "The United States Of America",
-      "genre": "78",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 248,
-      "bitrate": 32,
-      "streamUrl": "https://icecast.walmradio.com:8443/otr_opus"
-    },
-    {
-      "id": "adroit_jazz_underground_hd_opus_us_bee999f4",
-      "title": "Adroit Jazz Underground HD Opus",
-      "subtitle": "Avant-Garde",
-      "location": "The United States Of America",
-      "genre": "Avant-Garde",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 240,
-      "bitrate": 192,
-      "streamUrl": "https://icecast.walmradio.com:8443/jazz_opus"
-    },
-    {
       "id": "streamingsoundtracks_com_us_e1dbf910",
       "title": "StreamingSoundtracks.com",
       "subtitle": "Ost",
@@ -1418,18 +1394,6 @@
       "clickCount": 4,
       "bitrate": 128,
       "streamUrl": "https://eu1.fastcast4u.com/proxy/antena2000?mp=/1"
-    },
-    {
-      "id": "punk_irratia_es_d6a0d676",
-      "title": "punk irratia",
-      "subtitle": "Hardcore",
-      "location": "Spain",
-      "genre": "Hardcore",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 16,
-      "bitrate": 192,
-      "streamUrl": "https://punkirratia.net:8443/punk"
     },
     {
       "id": "wrlt_lightning_100_us_2a13b556",
@@ -2788,18 +2752,6 @@
       "streamUrl": "https://s2.radio.co/sae3372059/listen"
     },
     {
-      "id": "2bob_radio_taree_104_7_fm_mp3_au_a9e4cb8f",
-      "title": "2BOB Radio - Taree - 104.7 FM (MP3)",
-      "subtitle": "Alternative",
-      "location": "Australia",
-      "genre": "Alternative",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/2BOB.mp3"
-    },
-    {
       "id": "r_o_l_oldies_jukebox_radio_lanaken_be_be_17e77ad9",
       "title": "R.O.L Oldies Jukebox Radio - Lanaken, be",
       "subtitle": "Oldies",
@@ -3868,18 +3820,6 @@
       "streamUrl": "https://radio.laantiradio.com/listen/la_antiradio/laantiradio.mp3"
     },
     {
-      "id": "astra_fm_es_2d904200",
-      "title": "Astra FM",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 320,
-      "streamUrl": "https://listen.astra.fm/listen/riot/radio.mp3"
-    },
-    {
       "id": "k_rock_95_5_geelong_95_5_fm_aac_au_24012006",
       "title": "K ROCK 95.5 - Geelong - 95.5 FM (AAC)",
       "subtitle": "Comedy",
@@ -3986,18 +3926,6 @@
       "clickCount": 8,
       "bitrate": 192,
       "streamUrl": "https://live.smartradio.city/listen/city/radio.mp3?t=1788082690629"
-    },
-    {
-      "id": "avondale_radio_gb_7c03556e",
-      "title": "Avondale Radio",
-      "subtitle": "Classic Hits",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Classic Hits",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 0,
-      "streamUrl": "http://stream.aiir.com/nkysgoj7udxuv"
     },
     {
       "id": "rock_scot_gb_dac34dd4",
@@ -4166,18 +4094,6 @@
       "clickCount": 9,
       "bitrate": 0,
       "streamUrl": "https://stream.equinoxenamur.be/Equinoxe.mp3"
-    },
-    {
-      "id": "maurice_radio_libre_fr_93469e9d",
-      "title": "Maurice Radio Libre",
-      "subtitle": "Radio",
-      "location": "France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 7,
-      "bitrate": 192,
-      "streamUrl": "https://radio13.pro-fhi.net/live/MauriceRadioLibre"
     },
     {
       "id": "allzic_radio_chopin_fr_f9a6dcea",
@@ -4418,18 +4334,6 @@
       "clickCount": 2,
       "bitrate": 128,
       "streamUrl": "https://streaming.swisscountryradio.ch/scr/aac_128"
-    },
-    {
-      "id": "radio_lora_97_5_ch_07d3476e",
-      "title": "Radio LoRa 97.5",
-      "subtitle": "Community Radio",
-      "location": "Switzerland",
-      "genre": "Community Radio",
-      "countryCode": "CH",
-      "language": "german",
-      "clickCount": 2,
-      "bitrate": 0,
-      "streamUrl": "https://livestream.lora.ch/lora.mp3"
     },
     {
       "id": "radio_munot_ch_0ada14f6",
@@ -4742,18 +4646,6 @@
       "clickCount": 5,
       "bitrate": 192,
       "streamUrl": "https://control.streaming-pro.com:6002/xorroxinirratia.mp3"
-    },
-    {
-      "id": "durango_irratia_es_c0ebbdf2",
-      "title": "Durango Irratia",
-      "subtitle": "Music",
-      "location": "Spain",
-      "genre": "Music",
-      "countryCode": "ES",
-      "language": "basque",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "https://control.streaming-pro.com:6006/durangoirratia.mp3"
     },
     {
       "id": "sorgintxu_irratia_es_a7c9eb87",
@@ -6326,18 +6218,6 @@
       "clickCount": 28,
       "bitrate": 256,
       "streamUrl": "https://pureibizaradio.clubbingradios.com:9518/PureIbizaRadio"
-    },
-    {
-      "id": "lofi_cafe_chilling_us_bdb623b8",
-      "title": "LoFi Cafe Chilling",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 9,
-      "bitrate": 192,
-      "streamUrl": "https://radio.loficafe.net/listen/chilling/radio.mp3"
     },
     {
       "id": "fip_jazz_hifi_aac_fr_15ca583e",
@@ -12304,18 +12184,6 @@
       "streamUrl": "https://weta.streamguys1.com/wetaclassical-icy"
     },
     {
-      "id": "nuclear_fallout_radio_us_7ac1a014",
-      "title": "Nuclear Fallout Radio",
-      "subtitle": "Hard Rock",
-      "location": "The United States Of America",
-      "genre": "Hard Rock",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://s4.radioforge.com:5170/stream"
-    },
-    {
       "id": "third_rock_radio_us_66ef0481",
       "title": "Third Rock Radio",
       "subtitle": "Alternative",
@@ -12734,18 +12602,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://stream.laut.fm/54-funk-soul-dance"
-    },
-    {
-      "id": "friends_of_csb_tuner_feed_of_89_3_fm_us_2d0e776b",
-      "title": "Friends of 'CSB (Tuner feed of 89.3 FM)",
-      "subtitle": "Beats",
-      "location": "The United States Of America",
-      "genre": "Beats",
-      "countryCode": "US",
-      "language": "american english",
-      "clickCount": 5,
-      "bitrate": 160,
-      "streamUrl": "https://s20.myradiostream.com:18792/listen.mp3"
     },
     {
       "id": "liberty_news_radio_us_e428233b",
@@ -14512,18 +14368,6 @@
       "streamUrl": "http://streaming.live365.com/a73754"
     },
     {
-      "id": "weak_radio_us_e242f2f9",
-      "title": "WEAK Radio",
-      "subtitle": "Oldies 50'S/60'S",
-      "location": "The United States Of America",
-      "genre": "Oldies 50'S/60'S",
-      "countryCode": "US",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 0,
-      "streamUrl": "http://weak.dyndns.org:88/broadwave.mp3"
-    },
-    {
       "id": "nostalgie_megatubes_fr_f679a668",
       "title": "Nostalgie Megatubes",
       "subtitle": "Nostalgie",
@@ -15412,18 +15256,6 @@
       "streamUrl": "https://streamer.radio.co/s49970680a/listen"
     },
     {
-      "id": "kjmm_105_k_jamz_us_45d34b48",
-      "title": "KJMM 105 K-Jamz",
-      "subtitle": "Hip Hop",
-      "location": "The United States Of America",
-      "genre": "Hip Hop",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://crystalout.surfernetwork.com:8001/KJMM_MP3"
-    },
-    {
       "id": "106_1_superhits_sageville_wi_us_b83722f0",
       "title": "106.1 Superhits Sageville WI",
       "subtitle": "Classic Rock",
@@ -15470,18 +15302,6 @@
       "clickCount": 4,
       "bitrate": 120,
       "streamUrl": "https://wnhu-stream1.newhaven.edu:8051/wnhu"
-    },
-    {
-      "id": "legends_of_country_radio_us_8551429a",
-      "title": "Legends of Country Radio",
-      "subtitle": "Classic Country",
-      "location": "The United States Of America",
-      "genre": "Classic Country",
-      "countryCode": "US",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 96,
-      "streamUrl": "https://ais-sa8.cdnstream1.com/10296_96.aac"
     },
     {
       "id": "jazz_vespers_update_2025_us_b9c3e672",
@@ -16538,18 +16358,6 @@
       "clickCount": 4,
       "bitrate": 0,
       "streamUrl": "http://stream.rcs.revma.com/aguwyw7fkzzuv.mp3"
-    },
-    {
-      "id": "620_wtmj_us_30bc093c",
-      "title": "620 WTMJ",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 64,
-      "streamUrl": "https://live.amperwave.net/manifest/goodkarma-wtmjamaac-ibc"
     },
     {
       "id": "wrcw_presents_dragnet_us_3d2b15f3",
@@ -17990,18 +17798,6 @@
       "clickCount": 4,
       "bitrate": 48,
       "streamUrl": "https://media-ssl.musicradio.com/ClassicFM-M-Pets"
-    },
-    {
-      "id": "easy_hits_florida_us_9cea67ce",
-      "title": "Easy Hits Florida",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://streaming.live365.com/a80304"
     },
     {
       "id": "payphone_radio_us_1a6ca874",
@@ -20678,18 +20474,6 @@
       "clickCount": 5,
       "bitrate": 128,
       "streamUrl": "https://stream-172.zeno.fm/k556wx45uc9uv"
-    },
-    {
-      "id": "cfm_radio_montauban_fr_c7c2d2b4",
-      "title": "CFM Radio Montauban",
-      "subtitle": "Radio",
-      "location": "France",
-      "genre": "Radio",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://cdnradio.streamakaci.com/cfmradio.mp3"
     },
     {
       "id": "radio_scoop_gold_nice_fr_bc0bc6f4",
@@ -24604,18 +24388,6 @@
       "streamUrl": "https://streamingv2.shoutcast.com/yolo-life-is-like-a-dance"
     },
     {
-      "id": "megarock_radio_320k_us_5f662373",
-      "title": "Megarock Radio 320k",
-      "subtitle": "Classic Rock",
-      "location": "The United States Of America",
-      "genre": "Classic Rock",
-      "countryCode": "US",
-      "language": "english",
-      "clickCount": 51,
-      "bitrate": 320,
-      "streamUrl": "https://stream3.megarockradio.net:80/"
-    },
-    {
       "id": "940_gospel_radio_us_05f1e1d1",
       "title": "940 Gospel Radio",
       "subtitle": "Christian-Gospel",
@@ -26152,18 +25924,6 @@
       "streamUrl": "https://listen.lsureveille.com/stream"
     },
     {
-      "id": "antipode_louvain_la_neuve_be_64041cbe",
-      "title": "Antipode Louvain-la-neuve",
-      "subtitle": "La Radio Du Brabant-Wallon",
-      "location": "Belgium",
-      "genre": "La Radio Du Brabant-Wallon",
-      "countryCode": "BE",
-      "language": "french",
-      "clickCount": 10,
-      "bitrate": 128,
-      "streamUrl": "https://antipodev2.dev.itsquared.be/antipodestream.mp3"
-    },
-    {
       "id": "krur_lp_103_9_last_days_radio_atascadero_california_us_52903b3e",
       "title": "KRUR-LP 103.9 \"Last Days Radio\" Atascadero, California",
       "subtitle": "Calvary Chapel",
@@ -27170,18 +26930,6 @@
       "clickCount": 6,
       "bitrate": 320,
       "streamUrl": "https://streaming.live365.com/a51172"
-    },
-    {
-      "id": "thinking_frequencies_us_191ca8bd",
-      "title": "Thinking Frequencies",
-      "subtitle": "Radio",
-      "location": "The United States Of America",
-      "genre": "Radio",
-      "countryCode": "US",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 192,
-      "streamUrl": "https://streaming.live365.com/a46431"
     },
     {
       "id": "4_ever_floyd_us_22cadd16",
@@ -28660,30 +28408,6 @@
       "streamUrl": "https://live.4uradios.com/4ufrench.mp3?provider=radiobrowser"
     },
     {
-      "id": "cl_sicarock_es_7f0e4aee",
-      "title": "ClásicaRock",
-      "subtitle": "Alternative",
-      "location": "Spain",
-      "genre": "Alternative",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 16,
-      "bitrate": 128,
-      "streamUrl": "https://clasicarock.streamradio.live/listen/clasicarock/radio.AAC"
-    },
-    {
-      "id": "cadena100_es_17ad5ae5",
-      "title": "Cadena100",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 21,
-      "bitrate": 64,
-      "streamUrl": "https://cadena100-cope.flumotion.com/playlist.m3u8"
-    },
-    {
       "id": "rfi_persian_fr_cc89371d",
       "title": "RFI Persian",
       "subtitle": "Persian",
@@ -28706,18 +28430,6 @@
       "clickCount": 13,
       "bitrate": 192,
       "streamUrl": "https://radio.musicradio.ai/listen/music_radio_opera/radio.mp3"
-    },
-    {
-      "id": "all_stars_radio_es_fb441a51",
-      "title": "All Stars Radio",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 12,
-      "bitrate": 128,
-      "streamUrl": "https://stream.allstarsradio.net:8000/radio.mp3"
     },
     {
       "id": "radio_24_taylor_swift_ch_623df53b",
@@ -28852,18 +28564,6 @@
       "streamUrl": "http://livestreaming3.esradio.fm/stream64.mp3"
     },
     {
-      "id": "cope_madrid_fm_es_e696c5a4",
-      "title": "Cope Madrid FM",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": "spanish",
-      "clickCount": 471,
-      "bitrate": 64,
-      "streamUrl": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
-    },
-    {
       "id": "esradio_madrid_es_3a978907",
       "title": "esRadio Madrid",
       "subtitle": "Radio",
@@ -28874,18 +28574,6 @@
       "clickCount": 62,
       "bitrate": 56,
       "streamUrl": "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-med.aac"
-    },
-    {
-      "id": "rock_fm_espa_a_es_c1d26f33",
-      "title": "ROCK FM (España)",
-      "subtitle": "Rock",
-      "location": "Spain",
-      "genre": "Rock",
-      "countryCode": "ES",
-      "language": "castellano. español",
-      "clickCount": 42,
-      "bitrate": 64,
-      "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8"
     },
     {
       "id": "4u_smooth_jazz_fr_fbc6a5f8",
@@ -28936,18 +28624,6 @@
       "streamUrl": "https://canalmalaga-radio-live-hls.flumotion.com/playlist.m3u8"
     },
     {
-      "id": "cope_c_rdoba_es_132c0286",
-      "title": "COPE Córdoba",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 11,
-      "bitrate": 0,
-      "streamUrl": "https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a6/jit/2/hls-ts-5s/gcs/a-68f8c7362b8a568613046da5/v-68f8c7362b8a568613046da3.68f8c7362b8a568613046da4.68f8c7362b8a568613046da5/s-661a4d540b0bd57b8304/index-f3-v1.m3u8"
-    },
-    {
       "id": "radio_campus_bxl_92_1_aac_be_ae3e8186",
       "title": "Radio Campus BXL 92.1 [AAC+]",
       "subtitle": "Alternative",
@@ -28958,18 +28634,6 @@
       "clickCount": 17,
       "bitrate": 64,
       "streamUrl": "https://www.radiocampus.be/stream/stream.aacplus"
-    },
-    {
-      "id": "josema_metal_radio_es_845d53ba",
-      "title": "Josema Metal Radio",
-      "subtitle": "Grindcore",
-      "location": "Spain",
-      "genre": "Grindcore",
-      "countryCode": "ES",
-      "language": "english",
-      "clickCount": 14,
-      "bitrate": 64,
-      "streamUrl": "https://radio.josema.zapto.org:8443/listen/metal/radio"
     },
     {
       "id": "fg_buddha_bar_fr_2db1df49",
@@ -29006,42 +28670,6 @@
       "clickCount": 12,
       "bitrate": 192,
       "streamUrl": "https://photeo.fm/api/stream/photeo-classical.mp3"
-    },
-    {
-      "id": "bbc_radio_5_live_uk_gb_210d2fdc",
-      "title": "BBC Radio 5 Live (UK)",
-      "subtitle": "News",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "News",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 76,
-      "bitrate": 135,
-      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live.m3u8"
-    },
-    {
-      "id": "bbc_arabic_radio_gb_fdfbc1fe",
-      "title": "BBC Arabic Radio",
-      "subtitle": "Arabic",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Arabic",
-      "countryCode": "GB",
-      "language": "arabic",
-      "clickCount": 22,
-      "bitrate": 101,
-      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8"
-    },
-    {
-      "id": "bbc_radio_5_sports_extra_uk_only_gb_7ca967df",
-      "title": "BBC Radio 5 Sports Extra (UK only)",
-      "subtitle": "Sports",
-      "location": "The United Kingdom Of Great Britain And Northern Ireland",
-      "genre": "Sports",
-      "countryCode": "GB",
-      "language": "english",
-      "clickCount": 18,
-      "bitrate": 135,
-      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8"
     },
     {
       "id": "beni_fm_ch_3a2ab2cc",
