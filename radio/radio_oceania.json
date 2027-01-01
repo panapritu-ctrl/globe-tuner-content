@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31T05:04:01Z",
+  "updated": "2027-01-01T05:26:05Z",
   "region": "oceania",
   "stations": [
     {
@@ -286,32 +286,6 @@
       "language": "english",
       "clickCount": 0,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_2bob_radio_taree_104_7_fm_aac_033d5dc1",
-      "title": "2BOB Radio - Taree - 104.7 FM (AAC)",
-      "subtitle": "Alternative, Community Radio",
-      "imageUrl": "https://i.ibb.co/Bq2Nrmt/2bob-logo-with-omni-mic-clear-1.jpg",
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/2BOBAAC.aac",
-      "location": "New South Wales, Australia",
-      "genre": "Alternative",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_2bob_radio_104_7fm_8cb338b2",
-      "title": "2BOB Radio 104.7FM",
-      "subtitle": "Radio",
-      "imageUrl": "http://www.2bobradio.org.au/uploads/5/1/7/2/5172313/published/1129539.png?1517876270",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/2BOB.mp3",
-      "location": "Australia",
-      "genre": "Radio",
-      "countryCode": "AU",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "2brw_braidwood_fm_au",
@@ -3167,32 +3141,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_australian_digital_radio_network_christm_dbcf4658",
-      "title": "Australian Digital Radio Network - Christmas Dance (MP3)",
-      "subtitle": "Christmas Music, Dance",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER50",
-      "location": "Sydney NSW, Australia",
-      "genre": "Christmas Music",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_country_a1987c59",
-      "title": "Australian Digital Radio Network - Country - 1990s (MP3)",
-      "subtitle": "1990S, Country",
-      "imageUrl": "",
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER137",
-      "location": "Sydney NSW, Australia",
-      "genre": "1990S",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
       "id": "rb2_australian_digital_radio_network_country_f800f600",
       "title": "Australian Digital Radio Network - Country Hits of 2010 (MP3)",
       "subtitle": "2010, Country",
@@ -3239,19 +3187,6 @@
       "streamUrl": "http://abm22.com.au:8000/CONTAINER111",
       "location": "Sydney NSW, Australia",
       "genre": "Fleetwood Mac",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_australian_digital_radio_network_guns_n__8726ff38",
-      "title": "Australian Digital Radio Network - Guns N' Roses (MP3)",
-      "subtitle": "Guns N' Roses",
-      "imageUrl": "http://www.australiandigitalradio.com/favicon.ico",
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER109",
-      "location": "Sydney NSW, Australia",
-      "genre": "Guns N' Roses",
       "countryCode": "AU",
       "language": "english",
       "clickCount": 0,
@@ -13656,18 +13591,6 @@
       "streamUrl": "https://listen.dovafm.com/listen/dovafm/radio.mp3"
     },
     {
-      "id": "australian_digital_radio_network_scooter_mp3_au_777c7aae",
-      "title": "Australian Digital Radio Network - Scooter (MP3)",
-      "subtitle": "Scooter",
-      "location": "Australia",
-      "genre": "Scooter",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 5,
-      "bitrate": 128,
-      "streamUrl": "http://abm22.com.au:8000/CONTAINER174"
-    },
-    {
       "id": "reg_fm_radio_east_gippsland_au_5a0011ef",
       "title": "REG FM Radio East Gippsland",
       "subtitle": "Radio",
@@ -15502,6 +15425,30 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://streamer.dailypost.vu/live"
+    },
+    {
+      "id": "totally_radio_classical_au_a5505504",
+      "title": "Totally Radio - Classical",
+      "subtitle": "Classical",
+      "location": "Australia",
+      "genre": "Classical",
+      "countryCode": "AU",
+      "language": null,
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/TOTALLY_RADIO_CLASSICAL_S01.mp3"
+    },
+    {
+      "id": "93khj_kkhj_fm_93_1_as_b6a1466e",
+      "title": "93KHJ (KKHJ-FM 93.1)",
+      "subtitle": "Top 40",
+      "location": "American Samoa",
+      "genre": "Top 40",
+      "countryCode": "AS",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 56,
+      "streamUrl": "https://ice25.securenetsystems.net/KKHJ"
     }
   ]
 }

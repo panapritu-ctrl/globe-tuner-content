@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31T05:04:01Z",
+  "updated": "2027-01-01T05:26:05Z",
   "region": "other",
   "stations": [
     {
@@ -4204,18 +4204,6 @@
       "streamUrl": "https://sohcan.out.airtime.pro:8000/sohcan_a"
     },
     {
-      "id": "jazzchillradio_es_7b19c004",
-      "title": "JazzChillRadio",
-      "subtitle": "Radio",
-      "location": "Spain",
-      "genre": "Radio",
-      "countryCode": "ES",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "https://solid48.streamupsolutions.com/proxy/hjphrupx/stream"
-    },
-    {
       "id": "2rrr_ryde_88_5_fm_aac_au_d23120e2",
       "title": "2RRR - Ryde - 88.5 FM (AAC)",
       "subtitle": "Community Radio",
@@ -6038,18 +6026,6 @@
       "clickCount": 6,
       "bitrate": 128,
       "streamUrl": "https://ouifmrockfrancais.ice.infomaniak.ch/ouifmrockfrancais.mp3"
-    },
-    {
-      "id": "dmusic_be_5c3ae148",
-      "title": "Dmusic",
-      "subtitle": "Club Dance",
-      "location": "Belgium",
-      "genre": "Club Dance",
-      "countryCode": "BE",
-      "language": "dutch",
-      "clickCount": 4,
-      "bitrate": 320,
-      "streamUrl": "https://stream.dmusic.be/listen/dmusic/radio.mp3"
     },
     {
       "id": "fogpoint_radio_gb_96aefaa6",
@@ -9614,18 +9590,6 @@
       "clickCount": 3,
       "bitrate": 128,
       "streamUrl": "https://streaming.nrjaudio.fm/ou5z8wirv93h"
-    },
-    {
-      "id": "vrj_fr_ab0e4fc7",
-      "title": "VRJ",
-      "subtitle": "Electronic",
-      "location": "France",
-      "genre": "Electronic",
-      "countryCode": "FR",
-      "language": "french",
-      "clickCount": 3,
-      "bitrate": 320,
-      "streamUrl": "https://stream10.vestaradio.com/VRJ"
     },
     {
       "id": "rire_chansons_paris_fr_8a7f861f",
@@ -28864,18 +28828,6 @@
       "streamUrl": "https://stream.rcs.revma.com/y4r1v13w7guvv.mp3"
     },
     {
-      "id": "france24_arabic_fr_a2a63f6f",
-      "title": "France24 arabic",
-      "subtitle": "News",
-      "location": "France",
-      "genre": "News",
-      "countryCode": "FR",
-      "language": null,
-      "clickCount": 12,
-      "bitrate": 1095,
-      "streamUrl": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
-    },
-    {
       "id": "la_jungla_radio_valencia_es_712cb8dd",
       "title": "La Jungla Radio Valencia",
       "subtitle": "C Valenciana",
@@ -29054,6 +29006,138 @@
       "clickCount": 12,
       "bitrate": 192,
       "streamUrl": "https://photeo.fm/api/stream/photeo-classical.mp3"
+    },
+    {
+      "id": "bbc_radio_5_live_uk_gb_210d2fdc",
+      "title": "BBC Radio 5 Live (UK)",
+      "subtitle": "News",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "News",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 76,
+      "bitrate": 135,
+      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live.m3u8"
+    },
+    {
+      "id": "bbc_arabic_radio_gb_fdfbc1fe",
+      "title": "BBC Arabic Radio",
+      "subtitle": "Arabic",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Arabic",
+      "countryCode": "GB",
+      "language": "arabic",
+      "clickCount": 22,
+      "bitrate": 101,
+      "streamUrl": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8"
+    },
+    {
+      "id": "bbc_radio_5_sports_extra_uk_only_gb_7ca967df",
+      "title": "BBC Radio 5 Sports Extra (UK only)",
+      "subtitle": "Sports",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Sports",
+      "countryCode": "GB",
+      "language": "english",
+      "clickCount": 18,
+      "bitrate": 135,
+      "streamUrl": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8"
+    },
+    {
+      "id": "beni_fm_ch_3a2ab2cc",
+      "title": "beni.fm",
+      "subtitle": "City Pop",
+      "location": "Switzerland",
+      "genre": "City Pop",
+      "countryCode": "CH",
+      "language": null,
+      "clickCount": 14,
+      "bitrate": 256,
+      "streamUrl": "https://s9.citrus3.com:8476/stream"
+    },
+    {
+      "id": "cope_le_n_es_1143c50d",
+      "title": "COPE León",
+      "subtitle": "Castilla Y León",
+      "location": "Spain",
+      "genre": "Castilla Y León",
+      "countryCode": "ES",
+      "language": "spanish",
+      "clickCount": 12,
+      "bitrate": 96,
+      "streamUrl": "https://wecast-bl01.flumotion.com/copesedes/leon.mp3"
+    },
+    {
+      "id": "djam_radio_aac128lc_fr_2c900dc7",
+      "title": "Djam Radio - AAC128LC",
+      "subtitle": "Disco",
+      "location": "France",
+      "genre": "Disco",
+      "countryCode": "FR",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.djam.radio/djamradio-agre"
+    },
+    {
+      "id": "dark_dnb_radio_gb_e2af5603",
+      "title": "Dark DnB Radio",
+      "subtitle": "Bass-Heavy",
+      "location": "The United Kingdom Of Great Britain And Northern Ireland",
+      "genre": "Bass-Heavy",
+      "countryCode": "GB",
+      "language": null,
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://radio.hearme.fm:8276/stream"
+    },
+    {
+      "id": "dmusic_be_5c3ae148",
+      "title": "Dmusic",
+      "subtitle": "Club Dance",
+      "location": "Belgium",
+      "genre": "Club Dance",
+      "countryCode": "BE",
+      "language": "dutch",
+      "clickCount": 11,
+      "bitrate": 320,
+      "streamUrl": "https://stream.dmusic.be/listen/dmusic/radio.mp3"
+    },
+    {
+      "id": "radio_24_beatles_ch_c01b3a84",
+      "title": "Radio 24 Beatles",
+      "subtitle": "Beatles",
+      "location": "Switzerland",
+      "genre": "Beatles",
+      "countryCode": "CH",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://stream.streambase.ch/beatles/mp3-192/"
+    },
+    {
+      "id": "4u_smooth_jazz_320_kbps_fr_add0f1d9",
+      "title": "4U Smooth Jazz (320 kbps)",
+      "subtitle": "Jazz",
+      "location": "France",
+      "genre": "Jazz",
+      "countryCode": "FR",
+      "language": "french",
+      "clickCount": 11,
+      "bitrate": 320,
+      "streamUrl": "https://live.4uradios.com/4usmoothjazz320.mp3"
+    },
+    {
+      "id": "music_radio_smooth_jazz_fr_03ff9578",
+      "title": "Music Radio Smooth Jazz",
+      "subtitle": "Dinner",
+      "location": "France",
+      "genre": "Dinner",
+      "countryCode": "FR",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 192,
+      "streamUrl": "https://radio.musicradio.ai/listen/music_radio_smooth_jazz/radio.mp3"
     }
   ]
 }

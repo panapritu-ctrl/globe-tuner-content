@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31T05:04:01Z",
+  "updated": "2027-01-01T05:26:05Z",
   "region": "europe",
   "part": 1,
   "of": 8,
@@ -25311,18 +25311,6 @@
       "streamUrl": "https://stream.rs2.de/rs2/mp3-128/playlist"
     },
     {
-      "id": "callshop_radio_wien_at_474789e2",
-      "title": "Callshop Radio Wien",
-      "subtitle": "Ambient",
-      "location": "Austria",
-      "genre": "Ambient",
-      "countryCode": "AT",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 128,
-      "streamUrl": "https://icecast.callshopradio.com/callshopradio-wien"
-    },
-    {
       "id": "radio_slobodna_evropa_cz_86dac762",
       "title": "Radio Slobodna Evropa",
       "subtitle": "Radio",
@@ -34335,18 +34323,6 @@
       "streamUrl": "https://stream.lokalradio.nrw/444zbr2](https://stream.lokalradio.nrw/444zbr2)"
     },
     {
-      "id": "callshop_radio_de_1ddda2ed",
-      "title": "Callshop Radio",
-      "subtitle": "Ambient",
-      "location": "Germany",
-      "genre": "Ambient",
-      "countryCode": "DE",
-      "language": "english",
-      "clickCount": 12,
-      "bitrate": 128,
-      "streamUrl": "https://icecast.callshopradio.com/callshopradio"
-    },
-    {
       "id": "radio_fox_and_more_de_8f718d4f",
       "title": "Radio Fox and More",
       "subtitle": "80S",
@@ -36205,6 +36181,30 @@
       "clickCount": 11,
       "bitrate": 256,
       "streamUrl": "https://play.primeradio.al/primeshqip"
+    },
+    {
+      "id": "andorra_m_sica_ad_b8b7add6",
+      "title": "Andorra Música",
+      "subtitle": "Pop",
+      "location": "Andorra",
+      "genre": "Pop",
+      "countryCode": "AD",
+      "language": "catalan",
+      "clickCount": 14,
+      "bitrate": 203,
+      "streamUrl": "https://livesg.rtva.hiway.media/restreamer/rtva_client/gpu-g-c0-3/restreamer/outgest/e2b4dcb0-7ae3-4335-992a-23ba82e529b3/manifest.m3u8"
+    },
+    {
+      "id": "andorra1_cl_ssics_ad_13865798",
+      "title": "Andorra1 Clàssics",
+      "subtitle": "Classic Hits",
+      "location": "Andorra",
+      "genre": "Classic Hits",
+      "countryCode": "AD",
+      "language": "catalan",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://streaming.giraweb.com/8122/stream"
     }
   ]
 }

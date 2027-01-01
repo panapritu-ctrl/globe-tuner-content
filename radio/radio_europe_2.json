@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31T05:04:01Z",
+  "updated": "2027-01-01T05:26:05Z",
   "region": "europe",
   "part": 2,
   "of": 8,
@@ -19704,19 +19704,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_radio_ost_fm_351496cd",
-      "title": "Radio Ost FM",
-      "subtitle": "Radio",
-      "imageUrl": "https://oestfm.dk/favicon.ico",
-      "streamUrl": "http://stream.wlmm.dk/oestfmmp3",
-      "location": "Hinnerup, Denmark",
-      "genre": "Radio",
-      "countryCode": "DK",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 160
-    },
-    {
       "id": "rb2_radio_panini_cd6cac01",
       "title": "Radio Panini",
       "subtitle": "Club, Community Radio",
@@ -34855,18 +34842,6 @@
       "streamUrl": "https://irish-folk.stream.laut.fm/irish-folk"
     },
     {
-      "id": "dopamine_fm_de_690bf2b4",
-      "title": "DOPAMINE FM",
-      "subtitle": "Ai-Run",
-      "location": "Germany",
-      "genre": "Ai-Run",
-      "countryCode": "DE",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "https://fm.lazers.st/seek/stream"
-    },
-    {
       "id": "radio_bob_rock_made_in_germany_de_1b51fafc",
       "title": "RADIO BOB! Rock made in Germany",
       "subtitle": "Deutschrock",
@@ -35971,18 +35946,6 @@
       "streamUrl": "https://streamtdy.ir-media-tec.com/livestream-bayern/mp3-192"
     },
     {
-      "id": "dr_p4_nordjylland_aac_dk_412ae0ef",
-      "title": "DR P4 Nordjylland (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 12,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p4nordjylland/masterab.m3u8"
-    },
-    {
       "id": "90s90s_black_rnb_hq_de_3937dca8",
       "title": "90s90s Black & RnB HQ",
       "subtitle": "1990S",
@@ -36199,18 +36162,6 @@
       "streamUrl": "https://stream.lokalradio.nrw/444z54y"
     },
     {
-      "id": "dr_p5_k_benhavn_aac_dk_590a0c64",
-      "title": "DR P5 København (AAC)",
-      "subtitle": "Regional Radio",
-      "location": "Denmark",
-      "genre": "Regional Radio",
-      "countryCode": "DK",
-      "language": "danish",
-      "clickCount": 11,
-      "bitrate": 324,
-      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
-    },
-    {
       "id": "radio_bob_bobs_90er_rock_de_9818af0d",
       "title": "RADIO BOB! BOBs 90er Rock",
       "subtitle": "Alternative",
@@ -36257,6 +36208,150 @@
       "clickCount": 11,
       "bitrate": 0,
       "streamUrl": "https://stream.bigfm.de/mashup/mp3-128/radio-browser"
+    },
+    {
+      "id": "freies_sender_kombinat_hamburg_de_cfc86347",
+      "title": "Freies Sender Kombinat Hamburg",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 17,
+      "bitrate": 320,
+      "streamUrl": "https://streaming.fueralle.org/fsk.ogg"
+    },
+    {
+      "id": "br_bayern_4_klassik_de_48b42f38",
+      "title": "BR Bayern 4 Klassik",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 17,
+      "bitrate": 0,
+      "streamUrl": "http://streams.br.de/br-klassik_2.m3u"
+    },
+    {
+      "id": "radio_bob_bobs_deutsch_rock_de_8c5998f9",
+      "title": "RADIO BOB! - BOBs Deutsch Rock",
+      "subtitle": "Deutschrock",
+      "location": "Germany",
+      "genre": "Deutschrock",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 15,
+      "bitrate": 0,
+      "streamUrl": "https://streams.radiobob.de/bob-deutsch/mp3-192/streams.radiobob.de/"
+    },
+    {
+      "id": "br3_de_0929b2ae",
+      "title": "BR3",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "https://streams.br.de/bayern3_2.m3u"
+    },
+    {
+      "id": "80s80s_partyhits_de_e3a1e2a3",
+      "title": "80s80s PARTYHITS",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 14,
+      "bitrate": 0,
+      "streamUrl": "http://streams.80s80s.de/party/mp3-192"
+    },
+    {
+      "id": "detektor_fm_musik_de_27a8a839",
+      "title": "detektor.fm Musik",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 12,
+      "bitrate": 0,
+      "streamUrl": "https://detektor.fm/stream/mp3/musik/"
+    },
+    {
+      "id": "dr_p5_k_benhavn_aac_dk_590a0c64",
+      "title": "DR P5 København (AAC)",
+      "subtitle": "Regional Radio",
+      "location": "Denmark",
+      "genre": "Regional Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 12,
+      "bitrate": 324,
+      "streamUrl": "https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8"
+    },
+    {
+      "id": "90s_90s_dance_de_1532a339",
+      "title": "90s 90s Dance",
+      "subtitle": "Electronic",
+      "location": "Germany",
+      "genre": "Electronic",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "http://streams.90s90s.de/eurodance/mp3-192/vradio"
+    },
+    {
+      "id": "munich_vinyl_radio_de_18b406f1",
+      "title": "Munich Vinyl Radio",
+      "subtitle": "Jazz",
+      "location": "Germany",
+      "genre": "Jazz",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 312,
+      "streamUrl": "https://stream.munichvinylradio.de/listen/mvr/stream.aac"
+    },
+    {
+      "id": "lifted_trance_music_radio_de_96a024e7",
+      "title": "Lifted Trance Music Radio",
+      "subtitle": "Radio",
+      "location": "Germany",
+      "genre": "Radio",
+      "countryCode": "DE",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://liftedtrancemusicradio.stream.laut.fm/liftedtrancemusicradio"
+    },
+    {
+      "id": "radio_deluxe_easy_de_ff65f101",
+      "title": "Radio Deluxe Easy",
+      "subtitle": "Smooth Jazz",
+      "location": "Germany",
+      "genre": "Smooth Jazz",
+      "countryCode": "DE",
+      "language": null,
+      "clickCount": 11,
+      "bitrate": 0,
+      "streamUrl": "https://audiostreams.deluxemusic.tv/easy/mp3-128/audiostreams.deluxemusic.tv/"
+    },
+    {
+      "id": "radiomojn_gold_dk_dk_adf0bff0",
+      "title": "Radiomojn-gold.dk",
+      "subtitle": "Radio",
+      "location": "Denmark",
+      "genre": "Radio",
+      "countryCode": "DK",
+      "language": "danish",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://listen.radioking.com/radio/698273/stream/763235"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31T05:04:01Z",
+  "updated": "2027-01-01T05:26:05Z",
   "region": "americas",
   "part": 2,
   "of": 5,
@@ -11335,19 +11335,6 @@
       "language": "spanish",
       "clickCount": 0,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_estaci_n_latina_caacaf7d",
-      "title": "Estación Latina",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "https://video.mediawebchile.com:8004/stream",
-      "location": "Chile",
-      "genre": "Radio",
-      "countryCode": "CL",
-      "language": "spanish",
-      "clickCount": 0,
-      "bitrate": 128
     },
     {
       "id": "rb2_estilo_fm_9dae5fb6",
@@ -23572,18 +23559,6 @@
       "streamUrl": "https://radiohd4.streaminghd.co:8190/stream"
     },
     {
-      "id": "estudio_97_9_fm_do_36a34412",
-      "title": "ESTUDIO 97.9 FM",
-      "subtitle": "Baladas En Español",
-      "location": "The Dominican Republic",
-      "genre": "Baladas En Español",
-      "countryCode": "DO",
-      "language": "spanish",
-      "clickCount": 2,
-      "bitrate": 60,
-      "streamUrl": "http://paginas.moisespaulino.com:8067/stream"
-    },
-    {
       "id": "radio_nacional_puerto_legu_zamo_100_3_fm_co_21262d00",
       "title": "radio nacional puerto leguízamo 100.3 fm",
       "subtitle": "Radio",
@@ -26210,18 +26185,6 @@
       "clickCount": 4,
       "bitrate": 256,
       "streamUrl": "https://club.asdmedios.cl/listen/alturafm/radio.mp3"
-    },
-    {
-      "id": "radio_rodadero_1480_am_co_7cb425f0",
-      "title": "radio rodadero 1480 am",
-      "subtitle": "Crossover",
-      "location": "Colombia",
-      "genre": "Crossover",
-      "countryCode": "CO",
-      "language": null,
-      "clickCount": 4,
-      "bitrate": 64,
-      "streamUrl": "https://server1.intermediacolombia.com:8132/stream"
     },
     {
       "id": "paradise_fm_latin_cw_4de99d15",
@@ -28948,18 +28911,6 @@
       "streamUrl": "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/b3jbfThq"
     },
     {
-      "id": "calm_radio_solo_piano_ca_24a05860",
-      "title": "Calm Radio - Solo Piano",
-      "subtitle": "Easy Listening",
-      "location": "Canada",
-      "genre": "Easy Listening",
-      "countryCode": "CA",
-      "language": "english",
-      "clickCount": 48,
-      "bitrate": 0,
-      "streamUrl": "http://streams.calmradio.com:1228/"
-    },
-    {
       "id": "red_fm_ca_704ff6c4",
       "title": "RED FM",
       "subtitle": "Media Discussion",
@@ -29402,6 +29353,90 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://dattavolt.com/8316/;/stream"
+    },
+    {
+      "id": "jazz_razzmatazz_radio_ca_35f03448",
+      "title": "Jazz Razzmatazz Radio",
+      "subtitle": "Jazz",
+      "location": "Canada",
+      "genre": "Jazz",
+      "countryCode": "CA",
+      "language": "english",
+      "clickCount": 14,
+      "bitrate": 320,
+      "streamUrl": "https://puma.streemlion.com:2680/stream"
+    },
+    {
+      "id": "new_wave_radio_ca_e7b353e7",
+      "title": "New Wave Radio",
+      "subtitle": "Canadian",
+      "location": "Canada",
+      "genre": "Canadian",
+      "countryCode": "CA",
+      "language": "english",
+      "clickCount": 12,
+      "bitrate": 320,
+      "streamUrl": "https://newwave320-arcadiagroup.radioca.st/stream"
+    },
+    {
+      "id": "cl_sica_88_5_co_f1e1337c",
+      "title": "Clásica 88.5",
+      "subtitle": "Classical",
+      "location": "Colombia",
+      "genre": "Classical",
+      "countryCode": "CO",
+      "language": "spanish",
+      "clickCount": 12,
+      "bitrate": 96,
+      "streamUrl": "https://s6.myradiostream.com:49926/listen.mp3"
+    },
+    {
+      "id": "cuando_los_acordeones_lloran_con_el_vallenato_ec_a9a5b375",
+      "title": "Cuando Los ACORDEONES Lloran Con el Vallenato",
+      "subtitle": "Latino",
+      "location": "Ecuador",
+      "genre": "Latino",
+      "countryCode": "EC",
+      "language": "spanish",
+      "clickCount": 12,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/19ttfrgaalbuv"
+    },
+    {
+      "id": "pradera_online_radio_co_e47352ac",
+      "title": "Pradera Online Radio",
+      "subtitle": "Navidad",
+      "location": "Colombia",
+      "genre": "Navidad",
+      "countryCode": "CO",
+      "language": "español - latinoamerica",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://server01.heplayer.com:7066/stream"
+    },
+    {
+      "id": "kairi_fm_dm_c4550604",
+      "title": "Kairi FM",
+      "subtitle": "Radio",
+      "location": "Dominica",
+      "genre": "Radio",
+      "countryCode": "DM",
+      "language": "english",
+      "clickCount": 11,
+      "bitrate": 96,
+      "streamUrl": "https://stream.zeno.fm/ych5ixtx51ktv"
+    },
+    {
+      "id": "hits_92_fm_do_00767f6a",
+      "title": "Hits 92 FM",
+      "subtitle": "Radio",
+      "location": "The Dominican Republic",
+      "genre": "Radio",
+      "countryCode": "DO",
+      "language": "spanish",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "http://radio2.rgradio.net:8520/hits92.mp3"
     }
   ]
 }

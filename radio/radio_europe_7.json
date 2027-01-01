@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31T05:04:01Z",
+  "updated": "2027-01-01T05:26:05Z",
   "region": "europe",
   "part": 7,
   "of": 8,
@@ -2632,19 +2632,6 @@
       "bitrate": 128
     },
     {
-      "id": "rb2_radio_ziemi_wielu_skiej_28fde80e",
-      "title": "Radio Ziemi Wieluńskiej",
-      "subtitle": "Disco, Local Radio",
-      "imageUrl": "https://www.radiozw.com.pl/wp-content/uploads/2025/01/RZW-logo-www-darkmode_109.jpg",
-      "streamUrl": "http://stream2.nadaje.com:8022/;stream",
-      "location": "Lodz, Poland",
-      "genre": "Disco",
-      "countryCode": "PL",
-      "language": "polish",
-      "clickCount": 0,
-      "bitrate": 64
-    },
-    {
       "id": "rb2_radio_zlote_przeboje_wroclaw_2fa8c3df",
       "title": "Radio Zlote Przeboje Wroclaw",
       "subtitle": "Misc",
@@ -5081,19 +5068,6 @@
       "streamUrl": "https://nl.digitalrm.pt:8010/stream",
       "location": "Lisboa, Portugal",
       "genre": "Radio",
-      "countryCode": "PT",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 128
-    },
-    {
-      "id": "rb2_record_fm_91_8_algarve_d522956d",
-      "title": "Record FM 91,8 Algarve",
-      "subtitle": "Musica Portuguesa",
-      "imageUrl": "https://www.recordfm.pt/player_m_algarve.htm",
-      "streamUrl": "https://nl.digitalrm.pt:8020/stream",
-      "location": "Portugal, Portugal",
-      "genre": "Musica Portuguesa",
       "countryCode": "PT",
       "language": null,
       "clickCount": 0,
@@ -8323,15 +8297,6 @@
       "language": "english uk",
       "clickCount": 1,
       "bitrate": 128
-    },
-    {
-      "id": "pescobar_radio_ro_5e0633",
-      "title": "Pescobar Radio",
-      "subtitle": "Afro House",
-      "location": "Cluj, Romania",
-      "genre": "Chillout",
-      "countryCode": "RO",
-      "streamUrl": "https://listen.radioking.com/radio/701141/stream/766385"
     },
     {
       "id": "rb2_play_90_constanta_2510d5d2",
@@ -21668,18 +21633,6 @@
       "streamUrl": "http://ec1.yesstreaming.net:2380/stream"
     },
     {
-      "id": "radio_transforma_pt_64ef9d9f",
-      "title": "Radio Transforma",
-      "subtitle": "Talk",
-      "location": "Portugal",
-      "genre": "Talk",
-      "countryCode": "PT",
-      "language": "portuguese",
-      "clickCount": 5,
-      "bitrate": 192,
-      "streamUrl": "https://cast1.redeaudio.com/proxy/radiotransforma/stream"
-    },
-    {
       "id": "radio_color_ro_b3c2f197",
       "title": "Radio Color",
       "subtitle": "Adult Contemporary",
@@ -24584,18 +24537,6 @@
       "streamUrl": "https://ssl-1.radiohost.pl:7214/stream?ver=661798"
     },
     {
-      "id": "radio_manele_romania_ro_ee1ca243",
-      "title": "Radio Manele Romania",
-      "subtitle": "Radio",
-      "location": "Romania",
-      "genre": "Radio",
-      "countryCode": "RO",
-      "language": null,
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "http://petrecere.fmradiomanele.ro:8123/;stream.nsv"
-    },
-    {
       "id": "rdn_nowy_s_cz_pl_1f88a8e1",
       "title": "RDN Nowy Sącz",
       "subtitle": "105.1",
@@ -25302,18 +25243,6 @@
       "clickCount": 5,
       "bitrate": 0,
       "streamUrl": "https://stream.radiojar.com/8q8770pucfhvv"
-    },
-    {
-      "id": "radio_manele_vechi_ro_ro_25e76f00",
-      "title": "Radio Manele Vechi RO",
-      "subtitle": "Eastern-Europe",
-      "location": "Romania",
-      "genre": "Eastern-Europe",
-      "countryCode": "RO",
-      "language": "romanian",
-      "clickCount": 8,
-      "bitrate": 128,
-      "streamUrl": "https://live.radiomanelevechi.ro/9000/stream"
     },
     {
       "id": "akademickie_radio_centrum_lublin_pl_735ad6b0",
@@ -26886,6 +26815,102 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://live.deepsound-radio.com/9000/stream"
+    },
+    {
+      "id": "beat_city_smooth_jazz_pl_d2597f74",
+      "title": "Beat City Smooth Jazz",
+      "subtitle": "Jazz",
+      "location": "Poland",
+      "genre": "Jazz",
+      "countryCode": "PL",
+      "language": null,
+      "clickCount": 18,
+      "bitrate": 192,
+      "streamUrl": "https://olesnica.beatcity.pl/listen/smooth_jazz/radio.mp3"
+    },
+    {
+      "id": "hit_radio_istok_rs_9bf5d4f9",
+      "title": "Hit Radio Istok",
+      "subtitle": "Folk",
+      "location": "Serbia",
+      "genre": "Folk",
+      "countryCode": "RS",
+      "language": "serbian",
+      "clickCount": 18,
+      "bitrate": 128,
+      "streamUrl": "https://radio.tvistok.com/radio/8000/live"
+    },
+    {
+      "id": "aicustic_radio_pl_905dc5dc",
+      "title": "AIcustic Radio",
+      "subtitle": "Chillout",
+      "location": "Poland",
+      "genre": "Chillout",
+      "countryCode": "PL",
+      "language": "english",
+      "clickCount": 13,
+      "bitrate": 192,
+      "streamUrl": "https://radio.castpol.pl:8460/radio.mp3"
+    },
+    {
+      "id": "radio_bercik_silesia_pl_770f57db",
+      "title": "Radio Bercik Silesia",
+      "subtitle": "Radio",
+      "location": "Poland",
+      "genre": "Radio",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 13,
+      "bitrate": 128,
+      "streamUrl": "http://s3.slotex.pl:7770/listen.xtl?sid=1"
+    },
+    {
+      "id": "radio_karkonosze_2000_pl_8a5e35fb",
+      "title": "Radio Karkonosze 2000",
+      "subtitle": "2000S",
+      "location": "Poland",
+      "genre": "2000S",
+      "countryCode": "PL",
+      "language": "polish",
+      "clickCount": 12,
+      "bitrate": 96,
+      "streamUrl": "https://eu8.fastcast4u.com/proxy/radiodj2000pl/stream"
+    },
+    {
+      "id": "rds_fado_pt_7a68d47d",
+      "title": "RDS Fado",
+      "subtitle": "Fado",
+      "location": "Portugal",
+      "genre": "Fado",
+      "countryCode": "PT",
+      "language": "portuguese",
+      "clickCount": 12,
+      "bitrate": 320,
+      "streamUrl": "https://s9.yesstreaming.net:9058/stream"
+    },
+    {
+      "id": "r_dio_comercial_santos_populares_pt_f7bc1075",
+      "title": "Rádio Comercial Santos Populares",
+      "subtitle": "Música Popular",
+      "location": "Portugal",
+      "genre": "Música Popular",
+      "countryCode": "PT",
+      "language": "portuguese",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://stream-icy.rayo.pt/rcsantos.aac"
+    },
+    {
+      "id": "2024_sombor_funky_radio_rs_0321616a",
+      "title": "2024 Sombor Funky Radio",
+      "subtitle": "Hip Hop",
+      "location": "Serbia",
+      "genre": "Hip Hop",
+      "countryCode": "RS",
+      "language": "german",
+      "clickCount": 11,
+      "bitrate": 128,
+      "streamUrl": "https://2024sombor-funky-radio.stream.laut.fm/2024sombor-funky-radio"
     }
   ]
 }

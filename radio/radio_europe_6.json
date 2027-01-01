@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31T05:04:01Z",
+  "updated": "2027-01-01T05:26:05Z",
   "region": "europe",
   "part": 6,
   "of": 8,
@@ -4100,19 +4100,6 @@
       "bitrate": 256
     },
     {
-      "id": "rb2_rai_radio_1_calcio_df3a63d4",
-      "title": "Rai Radio 1 +Calcio",
-      "subtitle": "Radio",
-      "imageUrl": "",
-      "streamUrl": "http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S18493106/rCMKqdMFKPBB/icecast",
-      "location": "Italy",
-      "genre": "Radio",
-      "countryCode": "IT",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 256
-    },
-    {
       "id": "rb2_rai_radio_1_fvg_cadfdd3f",
       "title": "Rai Radio 1 FVG",
       "subtitle": "Radio",
@@ -7666,19 +7653,6 @@
       "language": "english",
       "clickCount": 2,
       "bitrate": 128
-    },
-    {
-      "id": "rb2_master_class_fm_md_3866b002",
-      "title": "Master Class FM (MD)",
-      "subtitle": "Pop",
-      "imageUrl": "",
-      "streamUrl": "https://listen3.myradio24.com/master1",
-      "location": "The Republic Of Moldova",
-      "genre": "Pop",
-      "countryCode": "MD",
-      "language": null,
-      "clickCount": 3,
-      "bitrate": 320
     },
     {
       "id": "rb_megapolis_fm_0e527d75",
@@ -23243,18 +23217,6 @@
       "streamUrl": "https://campusfm.radioca.st/campusfm_live"
     },
     {
-      "id": "creatorplaza_radio_nl_517d0d87",
-      "title": "CreatorPlaza Radio",
-      "subtitle": "Country Music",
-      "location": "The Netherlands",
-      "genre": "Country Music",
-      "countryCode": "NL",
-      "language": "dutch",
-      "clickCount": 3,
-      "bitrate": 192,
-      "streamUrl": "https://stream.creatorplaza.nl/main/"
-    },
-    {
       "id": "concertzender_jazz_nl_d244c41d",
       "title": "Concertzender Jazz",
       "subtitle": "Jazz",
@@ -29037,6 +28999,54 @@
       "clickCount": 11,
       "bitrate": 128,
       "streamUrl": "https://stream.laut.fm/firsthits"
+    },
+    {
+      "id": "hit_fm_christmas_hits_md_8c748028",
+      "title": "HIT FM Christmas Hits",
+      "subtitle": "Christmas",
+      "location": "The Republic Of Moldova",
+      "genre": "Christmas",
+      "countryCode": "MD",
+      "language": null,
+      "clickCount": 107,
+      "bitrate": 128,
+      "streamUrl": "https://radio4.dixi.md/listen/hit_fm_christmas_hits/hitfmchristmashits128.aac"
+    },
+    {
+      "id": "radio_roks_moldova_glintwine_rock_christmas_md_05c912dc",
+      "title": "Radio ROKS (Moldova) - Glintwine Rock (Christmas)",
+      "subtitle": "Christmas",
+      "location": "The Republic Of Moldova",
+      "genre": "Christmas",
+      "countryCode": "MD",
+      "language": null,
+      "clickCount": 32,
+      "bitrate": 128,
+      "streamUrl": "https://radio5.dixi.md/listen/glintwine/stream.aac"
+    },
+    {
+      "id": "dance_for_life_radio_md_25176ded",
+      "title": "DANCE FOR LIFE RADIO",
+      "subtitle": "Afro House",
+      "location": "The Republic Of Moldova",
+      "genre": "Afro House",
+      "countryCode": "MD",
+      "language": "english",
+      "clickCount": 18,
+      "bitrate": 320,
+      "streamUrl": "https://radio.dflradio.com/listen/dflradio/radio.mp3"
+    },
+    {
+      "id": "alise_plus_lv_03378b37",
+      "title": "ALISE PLUS - ШАНСОН",
+      "subtitle": "Alise Plus",
+      "location": "Latvia",
+      "genre": "Alise Plus",
+      "countryCode": "LV",
+      "language": "latvian",
+      "clickCount": 14,
+      "bitrate": 192,
+      "streamUrl": "https://a7.asurahosting.com/listen/alise_plus_rock_wave/radio.mp3"
     }
   ]
 }
