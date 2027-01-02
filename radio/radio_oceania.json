@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2027-01-01T15:28:29Z",
+  "updated": "2027-01-02T04:55:13Z",
   "region": "oceania",
   "stations": [
     {
@@ -4032,19 +4032,6 @@
       "language": "english",
       "clickCount": 0,
       "bitrate": 64
-    },
-    {
-      "id": "rb2_darwin_fm_91_5_fm_be41d441",
-      "title": "Darwin FM 91.5 FM",
-      "subtitle": "Radio",
-      "imageUrl": "https://images.squarespace-cdn.com/content/v1/614bd270839a834e251878e4/1632888509860-5YT47HFKWLMJJMZH2KID/X-Stream-On-White-rgb.jpg",
-      "streamUrl": "http://stream.radiolarrakia.org:8000/darwinfm",
-      "location": "Australia",
-      "genre": "Radio",
-      "countryCode": "AU",
-      "language": null,
-      "clickCount": 0,
-      "bitrate": 192
     },
     {
       "id": "rb2_didgeridoo_radio_art_cf79d2ae",
@@ -14491,18 +14478,6 @@
       "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_70S_S01.mp3"
     },
     {
-      "id": "australian_digital_radio_network_1930s_mp3_au_1cc12fb9",
-      "title": "Australian Digital Radio Network - 1930s (MP3)",
-      "subtitle": "1930S",
-      "location": "Australia",
-      "genre": "1930S",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 4,
-      "bitrate": 128,
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER99"
-    },
-    {
       "id": "tune_fm_au_108bf4e2",
       "title": "Tune FM",
       "subtitle": "Radio",
@@ -14923,18 +14898,6 @@
       "streamUrl": "https://s26.myradiostream.com/:20274/listen.mp3"
     },
     {
-      "id": "australian_digital_radio_network_abba_au_d5d8fdb4",
-      "title": "Australian Digital Radio Network - ABBA",
-      "subtitle": "Abba",
-      "location": "Australia",
-      "genre": "Abba",
-      "countryCode": "AU",
-      "language": "english",
-      "clickCount": 6,
-      "bitrate": 128,
-      "streamUrl": "http://abm21.com.au:8000/CONTAINER150"
-    },
-    {
       "id": "kiis_1011_melbourne_101_1_fm_mp3_au_3b4c524e",
       "title": "KIIS 1011 - Melbourne - 101.1 FM (MP3)",
       "subtitle": "Contemporary Hit Radio",
@@ -15197,6 +15160,42 @@
       "clickCount": 12,
       "bitrate": 56,
       "streamUrl": "https://ice25.securenetsystems.net/KKHJ"
+    },
+    {
+      "id": "fox_news_as_b1da3236",
+      "title": "Fox news",
+      "subtitle": "Radio",
+      "location": "American Samoa",
+      "genre": "Radio",
+      "countryCode": "AS",
+      "language": null,
+      "clickCount": 36,
+      "bitrate": 311,
+      "streamUrl": "https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8"
+    },
+    {
+      "id": "australian_digital_radio_network_bollywood_classic_mp3_au_bc4c7a4f",
+      "title": "Australian Digital Radio Network - Bollywood - Classic (MP3)",
+      "subtitle": "Bollywood",
+      "location": "Australia",
+      "genre": "Bollywood",
+      "countryCode": "AU",
+      "language": "english",
+      "clickCount": 18,
+      "bitrate": 128,
+      "streamUrl": "http://abm21.com.au:8000/CONTAINER115"
+    },
+    {
+      "id": "classic_hits_4bh_1116_au_f39fc277",
+      "title": "Classic Hits 4BH 1116",
+      "subtitle": "1960S",
+      "location": "Australia",
+      "genre": "1960S",
+      "countryCode": "AU",
+      "language": "australian",
+      "clickCount": 15,
+      "bitrate": 130,
+      "streamUrl": "https://sa46.scastream.com.au/live/4bh_128.stream/playlist.m3u8"
     }
   ]
 }

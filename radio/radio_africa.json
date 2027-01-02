@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2027-01-01T15:28:29Z",
+  "updated": "2027-01-02T04:55:13Z",
   "region": "africa",
   "stations": [
     {
@@ -389,19 +389,6 @@
       "genre": "Music",
       "countryCode": "CV",
       "streamUrl": "https://stream.laut.fm/kriola"
-    },
-    {
-      "id": "rb_rcv_radio_cabo_verde_jovem_d0cdbba0",
-      "title": "RCV+ Radio Cabo Verde Jovem",
-      "subtitle": "Radio",
-      "imageUrl": "https://www.balai.cv/wp-content/uploads/2021/10/w_rcv-1.png",
-      "streamUrl": "https://a8.my-control-panel.com:8670/radio.mp3",
-      "location": "Cabo Verde",
-      "genre": "Radio",
-      "countryCode": "CV",
-      "language": null,
-      "clickCount": 2,
-      "bitrate": 320
     },
     {
       "id": "rb_radio_atlantico_65e8c590",
@@ -16417,18 +16404,6 @@
       "streamUrl": "https://stream.zeno.fm/jlcgxhhwoymvv"
     },
     {
-      "id": "rfi_haoussa_ng_0e127693",
-      "title": "RFI Haoussa",
-      "subtitle": "Radio",
-      "location": "Nigeria",
-      "genre": "Radio",
-      "countryCode": "NG",
-      "language": null,
-      "clickCount": 29,
-      "bitrate": 96,
-      "streamUrl": "http://live02.rfi.fr/rfihaoussa-96k.mp3"
-    },
-    {
       "id": "tiako_be_la_radio_mg_218c5f13",
       "title": "Tiako be... La radio",
       "subtitle": "Africa",
@@ -17759,6 +17734,150 @@
       "clickCount": 11,
       "bitrate": 32,
       "streamUrl": "https://s1.reliastream.com/proxy/oelgendy?mp=/stream"
+    },
+    {
+      "id": "beur_fm_dz_f0d7c791",
+      "title": "Beur FM",
+      "subtitle": "International",
+      "location": "Algeria",
+      "genre": "International",
+      "countryCode": "DZ",
+      "language": null,
+      "clickCount": 64,
+      "bitrate": 128,
+      "streamUrl": "https://beurfm.ice.infomaniak.ch/beurfm-high.mp3"
+    },
+    {
+      "id": "radio_dambe_bamako_ml_db20c773",
+      "title": "Radio Dambe Bamako",
+      "subtitle": "Radio",
+      "location": "Mali",
+      "genre": "Radio",
+      "countryCode": "ML",
+      "language": "french",
+      "clickCount": 26,
+      "bitrate": 64,
+      "streamUrl": "https://stream.zenolive.com/pynbqy45xreuv"
+    },
+    {
+      "id": "naija_fm_102_7_lagos_ng_370968b0",
+      "title": "Naija FM 102.7 Lagos",
+      "subtitle": "News",
+      "location": "Nigeria",
+      "genre": "News",
+      "countryCode": "NG",
+      "language": "english",
+      "clickCount": 23,
+      "bitrate": 63,
+      "streamUrl": "https://naijafmlagos-atunwadigital.streamguys1.com/naijafmlagos/playlist.m3u8"
+    },
+    {
+      "id": "hello_fm_gh_cda39590",
+      "title": "Hello Fm",
+      "subtitle": "Entertainment",
+      "location": "Ghana",
+      "genre": "Entertainment",
+      "countryCode": "GH",
+      "language": "akan",
+      "clickCount": 21,
+      "bitrate": 64,
+      "streamUrl": "https://atunwadigital.streamguys1.com/hellofm"
+    },
+    {
+      "id": "arab_dab_ma_f5f8a13c",
+      "title": "Arab DAB+",
+      "subtitle": "Arabic Music",
+      "location": "Morocco",
+      "genre": "Arabic Music",
+      "countryCode": "MA",
+      "language": "arabic",
+      "clickCount": 21,
+      "bitrate": 128,
+      "streamUrl": "https://arab.ice.infomaniak.ch/arab-128.mp3"
+    },
+    {
+      "id": "mix_fm_87_8_eg_b68e9156",
+      "title": "Mix FM 87.8",
+      "subtitle": "Hits",
+      "location": "Egypt",
+      "genre": "Hits",
+      "countryCode": "EG",
+      "language": "arabic",
+      "clickCount": 16,
+      "bitrate": 256,
+      "streamUrl": "https://streaming.peamux.com/listen/mixfmegypt/live"
+    },
+    {
+      "id": "znbc_radio_2_zm_71b68f6b",
+      "title": "ZNBC Radio 2",
+      "subtitle": "News",
+      "location": "Zambia",
+      "genre": "News",
+      "countryCode": "ZM",
+      "language": "english",
+      "clickCount": 16,
+      "bitrate": 128,
+      "streamUrl": "https://eu6.fastcast4u.com/proxy/radio2?mp=/1"
+    },
+    {
+      "id": "eritrean_music_er_b97bc85d",
+      "title": "Eritrean Music",
+      "subtitle": "Amharic",
+      "location": "Eritrea",
+      "genre": "Amharic",
+      "countryCode": "ER",
+      "language": "amharic",
+      "clickCount": 15,
+      "bitrate": 56,
+      "streamUrl": "http://linuxfreelancer.com:8000/test.mp3"
+    },
+    {
+      "id": "medina_coran_ma_15a350f4",
+      "title": "Medina Coran - مدينة القرآن",
+      "subtitle": "Islamic",
+      "location": "Morocco",
+      "genre": "Islamic",
+      "countryCode": "MA",
+      "language": "arabic",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://medinacoran.ice.infomaniak.ch/medinacoran-128.mp3"
+    },
+    {
+      "id": "cap_fm_tunisie_tn_827cd696",
+      "title": "Cap FM (Tunisie)",
+      "subtitle": "Regional",
+      "location": "Tunisia",
+      "genre": "Regional",
+      "countryCode": "TN",
+      "language": "arabic",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/y583kgvt75rvv"
+    },
+    {
+      "id": "essaida_fm_89_2_tn_457b8ae7",
+      "title": "Essaida FM 89.2",
+      "subtitle": "Community Radio",
+      "location": "Tunisia",
+      "genre": "Community Radio",
+      "countryCode": "TN",
+      "language": "arabic",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://radio.essaida.com:8443/essaida_fm"
+    },
+    {
+      "id": "radio_ben_arous_tn_6abf28fc",
+      "title": "Radio Ben Arous",
+      "subtitle": "Islam",
+      "location": "Tunisia",
+      "genre": "Islam",
+      "countryCode": "TN",
+      "language": "arabic",
+      "clickCount": 14,
+      "bitrate": 128,
+      "streamUrl": "https://stream.zeno.fm/up0ubttt7whvv"
     }
   ]
 }
